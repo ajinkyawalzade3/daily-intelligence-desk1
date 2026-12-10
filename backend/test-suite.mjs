@@ -1,0 +1,188 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { DATA_DIR, EDITIONS_DIR, ROOT_DIR } from './config.mjs';
+import { deduplicateItems, parseRssItems } from './fetch-news.mjs';
+import { createAppServer } from './server.mjs';
+
+const results = [];
+async function test(name, fn) {
+  try {
+    await fn();
+    results.push({ name, ok: true });
+    console.log(`PASS: ${name}`);
+  } catch (err) {
+    results.push({ name, ok: false, error: err.message });
+    console.error(`FAIL: ${name} -> ${err.message}`);
+    process.exitCode = 1;
+  }
+}
+
+await test('Required core files and directories exist', async () => {
+  const required = [
+    'index.html',
+    'archive.html',
+    'manifest.json',
+    'sw.js',
+    'README.md',
+    'css/styles.css',
+    'js/app.js',
+    'js/archive.js',
+    'js/suggestions.js',
+    'editions/2026-12-10.html',
+    'data/editions.json',
+    'data/learning-history.json',
+    'data/maharashtra-profiles.json'
+  ];
+  for (const rel of required) {
+    await fs.access(path.join(ROOT_DIR, rel));
+  }
+});
+
+await test('Homepage and sample edition contain all 6 news sections + Learning + Archive + Suggestion Box', async () => {
+  const indexHtml = await fs.readFile(path.join(ROOT_DIR, 'index.html'), 'utf8');
+  const editionHtml = await fs.readFile(path.join(EDITIONS_DIR, '2026-12-10.html'), 'utf8');
+
+  for (const html of [indexHtml, editionHtml]) {
+    for (const id of ['india', 'world', 'maharashtra', 'sports', 'entertainment', 'other', 'learn-today', 'previous-editions', 'suggestion-box']) {
+      assert.match(html, new RegExp(`id="${id}"`), `Missing section #${id}`);
+    }
+    assert.doesNotMatch(html, /id="fashion"/i, 'Must not include Fashion section');
+    assert.doesNotMatch(html, /id="science"/i, 'Must not include Science section');
+    assert.doesNotMatch(html, /vertexaisearch\.cloud\.google\.com/, 'Must not expose search redirect links');
+    assert.match(html, /Devendra Fadnavis/);
+    assert.match(html, /Sunetra Pawar/);
+    assert.match(html, /Eknath Shinde/);
+    assert.match(html, /Rohit Pawar/);
+  }
+});
+
+await test('All local asset and edition links in index.html, archive.html, and edition resolve', async () => {
+  const checkFileLinks = async (htmlRel, baseDir) => {
+    const html = await fs.readFile(path.join(ROOT_DIR, htmlRel), 'utf8');
+    const attrs = [...html.matchAll(/(?:href|src)="([^"]+)"/g)].map((m) => m[1]);
+    for (const ref of attrs) {
+      if (/^(https?:|mailto:|#)/.test(ref)) continue;
+      const target = path.resolve(baseDir, ref.split('#')[0]);
+      await fs.access(target);
+    }
+  };
+
+  await checkFileLinks('index.html', ROOT_DIR);
+  await checkFileLinks('archive.html', ROOT_DIR);
+  await checkFileLinks('editions/2026-12-10.html', EDITIONS_DIR);
+});
+
+await test('Archive registry and learning history alternation are valid', async () => {
+  const editionsMeta = JSON.parse(await fs.readFile(path.join(DATA_DIR, 'editions.json'), 'utf8'));
+  const history = JSON.parse(await fs.readFile(path.join(DATA_DIR, 'learning-history.json'), 'utf8'));
+  const edition2026 = JSON.parse(await fs.readFile(path.join(DATA_DIR, 'editions', '2026-12-10.json'), 'utf8'));
+
+  assert.ok(editionsMeta.editions.length >= 1);
+  for (const ed of editionsMeta.editions) {
+    await fs.access(path.join(ROOT_DIR, ed.file));
+  }
+  assert.equal(history.lastCategory, 'FINANCE');
+  assert.equal(history.nextCategory, 'THEORIES_AND_CASE_STUDIES');
+
+  // Verify all 18 stories in sample edition have valid HTTPS source links and required fields
+  let totalStories = 0;
+  for (const sec of edition2026.sections) {
+    for (const s of sec.stories) {
+      totalStories++;
+      assert.match(s.url, /^https:\/\//, `Story ${s.id} must have HTTPS source URL`);
+      assert.ok(s.headline && s.summary && s.whatHappened && s.whyItMatters && s.publishedAt && s.source);
+    }
+  }
+  assert.equal(totalStories, 18);
+});
+
+await test('Daily updater refuses to overwrite existing historical edition by default', async () => {
+  const { runDailyUpdate } = await import('./daily-update.mjs');
+  const res = await runDailyUpdate({ dateStr: '2026-12-10', force: false });
+  assert.equal(res.skipped, true);
+});
+
+await test('RSS parser and deduplicator remove duplicate stories cleanly', async () => {
+  const xml = `
+    <rss><channel>
+      <item><title>India Economy Grows 7.5% in FY27</title><link>https://example.com/a</link><pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate><description>Test 1</description></item>
+      <item><title>India Economy Grows 7.5% in FY27 Update</title><link>https://example.com/b</link><pubDate>Thu, 10 Dec 2026 11:00:00 GMT</pubDate><description>Test 2</description></item>
+      <item><title>Champions League Real Madrid Beats Arsenal</title><link>https://example.com/c</link><pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate><description>Test 3</description></item>
+    </channel></rss>`;
+  const parsed = parseRssItems(xml, 'Test Feed');
+  assert.equal(parsed.length, 3);
+  const deduped = deduplicateItems(parsed);
+  assert.equal(deduped.length, 2);
+});
+
+await test('No API keys or secrets exposed in frontend code', async () => {
+  const files = ['index.html', 'archive.html', 'js/app.js', 'js/archive.js', 'js/suggestions.js', 'sw.js'];
+  for (const f of files) {
+    const text = await fs.readFile(path.join(ROOT_DIR, f), 'utf8');
+    assert.doesNotMatch(text, /AIza[0-9A-Za-z\-_]{20,}/);
+    assert.doesNotMatch(text, /sk-[0-9A-Za-z]{20,}/);
+    assert.doesNotMatch(text, /GEMINI_API_KEY/);
+  }
+});
+
+await test('HTTP Server routes, privacy boundaries, and Suggestion Box persistence work end-to-end', async () => {
+  const suggestionsFile = path.join(DATA_DIR, 'suggestions.json');
+  const backup = await fs.readFile(suggestionsFile, 'utf8');
+  const server = createAppServer();
+
+  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+  const { port } = server.address();
+  const base = `http://127.0.0.1:${port}`;
+
+  try {
+    const homeRes = await fetch(`${base}/`);
+    assert.equal(homeRes.status, 200);
+    const homeHtml = await homeRes.text();
+    assert.match(homeHtml, /The Daily Intelligence Desk/);
+
+    const edRes = await fetch(`${base}/editions/2026-12-10.html`);
+    assert.equal(edRes.status, 200);
+
+    const statusRes = await fetch(`${base}/api/status`);
+    assert.equal(statusRes.status, 200);
+    const statusJson = await statusRes.json();
+    assert.equal(statusJson.updateStatus, 'ok');
+
+    // Private files must not be exposed via HTTP
+    const priv1 = await fetch(`${base}/backend/server.mjs`);
+    assert.equal(priv1.status, 404);
+    const priv2 = await fetch(`${base}/data/suggestions.json`);
+    assert.equal(priv2.status, 404);
+
+    // Invalid suggestion rejected
+    const badRes = await fetch(`${base}/api/suggestions`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ category: 'General', message: 'hi' })
+    });
+    assert.equal(badRes.status, 400);
+
+    // Valid suggestion saved persistently
+    const postRes = await fetch(`${base}/api/suggestions`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        category: 'Maharashtra Politics depth',
+        message: 'Automated verification test: include municipal budget breakdowns.'
+      })
+    });
+    assert.equal(postRes.status, 201);
+    const postJson = await postRes.json();
+    assert.equal(postJson.ok, true);
+
+    const stored = JSON.parse(await fs.readFile(suggestionsFile, 'utf8'));
+    assert.ok(stored.some((s) => s.id === postJson.id && s.message.includes('municipal budget breakdowns')));
+  } finally {
+    await new Promise((resolve) => server.close(resolve));
+    await fs.writeFile(suggestionsFile, backup, 'utf8');
+  }
+});
+
+const failed = results.filter((r) => !r.ok);
+console.log(`\nSummary: ${results.length - failed.length}/${results.length} tests passed.`);

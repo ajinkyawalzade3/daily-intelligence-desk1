@@ -1,0 +1,18 @@
+{
+  "lastSuccessfulUpdate": "2026-12-10T18:10:00+05:30",
+  "updateStatus": "ok",
+  "statusMessage": "All six sections and Day 1 Learning Module published and verified.",
+  "latestDate": "2026-12-10",
+  "editions": [
+    {
+      "date": "2026-12-10",
+      "displayDate": "10 December 2026",
+      "dayOfWeek": "Thursday",
+      "file": "editions/2026-12-10.html",
+      "headline": "Kerala Rejects Delimitation Bill, Nagpur Session Heats Up, and Visa's Tollbooth Economics",
+      "learningCategory": "FINANCE",
+      "learningTopic": "How Visa Makes ~50% Operating Margins Without Lending a Rupee",
+      "storyCount": 18
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Archive — The Daily Intelligence Desk</title>
+  <meta name="description" content="Complete date-based archive of The Daily Intelligence Desk editions and daily learning history." />
+  <meta name="theme-color" content="#131B26" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/icon-192.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-status">
+        <span class="status-dot"></span>
+        <span>Preserved Editions: <strong>1</strong></span>
+      </div>
+      <div class="utility-actions">
+        <a href="./index.html">← Back to Latest Briefing</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="container">
+      <h1 class="masthead-title"><a href="./index.html">The Daily Intelligence Desk</a></h1>
+      <p class="masthead-tagline">Permanent Date-Based Edition Archive &amp; Learning Curriculum Ledger</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="desk-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Daily Editions by Date</h2>
+          <span class="section-kicker">Immutable Historical HTML Files</span>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px;">
+          <input id="archive-search" type="search" placeholder="Search by date, headline, or learning topic..." style="flex:1;min-width:240px;padding:11px 14px;border:1px solid var(--border-strong);border-radius:var(--radius-sm);font-size:0.95rem;" />
+          <select id="archive-filter" style="padding:11px 14px;border:1px solid var(--border-strong);border-radius:var(--radius-sm);font-size:0.95rem;background:#fff;">
+            <option value="all">All Learning Categories</option>
+            <option value="FINANCE">Day Finance</option>
+            <option value="THEORIES_AND_CASE_STUDIES">Day Theories &amp; Case Studies</option>
+          </select>
+        </div>
+
+        <div class="archive-strip" id="archive-list">
+          
+            <a class="edition-pill-card" href="./editions/2026-12-10.html">
+              <span class="edition-tag">Day Finance • Thursday</span>
+              <span class="edition-date-label">10 December 2026</span>
+              <span class="edition-sub"><strong>Briefing:</strong> Kerala Rejects Delimitation Bill, Nagpur Session Heats Up, and Visa&#39;s Tollbooth Economics</span>
+              <span class="edition-sub" style="color:var(--accent-brass);"><strong>Lesson:</strong> How Visa Makes ~50% Operating Margins Without Lending a Rupee</span>
+            </a>
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="desk-section learn-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Learning History</h2>
+          <span class="section-kicker">Next Scheduled Topic: Day Theories & Case Studies</span>
+        </div>
+        <div class="profiles-grid" id="learning-history-list">
+          
+            <div class="profile-card">
+              <span class="profile-role">Day 1 • Finance • 2026-12-10</span>
+              <h4 class="profile-name">How Visa Makes ~50% Operating Margins Without Lending a Rupee</h4>
+            </div>
+          
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p style="margin:0;">Every edition is archived as an immutable static HTML file under <code>editions/YYYY-MM-DD.html</code>.</p>
+    </div>
+  </footer>
+
+  <script src="./js/archive.js"></script>
+</body>
+</html>

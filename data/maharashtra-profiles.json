@@ -1,0 +1,53 @@
+{
+  "updatedAt": "2026-12-10",
+  "profiles": [
+    {
+      "id": "devendra-fadnavis",
+      "name": "Devendra Fadnavis",
+      "currentPosition": "Chief Minister of Maharashtra",
+      "party": "Bharatiya Janata Party (BJP) — Mahayuti Alliance",
+      "background": "A three-time MLA from Nagpur South West and former Mayor of Nagpur, Fadnavis previously served as Chief Minister (2014–2019) and Deputy Chief Minister (2022–2024) before returning as Chief Minister leading the Mahayuti coalition.",
+      "currentRelevance": "Steering the 2026 Nagpur Winter Session, defending the ratification of the Constitution (132nd Amendment) & Delimitation Bill, and overseeing state responses to rural water distress and urban infrastructure."
+    },
+    {
+      "id": "eknath-shinde",
+      "name": "Eknath Shinde",
+      "currentPosition": "Deputy Chief Minister of Maharashtra",
+      "party": "Shiv Sena — Mahayuti Alliance",
+      "background": "A four-time MLA from Kopri-Pachpakhadi (Thane) who rose from grassroots civic politics in Thane. Following the 2022 Shiv Sena split, he served as Chief Minister (2022–2024) before taking charge as Deputy Chief Minister in the current Mahayuti government.",
+      "currentRelevance": "Co-leads the ruling coalition's urban development and regional infrastructure agenda while coordinating Shiv Sena legislators during the Nagpur Winter Session."
+    },
+    {
+      "id": "sunetra-pawar",
+      "name": "Sunetra Pawar",
+      "currentPosition": "Deputy Chief Minister of Maharashtra & NCP President",
+      "party": "Nationalist Congress Party (NCP) — Mahayuti Alliance",
+      "background": "A social worker and former Rajya Sabha MP from Baramati who assumed leadership of the NCP and took oath as Deputy Chief Minister following the passing of her husband, Ajit Pawar, in January 2026.",
+      "currentRelevance": "Leading her first Winter Session as Deputy Chief Minister; she moved Maharashtra's legislative resolution ratifying Parliament's Delimitation Bill while urging NCP legislators to prioritize drought relief."
+    },
+    {
+      "id": "chandrashekhar-bawankule",
+      "name": "Chandrashekhar Bawankule",
+      "currentPosition": "Minister of Revenue, Government of Maharashtra",
+      "party": "Bharatiya Janata Party (BJP)",
+      "background": "A senior Vidarbha BJP leader, former state Energy Minister (2014–2019), and former Maharashtra BJP state president with deep organizational roots in Nagpur district.",
+      "currentRelevance": "Directly intervened on Nagpur's outskirts to negotiate with farmers' protest leader Rohit Pawar, assuring structured talks on pending paddy bonuses and agricultural relief."
+    },
+    {
+      "id": "rohit-pawar",
+      "name": "Rohit Pawar",
+      "currentPosition": "Member of Legislative Assembly (Karjat-Jamkhed)",
+      "party": "NCP (Sharadchandra Pawar) — MVA Opposition",
+      "background": "A two-time MLA from Karjat-Jamkhed and grand-nephew of veteran leader Sharad Pawar, representing the younger leadership tier within the opposition NCP (SP).",
+      "currentRelevance": "Led the 'Nyay Hakk Tractor Morcha' toward Nagpur's Vidhan Bhavan demanding farm loan waivers and drought aid, pausing the march only after securing formal talks with a Monday deadline."
+    },
+    {
+      "id": "sharad-pawar",
+      "name": "Sharad Pawar",
+      "currentPosition": "President, NCP (Sharadchandra Pawar) & Member of Parliament",
+      "party": "NCP (Sharadchandra Pawar) — Maha Vikas Aghadi (MVA)",
+      "background": "A four-time Chief Minister of Maharashtra and former Union Minister who founded the NCP in 1999 and was key to assembling the 2019 Maha Vikas Aghadi (MVA) coalition with Congress and Shiv Sena (UBT).",
+      "currentRelevance": "His party's parliamentary support for the Delimitation Bill sparked sharp friction with MVA partners Congress and Shiv Sena (UBT) at the start of the Nagpur session."
+    }
+  ]
+}

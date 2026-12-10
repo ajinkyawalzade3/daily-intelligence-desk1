@@ -1,0 +1,17 @@
+{
+  "name": "the-daily-intelligence-desk",
+  "version": "1.0.0",
+  "description": "The Daily Intelligence Desk — A Personal News, Context & Daily Learning Platform",
+  "type": "module",
+  "scripts": {
+    "start": "node backend/server.mjs",
+    "fetch": "node backend/fetch-news.mjs",
+    "build": "node backend/generate-edition.mjs",
+    "daily": "node backend/daily-update.mjs",
+    "sync:suggestions": "node backend/sync-suggestions-to-sheets.mjs",
+    "test": "node backend/test-suite.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
