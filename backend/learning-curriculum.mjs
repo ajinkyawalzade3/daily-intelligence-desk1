@@ -111,6 +111,96 @@ const CURRICULUM_BANK = [
       'Higher interest rates squeeze debt-heavy buyout models and reward operational execution over financial engineering.'
     ],
     thoughtQuestion: 'Why do private equity firms prefer boring businesses like waste collection or software maintenance over volatile fashion brands for LBOs?'
+  },
+  {
+    category: 'THEORIES_AND_CASE_STUDIES',
+    slug: 'prisoners-dilemma-nash-equilibrium',
+    title: "The Prisoner's Dilemma & Nash Equilibrium: Why Competitors Get Stuck in Price Wars",
+    hook: 'If two airlines would both earn higher profits by keeping ticket prices steady, why do they constantly slash fares until both bleed money? John Nash proved mathematically why rational players lock themselves into suboptimal outcomes.',
+    simpleExplanation: "In a Prisoner's Dilemma, two players each have a choice to Cooperate (keep prices high / share cleanly) or Defect (undercut / betray). Individually, defecting beats cooperating no matter what the other side does—leading both to a stable trap called a Nash Equilibrium where neither can improve by changing alone.",
+    howItWorks: 'Look at the payoff matrix: if Airline A holds prices steady and Airline B slashes fares, B steals the market. If B holds steady and A slashes, A steals the market. Because undercutting is the dominant move regardless of the rival’s choice, both slash—landing in a low-profit equilibrium worse than mutual restraint.',
+    realWorldExample: 'Think of telecom data wars in India or quick-commerce 10-minute delivery subsidies: every platform knows burning cash on zero-fee delivery hurts industry margins, yet no single player can unilaterally stop without losing active users to rivals.',
+    whyRelevant: 'Game theory helps you distinguish temporary price wars from structural monopolies, and spot when repeated interactions or regulation change one-shot dilemmas into cooperative equilibria.',
+    visualCaption: 'Mutual cooperation yields the highest joint payoff, yet individual incentives pull both players to mutual defection.',
+    visualSvg: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 680 300'><rect width='680' height='300' rx='14' fill='#FAF8F4'/><text x='340' y='34' text-anchor='middle' font-family='Georgia, serif' font-size='18' font-weight='700' fill='#131B26'>PRISONER'S DILEMMA PAYOFF MATRIX</text><rect x='140' y='72' width='190' height='82' fill='#ECFDF5' stroke='#166534' stroke-width='2'/><text x='235' y='105' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='#166534'>Cooperate / Cooperate</text><text x='235' y='128' text-anchor='middle' font-family='monospace' font-size='12' fill='#3B4654'>Best joint outcome (+5, +5)</text><rect x='340' y='72' width='190' height='82' fill='#FEF3C7' stroke='#A65E18' stroke-width='2'/><text x='435' y='105' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='#78350F'>Cooperate / Undercut</text><text x='435' y='128' text-anchor='middle' font-family='monospace' font-size='12' fill='#3B4654'>Temptation payoff (0, +8)</text><rect x='140' y='164' width='190' height='82' fill='#FEF3C7' stroke='#A65E18' stroke-width='2'/><text x='235' y='197' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='#78350F'>Undercut / Cooperate</text><text x='235' y='220' text-anchor='middle' font-family='monospace' font-size='12' fill='#3B4654'>Temptation payoff (+8, 0)</text><rect x='340' y='164' width='190' height='82' fill='#FFF1EB' stroke='#9A3412' stroke-width='2.5'/><text x='435' y='197' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='#9A3412'>Undercut / Undercut</text><text x='435' y='220' text-anchor='middle' font-family='monospace' font-size='12' fill='#9A3412'>Nash Equilibrium (+2, +2)</text></svg>",
+    takeaways: [
+      'A Nash Equilibrium occurs when no player gains by changing strategy unilaterally—even if everyone is worse off.',
+      'Repeated games enable reputation and tit-for-tat cooperation, unlike one-shot interactions.',
+      'In business analysis, look for differentiated moats that escape commodity Prisoner’s Dilemmas.'
+    ],
+    thoughtQuestion: 'What turns a destructive price war into a stable industry—customer switching costs, capacity limits, or regulatory rules?'
+  },
+  {
+    category: 'FINANCE',
+    slug: 'economics-of-an-ipo',
+    title: 'The Economics of an IPO: Book Building, Anchor Investors & Who Actually Makes Money',
+    hook: 'When a hot startup lists on Dalal Street and jumps 40% on Day 1, headlines celebrate a "successful IPO." In reality, a huge Day-1 pop often means the founders left hundreds of crores on the table for institutional flippers.',
+    simpleExplanation: 'An Initial Public Offering (IPO) converts a privately held company into a publicly traded stock—allowing early backers to cash out (Offer for Sale) and the company to raise fresh growth capital (Fresh Issue) through a price-discovery auction called book building.',
+    howItWorks: 'Investment banks value the company and set a price band (say ₹400–₹420). Days before retail investors bid, marquee "Anchor Investors" (mutual funds, sovereign wealth funds) commit at the top price to signal credibility. Then QIBs (institutions), NIIs (high-net-worth), and Retail bid across buckets before shares allot and list.',
+    realWorldExample: 'Notice the split in Indian IPO filings (DRHPs): if 80% of an IPO is an Offer for Sale (OFS), almost none of your money goes into expanding factories or R&D—it buys out early VC/PE funds. If it is mostly Fresh Issue, capital enters the business balance sheet.',
+    whyRelevant: 'Reading the split between Fresh Issue vs. OFS, plus promoter lock-up expiries (30 days / 6 months post-listing), stops you from chasing overhyped listings right before insiders sell.',
+    visualCaption: 'Fresh Issue funds company growth; Offer for Sale transfers existing shareholder stakes to public buyers.',
+    visualSvg: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 680 300'><rect width='680' height='300' rx='14' fill='#FAF8F4'/><text x='340' y='34' text-anchor='middle' font-family='Georgia, serif' font-size='18' font-weight='700' fill='#131B26'>INSIDE AN IPO: WHERE THE MONEY GOES</text><rect x='45' y='82' width='270' height='150' rx='12' fill='#ECFDF5' stroke='#166534' stroke-width='2'/><text x='180' y='114' text-anchor='middle' font-family='sans-serif' font-size='15' font-weight='700' fill='#166534'>FRESH ISSUE</text><text x='180' y='144' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#3B4654'>New shares created</text><text x='180' y='168' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#3B4654'>Cash enters company balance sheet</text><text x='180' y='194' text-anchor='middle' font-family='monospace' font-size='11' fill='#166534'>Funds capex, debt payoff, R&amp;D</text><rect x='365' y='82' width='270' height='150' rx='12' fill='#EBF2F8' stroke='#1E4D7B' stroke-width='2'/><text x='500' y='114' text-anchor='middle' font-family='sans-serif' font-size='15' font-weight='700' fill='#1E4D7B'>OFFER FOR SALE (OFS)</text><text x='500' y='144' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#3B4654'>Existing shares sold</text><text x='500' y='168' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#3B4654'>Cash goes to selling VCs/promoters</text><text x='500' y='194' text-anchor='middle' font-family='monospace' font-size='11' fill='#1E4D7B'>Zero new cash enters company</text></svg>",
+    takeaways: [
+      'Always check Fresh Issue vs. Offer for Sale (OFS) in a DRHP before evaluating an IPO.',
+      'A massive listing pop transfers wealth from issuers to early institutional/allotted buyers, not long-term holders.',
+      'Anchor lock-in expiry dates often create temporary supply shocks weeks after a hyped debut.'
+    ],
+    thoughtQuestion: 'If a profitable company launches a 100% OFS IPO at a peak market multiple, what are its existing insiders signalling?'
+  },
+  {
+    category: 'THEORIES_AND_CASE_STUDIES',
+    slug: 'dunning-kruger-effect',
+    title: 'The Dunning–Kruger Effect: Why Beginners Sound More Confident Than Experts',
+    hook: 'Ever noticed how someone who watched two YouTube videos on macroeconomics sounds far more certain about interest rates than a central bank researcher? Psychologists David Dunning and Justin Kruger found why competence and confidence don’t rise together.',
+    simpleExplanation: 'The Dunning–Kruger Effect is a cognitive bias where people with low skill in a domain overestimate their ability because judging your own mistakes requires the very expertise you lack.',
+    howItWorks: 'Acquiring mastery builds two things at once: skill at doing the task, and awareness of how complex the task really is. Novices miss subtle traps ("unknown unknowns") and hit "Mount Stupid" early; intermediates discover the vast depth they don’t know ("Valley of Despair"); true experts calibrate their uncertainty accurately.',
+    realWorldExample: 'First-time retail traders during a bull market often attribute lucky returns to genius, taking concentrated leverage—only to discover risk management during their first 30% drawdown.',
+    whyRelevant: 'Recognizing Dunning–Kruger keeps you humble in new fields (like AI or investing) and teaches you to trust cautious, nuanced experts over loud certainty.',
+    visualCaption: 'Confidence peaks dangerously early before real domain feedback reveals hidden complexity.',
+    visualSvg: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 680 300'><rect width='680' height='300' rx='14' fill='#FAF8F4'/><text x='340' y='34' text-anchor='middle' font-family='Georgia, serif' font-size='18' font-weight='700' fill='#131B26'>COMPETENCE VS. CONFIDENCE CURVE</text><line x1='70' y1='240' x2='620' y2='240' stroke='#64707D' stroke-width='2'/><line x1='70' y1='65' x2='70' y2='240' stroke='#64707D' stroke-width='2'/><path d='M85 225 Q150 75 215 110 T340 210 T595 115' fill='none' stroke='#1E4D7B' stroke-width='4'/><circle cx='175' cy='96' r='7' fill='#9A3412'/><text x='175' y='80' text-anchor='middle' font-family='monospace' font-size='11' font-weight='700' fill='#9A3412'>Peak Overconfidence</text><circle cx='335' cy='210' r='7' fill='#A65E18'/><text x='335' y='200' text-anchor='middle' font-family='monospace' font-size='11' font-weight='700' fill='#78350F'>Valley of Complexity</text><circle cx='565' cy='125' r='7' fill='#166534'/><text x='550' y='108' text-anchor='middle' font-family='monospace' font-size='11' font-weight='700' fill='#166534'>Calibrated Mastery</text><text x='345' y='272' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#3B4654'>Actual Experience &amp; Domain Knowledge →</text></svg>",
+    takeaways: [
+      'The skills needed to produce a good answer are the same skills needed to recognize a bad one.',
+      'Early wins can mask fragile understanding—seek objective scorecards and peer critique.',
+      'True expertise often sounds more conditional ("it depends on X") than novice confidence.'
+    ],
+    thoughtQuestion: 'In what area of your work or investing right now might you be mistaking early familiarity for deep mastery?'
+  },
+  {
+    category: 'FINANCE',
+    slug: '2008-financial-crisis-anatomy',
+    title: 'How the 2008 Financial Crisis Unfolded: Subprime Mortgages, Leverage & Lehman Brothers',
+    hook: 'How did missed house payments in a few US suburbs freeze ATMs, bank lending, and stock markets from Mumbai to London? Because Wall Street stacked 30-to-1 leverage on top of mortgages nobody checked.',
+    simpleExplanation: 'The 2008 crisis was a chain reaction: banks issued risky "subprime" home loans, bundled them into opaque mortgage-backed securities (MBS/CDOs) rated AAA, and financed those holdings with overnight short-term debt—so when home prices fell, banks became insolvent overnight.',
+    howItWorks: 'Step 1: Originate-to-distribute broke loan quality (no skin in the game). Step 2: Financial engineering sliced risky pools into "safe" tranches, amplified by Credit Default Swaps (CDS). Step 3: When defaults rose, short-term repo lenders panicked and demanded cash collateral, collapsing Bear Stearns and forcing Lehman Brothers into bankruptcy on 15 September 2008.',
+    realWorldExample: 'Even though Indian banks had minimal direct exposure to US subprime loans, global dollar liquidity froze overnight in late 2008—causing foreign institutional outflows from Indian equities and forcing RBI and global central banks to slash rates and inject emergency liquidity.',
+    whyRelevant: 'Every credit boom looks harmless until maturity mismatch (funding long-term illiquid assets with overnight short-term debt) triggers a sudden confidence run.',
+    visualCaption: 'Hidden leverage turned a localized housing downturn into a global interbank liquidity freeze.',
+    visualSvg: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 680 300'><rect width='680' height='300' rx='14' fill='#FAF8F4'/><text x='340' y='34' text-anchor='middle' font-family='Georgia, serif' font-size='18' font-weight='700' fill='#131B26'>2008 CRISIS: THE LEVERAGE DOMINOES</text><rect x='35' y='90' width='140' height='100' rx='8' fill='#EBF2F8' stroke='#1E4D7B' stroke-width='2'/><text x='105' y='132' text-anchor='middle' font-family='sans-serif' font-size='12.5' font-weight='700' fill='#1E4D7B'>1. Subprime Loans</text><text x='105' y='154' text-anchor='middle' font-family='sans-serif' font-size='11' fill='#3B4654'>Weak underwriting</text><rect x='195' y='90' width='140' height='100' rx='8' fill='#FEF3C7' stroke='#A65E18' stroke-width='2'/><text x='265' y='132' text-anchor='middle' font-family='sans-serif' font-size='12.5' font-weight='700' fill='#78350F'>2. MBS &amp; CDOs</text><text x='265' y='154' text-anchor='middle' font-family='sans-serif' font-size='11' fill='#3B4654'>Opaque AAA bundles</text><rect x='355' y='90' width='140' height='100' rx='8' fill='#FFF1EB' stroke='#9A3412' stroke-width='2'/><text x='425' y='132' text-anchor='middle' font-family='sans-serif' font-size='12.5' font-weight='700' fill='#9A3412'>3. 30x Leverage</text><text x='425' y='154' text-anchor='middle' font-family='sans-serif' font-size='11' fill='#3B4654'>Overnight repo debt</text><rect x='515' y='90' width='135' height='100' rx='8' fill='#131B26'/><text x='582' y='132' text-anchor='middle' font-family='sans-serif' font-size='12.5' font-weight='700' fill='#FCD34D'>4. Credit Freeze</text><text x='582' y='154' text-anchor='middle' font-family='sans-serif' font-size='11' fill='#E2E8F0'>Lehman collapses</text></svg>",
+    takeaways: [
+      'Securitization without skin in the game erodes underwriting discipline.',
+      'Maturity mismatch—borrowing short-term to hold illiquid long-term assets—turns small losses into bank runs.',
+      'Global capital markets transmit liquidity shocks rapidly even to economies without direct exposure.'
+    ],
+    thoughtQuestion: 'Where in today’s financial markets (private credit, shadow banks, or sovereign bond leverage) could a similar maturity mismatch be hiding?'
+  },
+  {
+    category: 'THEORIES_AND_CASE_STUDIES',
+    slug: 'monty-hall-conditional-probability',
+    title: 'The Monty Hall Problem: Why Updating on New Information Beats Gut Instinct',
+    hook: 'There are three closed doors: behind one is a car, behind two are goats. You pick Door 1. The host—who knows where the car is—opens Door 3 to reveal a goat and asks: "Want to switch to Door 2?" Almost everyone says 50–50. Almost everyone is wrong.',
+    simpleExplanation: 'Switching doors doubles your chance of winning from 1/3 (33.3%) to 2/3 (66.7%). Why? Because the host didn’t open a random door—he deliberately filtered out a goat from the remaining two doors, concentrating their combined 2/3 probability onto Door 2.',
+    howItWorks: 'When you first pick Door 1, there is a 1/3 chance you picked the car and a 2/3 chance the car is behind Doors 2 or 3. When the host reveals a goat behind Door 3, that 2/3 probability does not vanish—it collapses entirely onto Door 2. Staying keeps your initial 1/3 bet; switching captures the 2/3 bet.',
+    realWorldExample: 'Bayesian updating works the same way in medicine, intelligence analysis, and investing: new evidence isn’t neutral if the filter generating it is informed. When a company’s long-time CFO resigns just before audit season, that isn’t random noise—it updates your probability estimate of accounting risk.',
+    whyRelevant: 'Training your brain to update probabilities when informed filters reveal new facts protects you from flat 50–50 fallacies in high-stakes decisions.',
+    visualCaption: 'The host’s informed choice concentrates the 2/3 probability of the unpicked doors onto the single remaining door.',
+    visualSvg: "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 680 300'><rect width='680' height='300' rx='14' fill='#FAF8F4'/><text x='340' y='34' text-anchor='middle' font-family='Georgia, serif' font-size='18' font-weight='700' fill='#131B26'>MONTY HALL: WHY SWITCHING WINS 2/3</text><rect x='65' y='85' width='150' height='135' rx='10' fill='#EBF2F8' stroke='#1E4D7B' stroke-width='2'/><text x='140' y='132' text-anchor='middle' font-family='Georgia, serif' font-size='18' font-weight='700' fill='#1E4D7B'>DOOR 1</text><text x='140' y='160' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#3B4654'>Your initial pick</text><text x='140' y='186' text-anchor='middle' font-family='monospace' font-size='13' font-weight='700' fill='#1E4D7B'>Stay: 33.3%</text><rect x='265' y='85' width='150' height='135' rx='10' fill='#ECFDF5' stroke='#166534' stroke-width='3'/><text x='340' y='132' text-anchor='middle' font-family='Georgia, serif' font-size='18' font-weight='700' fill='#166534'>DOOR 2</text><text x='340' y='160' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#3B4654'>Filtered survivor</text><text x='340' y='186' text-anchor='middle' font-family='monospace' font-size='13' font-weight='700' fill='#166534'>Switch: 66.7%</text><rect x='465' y='85' width='150' height='135' rx='10' fill='#F3EFE6' stroke='#C9C0B0' stroke-width='2' stroke-dasharray='5 4'/><text x='540' y='132' text-anchor='middle' font-family='Georgia, serif' font-size='18' font-weight='700' fill='#64707D'>DOOR 3</text><text x='540' y='160' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#64707D'>Host shows GOAT</text><text x='540' y='186' text-anchor='middle' font-family='monospace' font-size='12' fill='#64707D'>0% (eliminated)</text></svg>",
+    takeaways: [
+      'Two remaining options are NOT automatically 50–50 when one survived an informed elimination.',
+      'Ask how information was filtered before treating a reveal as neutral.',
+      'Bayesian updating—adjusting odds as non-random evidence arrives—beats static intuition.'
+    ],
+    thoughtQuestion: 'When you read news or stock tips, how often do you see only the surviving "Door 2" winners while the eliminated failures are hidden?'
   }
 ];
 
@@ -136,12 +226,21 @@ export async function getNextLearningTopic(dateStr) {
     }
   }
 
-  const candidate = CURRICULUM_BANK.find(
+  let candidate = CURRICULUM_BANK.find(
     (item) => item.category === targetCategory && !coveredSlugs.has(item.slug)
   );
 
+  // Graceful fallback if all built-in entries are covered and no AI key is active: pick least-recently-used topic in category
   if (!candidate) {
-    throw new Error(`No uncovered learning topic left in ${targetCategory}; add new curriculum entries or configure GEMINI_API_KEY.`);
+    const categoryBank = CURRICULUM_BANK.filter((item) => item.category === targetCategory);
+    if (categoryBank.length === 0) {
+      throw new Error(`No curriculum entries configured for ${targetCategory}.`);
+    }
+    const lastSeenIndex = new Map();
+    coveredTopics.forEach((t, idx) => lastSeenIndex.set(t.slug, idx));
+    candidate = categoryBank
+      .slice()
+      .sort((a, b) => (lastSeenIndex.get(a.slug) ?? -1) - (lastSeenIndex.get(b.slug) ?? -1))[0];
   }
 
   return {

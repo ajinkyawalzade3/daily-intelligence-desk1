@@ -137,12 +137,23 @@ await test('RSS parser and deduplicator remove duplicate stories cleanly', async
     <rss><channel>
       <item><title>India Economy Grows 7.5% in FY27</title><link>https://example.com/a</link><pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate><description>Test 1</description></item>
       <item><title>India Economy Grows 7.5% in FY27 Update</title><link>https://example.com/b</link><pubDate>Thu, 10 Dec 2026 11:00:00 GMT</pubDate><description>Test 2</description></item>
-      <item><title>Champions League Real Madrid Beats Arsenal</title><link>https://example.com/c</link><pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate><description>Test 3</description></item>
+      <item><title>SIM binding mandatory for WhatsApp messaging apps from Jan 1</title><link>https://example.com/c</link><pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate><description>Government mandates SIM binding for messaging app accounts from January 1.</description></item>
+      <item><title>Messaging apps to enforce SIM binding for accounts from January 1</title><link>https://example.com/d</link><pubDate>Sat, 12 Dec 2026 18:00:00 GMT</pubDate><description>New and existing accounts on messaging apps must comply with SIM-binding from January 1.</description></item>
+      <item><title>Champions League Real Madrid Beats Arsenal</title><link>https://example.com/e</link><pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate><description>Test 3</description></item>
     </channel></rss>`;
   const parsed = parseRssItems(xml, 'Test Feed');
-  assert.equal(parsed.length, 3);
+  assert.equal(parsed.length, 5);
   const deduped = deduplicateItems(parsed);
-  assert.equal(deduped.length, 2);
+  assert.equal(deduped.length, 3);
+});
+
+await test('Maharashtra ranking prioritizes governance stories over generic crime blotter', async () => {
+  const { rankCandidatesForCategory } = await import('./daily-update.mjs');
+  const ranked = rankCandidatesForCategory([
+    { title: 'Two killed, two injured as man opens fire', summary: 'Police investigate altercation', pubDate: new Date().toUTCString() },
+    { title: 'CM Devendra Fadnavis reviews Nagpur Winter Session BMC fund plan', summary: 'Assembly debates cabinet proposals and municipal allocations', pubDate: new Date().toUTCString() }
+  ], 'maharashtra');
+  assert.match(ranked[0].title, /Fadnavis/);
 });
 
 await test('No API keys or secrets exposed in frontend code', async () => {

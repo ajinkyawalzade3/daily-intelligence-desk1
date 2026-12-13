@@ -69,32 +69,43 @@ export function normalizeHeadline(title = '') {
   return title
     .toLowerCase()
     .replace(/[^a-z0-9\s]/g, ' ')
-    .replace(/\b(the|a|an|in|on|at|to|for|of|with|by|as|from|over|after|amid)\b/g, ' ')
+    .replace(/\b(the|a|an|in|on|at|to|for|of|with|by|as|from|over|after|amid|into|says|report|reports|live|updates|update|how|why|what|when|will|new|after|for|and|are|was|were|has|have|had)\b/g, ' ')
+    .replace(/\b([a-z]{4,}?)(?:ing|ed|es|ian|s)\b/g, '$1')
     .replace(/\s+/g, ' ')
     .trim();
 }
 
 export function deduplicateItems(items) {
   const seenUrls = new Set();
-  const seenTitles = [];
+  const seenDocs = [];
   const unique = [];
 
   for (const item of items) {
     const cleanUrl = item.link.split('?')[0].replace(/\/+$/, '');
     if (seenUrls.has(cleanUrl)) continue;
 
-    const norm = normalizeHeadline(item.title);
-    const words = new Set(norm.split(' ').filter((w) => w.length > 2));
-    const isDuplicate = seenTitles.some((prevWords) => {
-      if (words.size === 0 || prevWords.size === 0) return false;
-      let overlap = 0;
-      for (const w of words) if (prevWords.has(w)) overlap++;
-      return overlap / Math.min(words.size, prevWords.size) >= 0.65;
+    const titleNorm = normalizeHeadline(item.title);
+    const titleWords = new Set(titleNorm.split(' ').filter((w) => w.length > 2));
+    const combinedNorm = normalizeHeadline(`${item.title} ${(item.summary || '').slice(0, 140)}`);
+    const combinedWords = new Set(combinedNorm.split(' ').filter((w) => w.length > 3));
+
+    const isDuplicate = seenDocs.some((prev) => {
+      if (titleWords.size > 0 && prev.titleWords.size > 0) {
+        let titleOverlap = 0;
+        for (const w of titleWords) if (prev.titleWords.has(w)) titleOverlap++;
+        if (titleOverlap / Math.min(titleWords.size, prev.titleWords.size) >= 0.5) return true;
+      }
+      if (combinedWords.size >= 4 && prev.combinedWords.size >= 4) {
+        let combinedOverlap = 0;
+        for (const w of combinedWords) if (prev.combinedWords.has(w)) combinedOverlap++;
+        if (combinedOverlap / Math.min(combinedWords.size, prev.combinedWords.size) >= 0.45) return true;
+      }
+      return false;
     });
 
     if (isDuplicate) continue;
     seenUrls.add(cleanUrl);
-    seenTitles.push(words);
+    seenDocs.push({ titleWords, combinedWords });
     unique.push(item);
   }
   return unique;
