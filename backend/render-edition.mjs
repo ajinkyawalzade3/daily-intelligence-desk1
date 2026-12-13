@@ -384,6 +384,7 @@ export function renderEditionHtml(edition, { profiles, editionsMeta, basePrefix 
     </div>
   </div>
 
+  <script src="${basePrefix}js/config.js"></script>
   <script src="${basePrefix}js/app.js"></script>
   <script src="${basePrefix}js/suggestions.js"></script>
 </body>

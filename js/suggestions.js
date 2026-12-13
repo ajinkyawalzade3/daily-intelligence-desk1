@@ -34,7 +34,19 @@
       return;
     }
 
-    const endpoint = window.INTEL_DESK_SUGGESTIONS_ENDPOINT || '/api/suggestions';
+    const configuredEndpoint = (window.INTEL_DESK_SUGGESTIONS_ENDPOINT || '').trim();
+    const isGitHubPages = location.hostname.endsWith('github.io');
+
+    if (isGitHubPages && !configuredEndpoint) {
+      showStatus(
+        'error',
+        'Google Sheet endpoint is not linked yet. Deploy backend/apps-script/Code.gs as a Google Apps Script Web App and set its URL in js/config.js.'
+      );
+      return;
+    }
+
+    const endpoint = configuredEndpoint || '/api/suggestions';
+    const isAppsScript = /script\.google\.com/i.test(endpoint);
     submitBtn.disabled = true;
     const originalText = submitBtn.textContent;
     submitBtn.textContent = 'Saving feedback...';
@@ -42,7 +54,8 @@
     try {
       const res = await fetch(endpoint, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        // Apps Script Web Apps reject CORS preflight on application/json; text/plain sends a simple request cleanly
+        headers: { 'Content-Type': isAppsScript ? 'text/plain;charset=utf-8' : 'application/json' },
         body: JSON.stringify({
           category,
           message,
@@ -57,8 +70,8 @@
       }
 
       form.reset();
-      const targetNote = payload.sheetSynced
-        ? 'Saved persistently to the editorial log and synced with Google Sheets.'
+      const targetNote = payload.sheetSynced || isAppsScript
+        ? 'Saved persistently to your Google Sheet.'
         : 'Saved persistently to data/suggestions.json for the next improvement cycle.';
       showStatus('success', `Thank you! Suggestion #${payload.id} recorded. ${targetNote}`);
     } catch (err) {

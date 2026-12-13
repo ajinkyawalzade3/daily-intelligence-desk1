@@ -4,6 +4,7 @@ const CORE_ASSETS = [
   './index.html',
   './archive.html',
   './css/styles.css',
+  './js/config.js',
   './js/app.js',
   './js/archive.js',
   './js/suggestions.js',

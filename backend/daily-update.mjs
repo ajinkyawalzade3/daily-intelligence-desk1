@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CATEGORIES, DATA_DIR, EDITIONS_DIR } from './config.mjs';
+import { enrichCategoryWithAi, isAiConfigured } from './ai-enricher.mjs';
 import { fetchAllCategories } from './fetch-news.mjs';
 import { getNextLearningTopic, recordLearningTopic } from './learning-curriculum.mjs';
 import { buildEditionOutputs } from './render-edition.mjs';
@@ -79,15 +80,41 @@ export async function runDailyUpdate({ dateStr = getTodayIST(), force = false } 
     return { ok: false, preservedPrevious: true, dateStr };
   }
 
-  const sections = CATEGORIES.map((cat) => {
-    const items = (fetched.categories[cat.id] || []).slice(0, cat.maxItems);
-    return {
+  const profilesData = JSON.parse(
+    await fs.readFile(path.join(DATA_DIR, 'maharashtra-profiles.json'), 'utf8')
+  );
+  const aiEnabled = isAiConfigured();
+
+  const sections = [];
+  for (const cat of CATEGORIES) {
+    const rawCandidates = fetched.categories[cat.id] || [];
+    let stories = null;
+
+    if (aiEnabled && rawCandidates.length > 0) {
+      try {
+        stories = await enrichCategoryWithAi({
+          categoryId: cat.id,
+          categoryLabel: cat.label,
+          candidates: rawCandidates,
+          profiles: profilesData.profiles || []
+        });
+      } catch (err) {
+        console.warn(`AI enrichment failed for ${cat.id}, falling back to RSS:`, err.message);
+      }
+    }
+
+    if (!stories) {
+      const items = rawCandidates.slice(0, cat.maxItems);
+      stories = items.map((it, idx) => toBriefStory(it, cat.id, cat.label, idx === 0));
+    }
+
+    sections.push({
       id: cat.id,
       title: cat.label,
       kicker: cat.label,
-      stories: items.map((it, idx) => toBriefStory(it, cat.id, cat.label, idx === 0))
-    };
-  });
+      stories
+    });
+  }
 
   const learningTopic = await getNextLearningTopic(dateStr);
   const storyCount = sections.reduce((sum, s) => sum + s.stories.length, 0);

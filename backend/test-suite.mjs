@@ -26,6 +26,7 @@ await test('Required core files and directories exist', async () => {
     'sw.js',
     'README.md',
     'css/styles.css',
+    'js/config.js',
     'js/app.js',
     'js/archive.js',
     'js/suggestions.js',
@@ -101,6 +102,15 @@ await test('Daily updater refuses to overwrite existing historical edition by de
   const { runDailyUpdate } = await import('./daily-update.mjs');
   const res = await runDailyUpdate({ dateStr: '2026-12-10', force: false });
   assert.equal(res.skipped, true);
+});
+
+await test('Learning curriculum selects next alternating topic without repeating', async () => {
+  const { getNextLearningTopic } = await import('./learning-curriculum.mjs');
+  const next = await getNextLearningTopic('2026-12-11');
+  assert.equal(next.category, 'THEORIES_AND_CASE_STUDIES');
+  assert.equal(next.dayNumber, 2);
+  assert.ok(next.visualSvg.startsWith('<svg'));
+  assert.equal(next.takeaways.length, 3);
 });
 
 await test('RSS parser and deduplicator remove duplicate stories cleanly', async () => {

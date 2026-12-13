@@ -1,17 +1,17 @@
 # Project Progress & Continuous Improvement Log
 
-Last Updated: 2026-12-10
+Last Updated: 2026-12-13
 
 ## Completed Tasks
 - [x] Inspected environment, tools (Node.js v26.15.0), and authenticated plugins (`gsheets`, `gdrive`).
 - [x] Verified real December 10, 2026 news across India, World, Maharashtra Politics, Sports, Movies & Entertainment, and Other Interesting Developments via live RSS feeds (18/18 feeds healthy) and multi-source checks.
 - [x] Verified current Maharashtra leadership positions (CM Devendra Fadnavis, Dy CMs Eknath Shinde and Sunetra Pawar, Revenue Minister Chandrashekhar Bawankule, Opposition MLA Rohit Pawar, veteran leader Sharad Pawar) in `data/maharashtra-profiles.json`.
-- [x] Built responsive editorial UI (`css/styles.css`), PWA manifest (`manifest.json`), offline Service Worker (`sw.js`), and progressive JS (`js/app.js`, `js/archive.js`, `js/suggestions.js`).
+- [x] Built responsive editorial UI (`css/styles.css`), PWA manifest (`manifest.json`), offline Service Worker (`sw.js`), and progressive JS (`js/config.js`, `js/app.js`, `js/archive.js`, `js/suggestions.js`).
 - [x] Built complete Day 1 sample edition (`editions/2026-12-10.html`), `index.html`, and `archive.html` via deterministic renderer (`backend/render-edition.mjs`).
 - [x] Included Day 1 Finance Learning Module (*How Visa Makes ~50% Operating Margins Without Lending a Rupee*) with custom SVG Four-Party diagram and `data/learning-history.json` alternating ledger.
-- [x] Implemented Suggestion Box backend (`POST /api/suggestions` -> `data/suggestions.json` + optional Google Sheets webhook/sync).
-- [x] Implemented automated daily pipeline (`backend/daily-update.mjs`) + GitHub Actions schedule (`.github/workflows/daily-briefing.yml`) with non-overwrite protection and failure-fallback status banner.
-- [x] Verified 8/8 automated tests (`backend/test-suite.mjs`) and 18/18 live RSS feeds (`backend/fetch-news.mjs`).
+- [x] Implemented Suggestion Box backend (`POST /api/suggestions` -> `data/suggestions.json` + CORS-safe Google Apps Script Web App support via `js/config.js`).
+- [x] Wired optional server-side Gemini AI enrichment (`backend/ai-enricher.mjs`) into `backend/daily-update.mjs` and `backend/learning-curriculum.mjs`, plus expanded built-in fallback curriculum to 6 upcoming lessons.
+- [x] Verified 9/9 automated tests (`backend/test-suite.mjs`) and deployed static site live to GitHub Pages.
 
 ## Pending Tasks / Optional Deployment
 - [ ] Push to GitHub and deploy to a public HTTPS host (Vercel or Cloudflare Pages) for anywhere mobile access and automated 06:00 AM IST daily runs.
