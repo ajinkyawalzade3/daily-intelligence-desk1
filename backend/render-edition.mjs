@@ -12,21 +12,61 @@ function escapeHtml(str = '') {
     .replace(/'/g, '&#39;');
 }
 
+function highlightKeyPhrase(text = '') {
+  const escaped = escapeHtml(text);
+  // Highlight monetary amounts, percentages, numbers with units, and dates cleanly
+  return escaped.replace(
+    /((?:₹|\$|€)?\d[\d,.]*(?:\s?(?:crore|lakh|billion|million|bps|%|km|hours?|months?|years?))?|\b\d{1,2}\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{4}\b)/gi,
+    '<mark class="hl">$1</mark>'
+  );
+}
+
+function deriveKeyPoints(story) {
+  if (Array.isArray(story.keyPoints) && story.keyPoints.length > 0) {
+    return story.keyPoints.slice(0, 3);
+  }
+  const points = [];
+  const summarySentences = String(story.summary || '')
+    .split(/(?<=[.!?])\s+/)
+    .map((s) => s.trim())
+    .filter((s) => s.length > 15);
+
+  if (summarySentences[0]) points.push(summarySentences[0]);
+  if (story.whyItMatters && !String(story.whyItMatters).startsWith('Selected from ')) {
+    const whyFirst = String(story.whyItMatters).split(/(?<=[.!?])\s+/)[0];
+    if (whyFirst && whyFirst !== summarySentences[0]) points.push(whyFirst);
+  } else if (summarySentences[1]) {
+    points.push(summarySentences[1]);
+  }
+  if (points.length === 0) points.push(story.headline);
+  return points.slice(0, 3);
+}
+
+function getInitials(name = '') {
+  return name
+    .split(/\s+/)
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((w) => w[0].toUpperCase())
+    .join('');
+}
+
 function renderStoryCard(story) {
   const catClass = `cat-${story.category || 'india'}`;
   const featuredClass = story.featured ? 'featured' : '';
   const ep = story.epistemic || {};
+  const keyPoints = deriveKeyPoints(story);
 
   const imageHtml = story.image
     ? `<img src="${escapeHtml(story.image)}" alt="${escapeHtml(story.headline)}" loading="lazy" data-category="${escapeHtml(story.category)}" />`
     : `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="${escapeHtml(story.categoryLabel)}">
-        <rect width="800" height="500" fill="#F3EFE6"/>
-        <text x="400" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#1E4D7B">${escapeHtml(story.categoryLabel)}</text>
-        <text x="400" y="280" text-anchor="middle" font-family="monospace" font-size="16" fill="#64707D">SOURCE VERIFIED BRIEFING</text>
+        <rect width="800" height="500" fill="#F4EFE5"/>
+        <text x="400" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#212E4B">${escapeHtml(story.categoryLabel)}</text>
+        <text x="400" y="280" text-anchor="middle" font-family="monospace" font-size="16" fill="#6C788B">SOURCE VERIFIED BRIEFING</text>
       </svg>`;
 
   return `
-    <article class="story-card ${featuredClass}" id="${escapeHtml(story.id)}">
+    <article class="story-card ${featuredClass}" id="${escapeHtml(story.id)}" data-cat="${escapeHtml(story.category)}">
       <div class="story-media">
         ${imageHtml}
         ${story.imageCaption ? `<div class="media-caption">${escapeHtml(story.imageCaption)}</div>` : ''}
@@ -37,6 +77,14 @@ function renderStoryCard(story) {
           <span class="story-date">Published: ${escapeHtml(story.publishedAt)}</span>
         </div>
         <h3 class="story-headline">${escapeHtml(story.headline)}</h3>
+
+        <div class="key-points-box">
+          <span class="key-points-label">Key Takeaways</span>
+          <ul class="key-points-list">
+            ${keyPoints.map((kp) => `<li>${highlightKeyPhrase(kp)}</li>`).join('')}
+          </ul>
+        </div>
+
         <p class="story-summary">${escapeHtml(story.summary)}</p>
 
         <details class="story-dossier-inline">
@@ -74,41 +122,187 @@ function renderStoryCard(story) {
   `;
 }
 
-function renderMaharashtraProfiles(profiles) {
+function renderLeaderMiniCard(leader) {
+  const initials = getInitials(leader.name);
+  const avatarHtml = leader.photo
+    ? `<img class="who-avatar" src="${escapeHtml(leader.photo)}" alt="${escapeHtml(leader.name)}" loading="lazy" data-initials="${escapeHtml(initials)}" />`
+    : `<div class="who-avatar-fallback">${escapeHtml(initials)}</div>`;
+
   return `
-    <div class="profiles-panel" id="maharashtra-profiles">
-      <div class="profiles-panel-head">
-        <h3>Who's Who in Maharashtra Politics — Neutral Context Dossier</h3>
-        <span class="section-kicker">Verified Leadership Roles • Updated Dec 2026</span>
-      </div>
-      <div class="profiles-grid">
-        ${profiles
-          .map(
-            (p) => `
-          <div class="profile-card">
-            <h4 class="profile-name">${escapeHtml(p.name)}</h4>
-            <span class="profile-role">${escapeHtml(p.currentPosition)} • ${escapeHtml(p.party)}</span>
-            <p><strong>Background:</strong> ${escapeHtml(p.background)}</p>
-            <p style="margin-top:6px;"><strong>Current Relevance:</strong> ${escapeHtml(p.currentRelevance)}</p>
-          </div>
-        `
-          )
-          .join('')}
+    <div class="who-mini-card">
+      ${avatarHtml}
+      <div class="who-info">
+        <h4 class="who-name">${escapeHtml(leader.name)}</h4>
+        <span class="who-role">${escapeHtml(leader.role)}</span>
+        <p class="who-note">${escapeHtml(leader.note)}</p>
       </div>
     </div>
   `;
 }
 
-export function renderEditionHtml(edition, { profiles, editionsMeta, basePrefix = './' }) {
+function renderInlineMaharashtraWho(whosWhoGroups) {
+  const mhGroup = (whosWhoGroups || []).find((g) => g.id === 'maharashtra');
+  if (!mhGroup) return '';
+  return `
+    <div class="mh-inline-who" id="maharashtra-profiles">
+      <div class="mh-inline-who-head">
+        <h3>Who's Who in Maharashtra Politics</h3>
+        <button type="button" class="btn-jump-tab" data-tab-target="whos-who">See India &amp; World Leaders →</button>
+      </div>
+      <div class="whoswho-grid">
+        ${mhGroup.leaders.map(renderLeaderMiniCard).join('')}
+      </div>
+    </div>
+  `;
+}
+
+function renderWhosWhoSection(whosWho) {
+  const groups = whosWho.groups || [];
+  return `
+    <section class="desk-section tab-panel" id="whos-who">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Know Who's Who — Leaders &amp; Key Figures</h2>
+          <span class="section-kicker">Compact Visual Reference • Maharashtra • India • World</span>
+        </div>
+
+        <div class="whoswho-filter-bar" role="group" aria-label="Filter leaders by region">
+          <button type="button" class="who-pill active" data-who-filter="all">All Regions</button>
+          <button type="button" class="who-pill" data-who-filter="maharashtra">Maharashtra</button>
+          <button type="button" class="who-pill" data-who-filter="india">India</button>
+          <button type="button" class="who-pill" data-who-filter="world">World</button>
+        </div>
+
+        ${groups
+          .map(
+            (g) => `
+          <div class="whoswho-group" data-group="${escapeHtml(g.id)}">
+            <h3 class="whoswho-group-title">
+              <span>${escapeHtml(g.title)}</span>
+              <span class="whoswho-group-sub">${escapeHtml(g.subtitle)}</span>
+            </h3>
+            <div class="whoswho-grid">
+              ${g.leaders.map(renderLeaderMiniCard).join('')}
+            </div>
+          </div>
+        `
+          )
+          .join('')}
+      </div>
+    </section>
+  `;
+}
+
+function renderHeadlinesTab(edition) {
+  // Ordered cleanly: World -> Maharashtra Politics -> India & Finance -> Sports -> Movies & Entertainment -> Other
+  const HEADLINES_ORDER = ['world', 'maharashtra', 'india', 'sports', 'entertainment', 'other'];
+  const sectionMap = new Map((edition.sections || []).map((s) => [s.id, s]));
+  const orderedSections = HEADLINES_ORDER.map((id) => sectionMap.get(id)).filter(Boolean);
+  const lm = edition.learningModule;
+
+  return `
+    <section class="headlines-board tab-panel" id="headlines">
+      <div class="container">
+        <div class="headlines-hero">
+          <div>
+            <div class="intro-eyebrow">Today's Headlines • ${escapeHtml(edition.displayDate)}</div>
+            <h2 class="intro-lead">${escapeHtml(edition.introHeadline)}</h2>
+            <p class="intro-note">${escapeHtml(edition.introMessage)}</p>
+            <div class="reading-badges">
+              <span class="meta-chip">⏱ ${escapeHtml(edition.readingMinutes)} briefing</span>
+              <span class="meta-chip">✦ Key points highlighted</span>
+              <span class="meta-chip">✓ Verified sources</span>
+            </div>
+          </div>
+          <aside class="highlights-box" aria-label="At a Glance">
+            <h3 class="highlights-title">Today At a Glance</h3>
+            <ul class="highlights-list">
+              ${(edition.highlights || [])
+                .map((h) => `<li><strong>${escapeHtml(h.tag)}:</strong> ${highlightKeyPhrase(h.text)}</li>`)
+                .join('')}
+            </ul>
+          </aside>
+        </div>
+
+        <div class="headlines-grid">
+          ${orderedSections
+            .map(
+              (sec) => `
+            <div class="headline-group-card" data-cat="${escapeHtml(sec.id)}">
+              <div class="headline-group-head">
+                <h3>${escapeHtml(sec.title)}</h3>
+                <button type="button" class="btn-jump-tab" data-tab-target="${escapeHtml(sec.id)}">Open Section →</button>
+              </div>
+              <ul class="headline-items">
+                ${(sec.stories || [])
+                  .map((s) => {
+                    const pts = deriveKeyPoints(s).slice(0, 2);
+                    return `
+                    <li class="headline-item">
+                      <h4 class="headline-item-title">${escapeHtml(s.headline)}</h4>
+                      <ul class="headline-stress-list">
+                        ${pts.map((p) => `<li>${highlightKeyPhrase(p)}</li>`).join('')}
+                      </ul>
+                      <div class="headline-item-meta">
+                        <span>${escapeHtml(s.source)} • ${escapeHtml(s.publishedAt)}</span>
+                        <div class="headline-mini-actions">
+                          <button type="button" class="link-chip btn-brief" data-story-id="${escapeHtml(s.id)}">Full Brief</button>
+                          <a class="link-chip" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">Source ↗</a>
+                        </div>
+                      </div>
+                    </li>
+                  `;
+                  })
+                  .join('')}
+              </ul>
+            </div>
+          `
+            )
+            .join('')}
+        </div>
+
+        <div class="headlines-bottom-strip">
+          <div class="promo-card">
+            <div>
+              <span class="learn-badge">${escapeHtml(lm.categoryLabel)}</span>
+              <h3 style="font-family:var(--font-serif);margin:10px 0 6px;font-size:1.3rem;">${escapeHtml(lm.title)}</h3>
+              <p style="margin:0;font-size:0.9rem;color:var(--ink-secondary);">${escapeHtml(lm.hook)}</p>
+            </div>
+            <div>
+              <button type="button" class="btn-brief" data-tab-target="learn-today">Read Today's 6-Min Lesson →</button>
+            </div>
+          </div>
+          <div class="promo-card whoswho-promo">
+            <div>
+              <span class="cat-badge cat-india">Know Who's Who</span>
+              <h3 style="font-family:var(--font-serif);margin:10px 0 6px;font-size:1.25rem;">Maharashtra, India &amp; World Leaders</h3>
+              <p style="margin:0;font-size:0.9rem;color:var(--ink-secondary);">Crisp photo reference cards explaining who each minister, central banker, and global leader is—and why they matter right now.</p>
+            </div>
+            <div>
+              <button type="button" class="btn-brief" data-tab-target="whos-who">Open Who's Who →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  `;
+}
+
+export function renderEditionHtml(edition, { whosWho, editionsMeta, basePrefix = './' }) {
   const isArchivePage = basePrefix !== './';
   const lm = edition.learningModule;
 
-  const sectionsHtml = edition.sections
+  // Order full sections cleanly: World, Maharashtra, India, Sports, Entertainment, Other
+  const SECTION_ORDER = ['world', 'maharashtra', 'india', 'sports', 'entertainment', 'other'];
+  const sectionMap = new Map((edition.sections || []).map((s) => [s.id, s]));
+  const orderedSections = SECTION_ORDER.map((id) => sectionMap.get(id)).filter(Boolean);
+
+  const sectionsHtml = orderedSections
     .map((sec) => {
       const isMh = sec.id === 'maharashtra';
       const stories = sec.stories || [];
       return `
-        <section class="desk-section ${isMh ? 'maharashtra-desk' : ''}" id="${escapeHtml(sec.id)}">
+        <section class="desk-section tab-panel" id="${escapeHtml(sec.id)}">
           <div class="container">
             <div class="section-header">
               <h2 class="section-title">${escapeHtml(sec.title)}</h2>
@@ -119,7 +313,7 @@ export function renderEditionHtml(edition, { profiles, editionsMeta, basePrefix 
                 ? `<p style="color:var(--ink-muted);">No verified major developments recorded in this category for ${escapeHtml(edition.displayDate)}.</p>`
                 : `<div class="story-grid">${stories.map(renderStoryCard).join('')}</div>`
             }
-            ${isMh ? renderMaharashtraProfiles(profiles) : ''}
+            ${isMh ? renderInlineMaharashtraWho(whosWho.groups) : ''}
           </div>
         </section>
       `;
@@ -146,8 +340,8 @@ export function renderEditionHtml(edition, { profiles, editionsMeta, basePrefix 
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Daily Intelligence Desk — ${escapeHtml(edition.displayDate)}</title>
-  <meta name="description" content="Daily personal intelligence briefing for ${escapeHtml(edition.displayDate)}: India, World, Maharashtra Politics, Sports, Cinema, and Daily Learning." />
-  <meta name="theme-color" content="#131B26" />
+  <meta name="description" content="Daily personal intelligence briefing for ${escapeHtml(edition.displayDate)}: Headlines, World, Maharashtra Politics, India & Finance, Sports, Cinema, Who's Who, and Daily Learning." />
+  <meta name="theme-color" content="#212E4B" />
   <link rel="manifest" href="${basePrefix}manifest.json" />
   <link rel="icon" type="image/svg+xml" href="${basePrefix}assets/icons/icon-192.svg" />
   <link rel="apple-touch-icon" href="${basePrefix}assets/icons/icon-192.svg" />
@@ -161,7 +355,7 @@ export function renderEditionHtml(edition, { profiles, editionsMeta, basePrefix 
     <div class="container utility-inner">
       <div class="utility-status">
         <span class="status-dot" id="status-dot"></span>
-        <span>Last Updated: <strong id="last-updated-text">${escapeHtml(editionsMeta.lastSuccessfulUpdate || edition.date)}</strong></span>
+        <span>Updated: <strong id="last-updated-text">${escapeHtml(editionsMeta.lastSuccessfulUpdate || edition.date)}</strong></span>
         <span>•</span>
         <span>Edition #${edition.editionNumber}</span>
       </div>
@@ -182,29 +376,31 @@ export function renderEditionHtml(edition, { profiles, editionsMeta, basePrefix 
         </div>
         <div>
           <h1 class="masthead-title"><a href="${basePrefix}index.html">The Daily Intelligence Desk</a></h1>
-          <p class="masthead-tagline">Curated Context, Grounded Reporting &amp; Daily Intellectual Compounding</p>
+          <p class="masthead-tagline">Calm Context, Highlighted Takeaways &amp; Daily Learning</p>
         </div>
         <div class="masthead-meta-right">
           Reading Time: ${escapeHtml(edition.readingMinutes)}<br/>
-          18 Verified Briefs + 1 Deep Lesson
+          ${(edition.sections || []).reduce((n, s) => n + (s.stories?.length || 0), 0)} Verified Briefs + 1 Deep Lesson
         </div>
       </div>
     </div>
   </header>
 
-  <nav class="section-nav-wrap" aria-label="Briefing sections">
+  <nav class="section-nav-wrap" aria-label="Briefing tabs">
     <div class="container">
       <div class="section-nav">
-        <a class="nav-pill active" href="#highlights">Highlights</a>
-        <a class="nav-pill" href="#india">India</a>
-        <a class="nav-pill" href="#world">World</a>
-        <a class="nav-pill" href="#maharashtra">Maharashtra Politics</a>
-        <a class="nav-pill" href="#sports">Sports</a>
-        <a class="nav-pill" href="#entertainment">Movies &amp; Entertainment</a>
-        <a class="nav-pill" href="#other">Other Developments</a>
-        <a class="nav-pill nav-learn" href="#learn-today">Learn Something New</a>
-        <a class="nav-pill" href="#previous-editions">Archive</a>
-        <a class="nav-pill" href="#suggestion-box">Suggestions</a>
+        <a class="nav-pill nav-headlines active" href="#headlines" data-tab-target="headlines">Headlines</a>
+        <a class="nav-pill" href="#world" data-tab-target="world">World</a>
+        <a class="nav-pill" href="#maharashtra" data-tab-target="maharashtra">Maharashtra</a>
+        <a class="nav-pill" href="#india" data-tab-target="india">India &amp; Finance</a>
+        <a class="nav-pill" href="#sports" data-tab-target="sports">Sports</a>
+        <a class="nav-pill" href="#entertainment" data-tab-target="entertainment">Cinema</a>
+        <a class="nav-pill" href="#other" data-tab-target="other">Other</a>
+        <a class="nav-pill nav-learn" href="#learn-today" data-tab-target="learn-today">Learn Today</a>
+        <a class="nav-pill" href="#whos-who" data-tab-target="whos-who">Who's Who</a>
+        <a class="nav-pill" href="#all" data-tab-target="all">All Sections</a>
+        <a class="nav-pill" href="#previous-editions" data-tab-target="previous-editions">Archive</a>
+        <a class="nav-pill" href="#suggestion-box" data-tab-target="suggestion-box">Suggestions</a>
       </div>
     </div>
   </nav>
@@ -214,32 +410,11 @@ export function renderEditionHtml(edition, { profiles, editionsMeta, basePrefix 
       <div class="edition-alert" id="edition-alert" role="status"></div>
     </div>
 
-    <section class="edition-intro" id="highlights">
-      <div class="container intro-layout">
-        <div>
-          <div class="intro-eyebrow">Morning Briefing • ${escapeHtml(edition.displayDate)}</div>
-          <h2 class="intro-lead">${escapeHtml(edition.introHeadline)}</h2>
-          <p class="intro-note">${escapeHtml(edition.introMessage)}</p>
-          <div class="reading-badges">
-            <span class="meta-chip">⏱ ${escapeHtml(edition.readingMinutes)} total read</span>
-            <span class="meta-chip">✓ Multi-source verified</span>
-            <span class="meta-chip">⚖ Epistemic labels: Fact / Context / Analysis</span>
-          </div>
-        </div>
-        <aside class="highlights-box" aria-label="Today's Highlights">
-          <h3 class="highlights-title">Today's Briefing Highlights</h3>
-          <ul class="highlights-list">
-            ${edition.highlights
-              .map((h) => `<li><strong>${escapeHtml(h.tag)}:</strong> ${escapeHtml(h.text)}</li>`)
-              .join('')}
-          </ul>
-        </aside>
-      </div>
-    </section>
+    ${renderHeadlinesTab(edition)}
 
     ${sectionsHtml}
 
-    <section class="desk-section learn-section" id="learn-today">
+    <section class="desk-section learn-section tab-panel" id="learn-today">
       <div class="container">
         <div class="section-header">
           <h2 class="section-title">Learn Something New Today</h2>
@@ -258,13 +433,13 @@ export function renderEditionHtml(edition, { profiles, editionsMeta, basePrefix 
           <div class="learn-columns">
             <div class="learn-prose">
               <h4>Simple Explanation</h4>
-              <p>${escapeHtml(lm.simpleExplanation)}</p>
+              <p>${highlightKeyPhrase(lm.simpleExplanation)}</p>
 
               <h4>How It Works</h4>
-              <p>${escapeHtml(lm.howItWorks)}</p>
+              <p>${highlightKeyPhrase(lm.howItWorks)}</p>
 
               <h4>Real-World Example</h4>
-              <p>${escapeHtml(lm.realWorldExample)}</p>
+              <p>${highlightKeyPhrase(lm.realWorldExample)}</p>
 
               <h4>Why It Is Relevant</h4>
               <p>${escapeHtml(lm.whyRelevant)}</p>
@@ -280,7 +455,7 @@ export function renderEditionHtml(edition, { profiles, editionsMeta, basePrefix 
             <div>
               <h4>Three Key Takeaways</h4>
               <ol>
-                ${lm.takeaways.map((t) => `<li>${escapeHtml(t)}</li>`).join('')}
+                ${lm.takeaways.map((t) => `<li>${highlightKeyPhrase(t)}</li>`).join('')}
               </ol>
             </div>
             <div class="think-question">
@@ -292,7 +467,9 @@ export function renderEditionHtml(edition, { profiles, editionsMeta, basePrefix 
       </div>
     </section>
 
-    <section class="desk-section" id="previous-editions">
+    ${renderWhosWhoSection(whosWho)}
+
+    <section class="desk-section tab-panel" id="previous-editions">
       <div class="container">
         <div class="section-header">
           <h2 class="section-title">Previous Editions</h2>
@@ -304,7 +481,7 @@ export function renderEditionHtml(edition, { profiles, editionsMeta, basePrefix 
       </div>
     </section>
 
-    <section class="desk-section suggestion-section" id="suggestion-box">
+    <section class="desk-section suggestion-section tab-panel" id="suggestion-box">
       <div class="container">
         <div class="section-header">
           <h2 class="section-title">Make This Briefing Better</h2>
@@ -315,10 +492,7 @@ export function renderEditionHtml(edition, { profiles, editionsMeta, basePrefix 
           <div>
             <h3 style="font-family:var(--font-serif);margin-top:0;">Shape Tomorrow's Intelligence Desk</h3>
             <p style="color:var(--ink-secondary);">
-              Tell me what you want more of, topics to drop, Maharashtra leaders or local issues that need deeper context, finance or theory topics to learn next, or mobile reading tweaks.
-            </p>
-            <p style="font-size:0.86rem;color:var(--ink-muted);">
-              Every submission is saved persistently to the editorial feedback store (and synced with Google Sheets when configured) for review during improvement cycles—never auto-published or executed as code.
+              Tell me what you want more of, topics to drop, leaders to add to Who's Who, finance or theory topics to learn next, or mobile reading tweaks.
             </p>
           </div>
 
@@ -354,15 +528,15 @@ export function renderEditionHtml(edition, { profiles, editionsMeta, basePrefix 
     <div class="container footer-grid">
       <div>
         <h3 class="footer-title">The Daily Intelligence Desk</h3>
-        <p>A personal, grounded daily intelligence briefing designed for clarity, political neutrality, historical preservation, and continuous learning.</p>
+        <p>A calm, colourful daily intelligence briefing built for clarity, political neutrality, historical preservation, and continuous learning.</p>
       </div>
       <div>
         <h4 style="color:#fff;margin:0 0 8px;">Editions &amp; Navigation</h4>
         <ul class="footer-links">
           <li><a href="${basePrefix}index.html">Latest Daily Briefing</a></li>
           <li><a href="${basePrefix}archive.html">Date-Based Archive</a></li>
-          <li><a href="#maharashtra">Maharashtra Politics Dossier</a></li>
-          <li><a href="#learn-today">Learn Something New Today</a></li>
+          <li><a href="#whos-who" data-tab-target="whos-who">Who's Who (Maharashtra, India, World)</a></li>
+          <li><a href="#learn-today" data-tab-target="learn-today">Learn Something New Today</a></li>
         </ul>
       </div>
       <div>
@@ -370,7 +544,7 @@ export function renderEditionHtml(edition, { profiles, editionsMeta, basePrefix 
         <ul class="footer-links">
           <li>Multi-source verification</li>
           <li>Direct original publisher links</li>
-          <li>Confirmed Fact vs. Analysis labels</li>
+          <li>Highlighted key takeaways</li>
           <li>Historical HTML editions preserved</li>
         </ul>
       </div>
@@ -403,7 +577,7 @@ export function renderArchiveHtml({ editionsMeta, learningHistory }) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Archive — The Daily Intelligence Desk</title>
   <meta name="description" content="Complete date-based archive of The Daily Intelligence Desk editions and daily learning history." />
-  <meta name="theme-color" content="#131B26" />
+  <meta name="theme-color" content="#212E4B" />
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/svg+xml" href="./assets/icons/icon-192.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -471,13 +645,16 @@ export function renderArchiveHtml({ editionsMeta, learningHistory }) {
           <h2 class="section-title">Learning History</h2>
           <span class="section-kicker">Next Scheduled Topic: ${learningHistory.nextCategory === 'FINANCE' ? 'Day Finance' : 'Day Theories & Case Studies'}</span>
         </div>
-        <div class="profiles-grid" id="learning-history-list">
+        <div class="whoswho-grid" id="learning-history-list">
           ${topics
             .map(
               (item) => `
-            <div class="profile-card">
-              <span class="profile-role">Day ${item.dayNumber} • ${item.category === 'FINANCE' ? 'Finance' : 'Theories & Case Studies'} • ${escapeHtml(item.date)}</span>
-              <h4 class="profile-name">${escapeHtml(item.title)}</h4>
+            <div class="who-mini-card">
+              <div class="who-avatar-fallback" style="background:linear-gradient(135deg,#B45309,#F59E0B);">D${item.dayNumber}</div>
+              <div class="who-info">
+                <h4 class="who-name">${escapeHtml(item.title)}</h4>
+                <span class="who-role" style="color:var(--accent-brass);">${item.category === 'FINANCE' ? 'Finance' : 'Theories & Case Studies'} • ${escapeHtml(item.date)}</span>
+              </div>
             </div>
           `
             )
@@ -499,17 +676,39 @@ export function renderArchiveHtml({ editionsMeta, learningHistory }) {
 `;
 }
 
+async function loadWhosWho() {
+  try {
+    return JSON.parse(await fs.readFile(path.join(DATA_DIR, 'whos-who.json'), 'utf8'));
+  } catch {
+    const legacy = JSON.parse(await fs.readFile(path.join(DATA_DIR, 'maharashtra-profiles.json'), 'utf8'));
+    return {
+      groups: [
+        {
+          id: 'maharashtra',
+          title: 'Maharashtra',
+          subtitle: 'State Leadership & Opposition',
+          leaders: (legacy.profiles || []).map((p) => ({
+            name: p.name,
+            role: `${p.currentPosition} • ${p.party}`,
+            note: p.currentRelevance
+          }))
+        }
+      ]
+    };
+  }
+}
+
 export async function buildEditionOutputs(dateStr) {
   const editionJsonPath = path.join(DATA_DIR, 'editions', `${dateStr}.json`);
   const edition = JSON.parse(await fs.readFile(editionJsonPath, 'utf8'));
-  const profilesData = JSON.parse(await fs.readFile(path.join(DATA_DIR, 'maharashtra-profiles.json'), 'utf8'));
+  const whosWho = await loadWhosWho();
   const editionsMeta = JSON.parse(await fs.readFile(path.join(DATA_DIR, 'editions.json'), 'utf8'));
   const learningHistory = JSON.parse(await fs.readFile(path.join(DATA_DIR, 'learning-history.json'), 'utf8'));
 
   await fs.mkdir(EDITIONS_DIR, { recursive: true });
 
   const editionHtml = renderEditionHtml(edition, {
-    profiles: profilesData.profiles,
+    whosWho,
     editionsMeta,
     basePrefix: '../'
   });
@@ -518,7 +717,7 @@ export async function buildEditionOutputs(dateStr) {
 
   if (editionsMeta.latestDate === dateStr) {
     const homeHtml = renderEditionHtml(edition, {
-      profiles: profilesData.profiles,
+      whosWho,
       editionsMeta,
       basePrefix: './'
     });

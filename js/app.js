@@ -12,9 +12,7 @@
   window.addEventListener('beforeinstallprompt', (e) => {
     e.preventDefault();
     deferredPrompt = e;
-    if (installBtn) {
-      installBtn.hidden = false;
-    }
+    if (installBtn) installBtn.hidden = false;
   });
 
   if (installBtn) {
@@ -27,7 +25,7 @@
     });
   }
 
-  // 3. Fallback editorial placeholder if remote publisher photo fails on slow mobile/offline
+  // 3. Fallback editorial placeholder for story photos & initials avatar for leader portraits
   const CATEGORY_LABELS = {
     india: 'INDIA BRIEFING',
     world: 'WORLD DESK',
@@ -43,11 +41,11 @@
       const label = CATEGORY_LABELS[cat] || 'INTELLIGENCE DESK';
       const svg = `
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="${label}">
-          <rect width="800" height="500" fill="#F3EFE6"/>
-          <rect x="32" y="32" width="736" height="436" rx="16" fill="#FFFFFF" stroke="#D6CFC2" stroke-width="2"/>
-          <text x="400" y="232" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-weight="700" fill="#1E4D7B">${label}</text>
-          <line x1="310" y1="258" x2="490" y2="258" stroke="#A65E18" stroke-width="4"/>
-          <text x="400" y="295" text-anchor="middle" font-family="monospace" font-size="18" fill="#64707D">VISUAL AVAILABLE AT ORIGINAL SOURCE</text>
+          <rect width="800" height="500" fill="#F4EFE5"/>
+          <rect x="32" y="32" width="736" height="436" rx="18" fill="#FFFFFF" stroke="#D5CBB8" stroke-width="2"/>
+          <text x="400" y="232" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-weight="700" fill="#212E4B">${label}</text>
+          <line x1="310" y1="258" x2="490" y2="258" stroke="#2563EB" stroke-width="4"/>
+          <text x="400" y="295" text-anchor="middle" font-family="monospace" font-size="18" fill="#6C788B">VISUAL AVAILABLE AT ORIGINAL SOURCE</text>
         </svg>`;
       const wrapper = img.parentElement;
       if (wrapper) {
@@ -57,7 +55,75 @@
     }, { once: true });
   });
 
-  // 4. Interactive Story Briefing Modal (progressively enhances native <details> dossier)
+  document.querySelectorAll('img.who-avatar').forEach((img) => {
+    img.addEventListener('error', () => {
+      const initials = img.dataset.initials || 'ID';
+      const fallback = document.createElement('div');
+      fallback.className = 'who-avatar-fallback';
+      fallback.textContent = initials;
+      img.replaceWith(fallback);
+    }, { once: true });
+  });
+
+  // 4. Tabbed Workspace Navigation (Headlines tab active by default)
+  const tabButtons = Array.from(document.querySelectorAll('[data-tab-target]'));
+  const tabPanels = Array.from(document.querySelectorAll('.tab-panel'));
+
+  function activateTab(targetId, { scroll = false } = {}) {
+    if (!tabPanels.length) return;
+    const validTarget = targetId || 'headlines';
+
+    tabPanels.forEach((panel) => {
+      if (validTarget === 'all') {
+        panel.classList.toggle('is-hidden', panel.id === 'headlines');
+      } else {
+        panel.classList.toggle('is-hidden', panel.id !== validTarget);
+      }
+    });
+
+    tabButtons.forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.tabTarget === validTarget);
+    });
+
+    if (scroll) {
+      const navWrap = document.querySelector('.section-nav-wrap');
+      const topOffset = navWrap ? navWrap.offsetTop - 8 : 0;
+      window.scrollTo({ top: Math.max(0, topOffset), behavior: 'smooth' });
+    }
+  }
+
+  tabButtons.forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      const target = btn.dataset.tabTarget;
+      if (!target) return;
+      e.preventDefault();
+      activateTab(target, { scroll: true });
+      if (history.replaceState) {
+        history.replaceState(null, '', `#${target}`);
+      }
+    });
+  });
+
+  // Respect direct hash links like #maharashtra, #learn-today, #whos-who
+  const initialHash = location.hash ? location.hash.slice(1) : 'headlines';
+  const knownPanel = tabPanels.some((p) => p.id === initialHash) || initialHash === 'all';
+  activateTab(knownPanel ? initialHash : 'headlines', { scroll: false });
+
+  // 5. Who's Who Region Filter (Maharashtra, India, World, All)
+  const whoPills = Array.from(document.querySelectorAll('[data-who-filter]'));
+  const whoGroups = Array.from(document.querySelectorAll('.whoswho-group[data-group]'));
+
+  whoPills.forEach((pill) => {
+    pill.addEventListener('click', () => {
+      const filter = pill.dataset.whoFilter;
+      whoPills.forEach((p) => p.classList.toggle('active', p === pill));
+      whoGroups.forEach((g) => {
+        g.classList.toggle('is-hidden', filter !== 'all' && g.dataset.group !== filter);
+      });
+    });
+  });
+
+  // 6. Story Briefing Modal (also supports opening from Headlines tab via data-story-id)
   const modal = document.getElementById('brief-modal');
   const modalBody = document.getElementById('modal-content-body');
   const modalCloseBtn = document.getElementById('modal-close-btn');
@@ -67,6 +133,7 @@
     const category = card.querySelector('.cat-badge')?.outerHTML || '';
     const date = card.querySelector('.story-date')?.outerHTML || '';
     const headline = card.querySelector('.story-headline')?.textContent || '';
+    const keyPoints = card.querySelector('.key-points-box')?.outerHTML || '';
     const summary = card.querySelector('.story-summary')?.textContent || '';
     const dossier = card.querySelector('.dossier-blocks')?.outerHTML || '';
     const sourceLink = card.querySelector('.source-link')?.outerHTML || '';
@@ -75,7 +142,8 @@
     modalBody.innerHTML = `
       <div class="story-top-meta">${category}${date}</div>
       <h2>${escapeHtml(headline)}</h2>
-      <p class="story-summary" style="font-size:1.02rem;color:#1E293B;">${escapeHtml(summary)}</p>
+      ${keyPoints}
+      <p class="story-summary" style="font-size:1.01rem;color:#1D273B;">${escapeHtml(summary)}</p>
       ${dossier}
       <div class="story-footer" style="margin-top:20px;">
         <span class="source-attr">${escapeHtml(sourceAttr)}</span>
@@ -98,7 +166,8 @@
   document.addEventListener('click', (e) => {
     const btn = e.target.closest('.btn-brief');
     if (btn) {
-      const card = btn.closest('.story-card');
+      const storyId = btn.dataset.storyId;
+      const card = storyId ? document.getElementById(storyId) : btn.closest('.story-card');
       openBriefModal(card);
     }
   });
@@ -113,30 +182,7 @@
     }
   });
 
-  // 5. Sticky Nav Active Highlight on Scroll
-  const navLinks = Array.from(document.querySelectorAll('.section-nav .nav-pill[href^="#"]'));
-  if (navLinks.length > 0 && 'IntersectionObserver' in window) {
-    const sections = navLinks
-      .map((a) => document.querySelector(a.getAttribute('href')))
-      .filter(Boolean);
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) {
-          if (entry.isIntersecting) {
-            const id = '#' + entry.target.id;
-            navLinks.forEach((link) => {
-              link.classList.toggle('active', link.getAttribute('href') === id);
-            });
-          }
-        }
-      },
-      { rootMargin: '-25% 0px -65% 0px' }
-    );
-    sections.forEach((s) => observer.observe(s));
-  }
-
-  // 6. Hydrate Edition Status & Previous Editions Strip from data/editions.json
+  // 7. Hydrate Edition Status & Previous Editions Strip from data/editions.json
   const basePrefix = location.pathname.includes('/editions/') ? '../' : './';
   fetch(`${basePrefix}data/editions.json`)
     .then((r) => (r.ok ? r.json() : null))
@@ -186,9 +232,7 @@
           .join('');
       }
     })
-    .catch(() => {
-      // Static HTML fallback remains intact
-    });
+    .catch(() => {});
 
   function escapeHtml(str) {
     return String(str)

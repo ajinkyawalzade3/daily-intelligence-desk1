@@ -104,12 +104,22 @@ function toBriefStory(item, categoryId, categoryLabel, isFeatured, profiles = []
     ? matchedProfiles.map((p) => `${p.name} (${p.currentPosition})`).join(', ')
     : item.source;
 
+  const keyPoints = [];
+  const firstSentence = summary.split(/(?<=[.!?])\s+/)[0];
+  if (firstSentence) keyPoints.push(firstSentence.slice(0, 140));
+  if (matchedProfiles.length > 0) {
+    keyPoints.push(`Key figure: ${matchedProfiles[0].name} (${matchedProfiles[0].currentPosition})`);
+  } else {
+    keyPoints.push(`Reported by ${item.source} (${item.pubDate ? item.pubDate.slice(0, 16) : 'Latest'})`);
+  }
+
   return {
     id: `${categoryId}-${Buffer.from(item.link).toString('base64url').slice(0, 10)}`,
     category: categoryId,
     categoryLabel,
     featured: isFeatured,
     headline: item.title,
+    keyPoints,
     summary,
     whatHappened: summary,
     whyItMatters: `Selected from ${item.source} for today's ${categoryLabel} briefing. Check original reporting for full policy or market implications.`,

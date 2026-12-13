@@ -84,6 +84,10 @@ Return a JSON object with exact shape:
       "index": 0,
       "categoryLabel": "Short label e.g. India • Economy",
       "headline": "Clear, compelling editorial headline",
+      "keyPoints": [
+        "Sharp 8-14 word highlight of the main action/number",
+        "Sharp 8-14 word highlight of why it matters"
+      ],
       "summary": "50-90 word conversational summary",
       "whatHappened": "Concise factual statement of what happened",
       "whyItMatters": "Why this matters to India / the reader",
@@ -113,6 +117,7 @@ Return a JSON object with exact shape:
       categoryLabel: String(s.categoryLabel || categoryLabel),
       featured: enriched.length === 0,
       headline: String(s.headline || src.title),
+      keyPoints: Array.isArray(s.keyPoints) ? s.keyPoints.slice(0, 3).map(String) : [],
       summary: String(s.summary || src.summary || src.title),
       whatHappened: String(s.whatHappened || src.summary || src.title),
       whyItMatters: String(s.whyItMatters || ''),

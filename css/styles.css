@@ -1,49 +1,51 @@
 /* ==========================================================================
-   THE DAILY INTELLIGENCE DESK — Editorial Design System
-   Warm paper background, deep navy/charcoal ink, serif + sans hierarchy
+   THE DAILY INTELLIGENCE DESK — Warm, Colorful, Comfortable Editorial Design
+   Soft almond-cream canvas, twilight-indigo masthead, pastel category accents,
+   scannable key-point highlights, and compact photo Who's Who cards.
    ========================================================================== */
 
 :root {
-  --bg-paper: #FAF8F4;
+  --bg-paper: #FAF6EE;
   --bg-surface: #FFFFFF;
-  --bg-tint: #F3EFE6;
-  --bg-navy: #131B26;
-  --bg-learn: #FFFDF7;
+  --bg-tint: #F4EFE5;
+  --bg-indigo: #212E4B;
+  --bg-indigo-deep: #182238;
+  --bg-learn: #FFFDF6;
 
-  --ink-primary: #141C24;
-  --ink-secondary: #3B4654;
-  --ink-muted: #64707D;
+  --ink-primary: #1D273B;
+  --ink-secondary: #435066;
+  --ink-muted: #6C788B;
   --ink-on-dark: #F8FAFC;
 
-  --accent-blue: #1E4D7B;
-  --accent-blue-soft: #EBF2F8;
-  --accent-brass: #A65E18;
+  --accent-world: #0D9488;
+  --accent-world-soft: #E6FAF7;
+  --accent-mh: #C2410C;
+  --accent-mh-soft: #FFF1EA;
+  --accent-india: #2563EB;
+  --accent-india-soft: #EDF4FF;
+  --accent-sports: #15803D;
+  --accent-sports-soft: #ECFDF3;
+  --accent-cinema: #7E22CE;
+  --accent-cinema-soft: #F6EEFF;
+  --accent-other: #4338CA;
+  --accent-other-soft: #EEF2FF;
+  --accent-brass: #B45309;
   --accent-brass-soft: #FEF3C7;
-  --accent-teal: #0F6B66;
-  --accent-teal-soft: #E6F4F2;
-  --accent-mh: #9A3412;
-  --accent-mh-soft: #FFF1EB;
-  --accent-sports: #166534;
-  --accent-sports-soft: #ECFDF5;
-  --accent-cinema: #6B21A8;
-  --accent-cinema-soft: #F5EEFC;
-  --accent-other: #334155;
-  --accent-other-soft: #F1F5F9;
 
-  --border-light: #E6E0D4;
-  --border-strong: #C9C0B0;
+  --border-light: #EAE2D3;
+  --border-strong: #D5CBB8;
 
   --font-serif: "Newsreader", "Playfair Display", Georgia, "Times New Roman", serif;
   --font-sans: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-  --radius-sm: 6px;
-  --radius-md: 12px;
-  --radius-lg: 18px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
 
-  --shadow-card: 0 2px 12px rgba(20, 28, 36, 0.05);
-  --shadow-hover: 0 10px 28px rgba(20, 28, 36, 0.09);
-  --shadow-modal: 0 24px 60px rgba(10, 15, 24, 0.28);
+  --shadow-card: 0 6px 20px rgba(29, 39, 59, 0.05);
+  --shadow-hover: 0 12px 30px rgba(29, 39, 59, 0.1);
+  --shadow-modal: 0 24px 60px rgba(15, 23, 42, 0.28);
 
   --container-max: 1180px;
 }
@@ -59,10 +61,10 @@ html {
 
 body {
   margin: 0;
-  background-color: var(--bg-paper);
+  background: linear-gradient(180deg, #F1ECFA 0%, #FAF6EE 360px, #FAF6EE 100%);
   color: var(--ink-primary);
   font-family: var(--font-sans);
-  font-size: clamp(15.5px, 1.8vw, 17px);
+  font-size: clamp(15.5px, 1.7vw, 16.8px);
   line-height: 1.65;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
@@ -74,7 +76,7 @@ img, svg {
 }
 
 a {
-  color: var(--accent-blue);
+  color: var(--accent-india);
   text-underline-offset: 3px;
 }
 
@@ -87,17 +89,6 @@ button {
   cursor: pointer;
 }
 
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  border: 0;
-}
-
 .container {
   width: 100%;
   max-width: var(--container-max);
@@ -105,13 +96,23 @@ button {
   padding: 0 20px;
 }
 
-/* ---------- Top Utility Bar & Masthead ---------- */
+/* ---------- Highlighted Key Phrases ---------- */
+mark.hl,
+.hl {
+  background: linear-gradient(120deg, rgba(254, 240, 138, 0.68) 0%, rgba(253, 230, 138, 0.85) 100%);
+  color: #1D273B;
+  padding: 1px 5px;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+/* ---------- Top Utility Bar & Soothing Colorful Masthead ---------- */
 .utility-bar {
-  background: var(--bg-navy);
+  background: var(--bg-indigo-deep);
   color: var(--ink-on-dark);
   font-family: var(--font-mono);
   font-size: 0.74rem;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
   padding: 8px 0;
 }
 
@@ -134,28 +135,28 @@ button {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #22C55E;
+  background: #34D399;
   display: inline-block;
   flex-shrink: 0;
 }
 
 .status-dot.warn {
-  background: #F59E0B;
+  background: #FBBF24;
 }
 
 .utility-actions {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 10px;
 }
 
 .utility-actions a,
 .install-btn {
   color: #E2E8F0;
   text-decoration: none;
-  background: transparent;
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  padding: 4px 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 4px 11px;
   border-radius: 999px;
   font-size: 0.72rem;
   font-family: var(--font-mono);
@@ -164,28 +165,29 @@ button {
 
 .utility-actions a:hover,
 .install-btn:hover {
-  background: rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.2);
   color: #FFFFFF;
 }
 
 .masthead {
-  background: var(--bg-paper);
-  border-bottom: 2px solid var(--ink-primary);
-  padding: 22px 0 16px;
+  background: linear-gradient(135deg, #212E4B 0%, #2B416B 55%, #1E5360 100%);
+  color: #FFFFFF;
+  padding: 26px 0 24px;
+  position: relative;
 }
 
 .masthead-grid {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
-  align-items: end;
+  align-items: center;
   gap: 16px;
 }
 
 .masthead-meta-left,
 .masthead-meta-right {
   font-family: var(--font-mono);
-  font-size: 0.78rem;
-  color: var(--ink-muted);
+  font-size: 0.77rem;
+  color: rgba(241, 245, 249, 0.85);
 }
 
 .masthead-meta-right {
@@ -197,10 +199,10 @@ button {
   margin: 0;
   font-family: var(--font-serif);
   font-weight: 700;
-  font-size: clamp(1.85rem, 4.2vw, 3.1rem);
-  line-height: 1.08;
+  font-size: clamp(1.85rem, 4vw, 2.95rem);
+  line-height: 1.1;
   letter-spacing: -0.02em;
-  color: var(--ink-primary);
+  color: #FFFFFF;
 }
 
 .masthead-title a {
@@ -210,29 +212,30 @@ button {
 
 .masthead-tagline {
   text-align: center;
-  margin: 6px 0 0;
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 0.98rem;
-  color: var(--ink-secondary);
+  margin: 7px 0 0;
+  font-family: var(--font-sans);
+  font-size: 0.94rem;
+  color: #FDE68A;
+  font-weight: 500;
 }
 
-/* ---------- Sticky Section Navigation ---------- */
+/* ---------- Sticky Colorful Tab Navigation ---------- */
 .section-nav-wrap {
   position: sticky;
   top: 0;
-  z-index: 40;
-  background: rgba(250, 248, 244, 0.94);
-  backdrop-filter: blur(10px);
+  z-index: 45;
+  background: rgba(250, 246, 238, 0.93);
+  backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-light);
+  box-shadow: 0 4px 16px rgba(29, 39, 59, 0.04);
 }
 
 .section-nav {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   overflow-x: auto;
-  padding: 10px 0;
+  padding: 11px 0;
   scrollbar-width: none;
 }
 
@@ -246,33 +249,55 @@ button {
   font-size: 0.84rem;
   font-weight: 600;
   color: var(--ink-secondary);
-  padding: 7px 14px;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 8px 15px;
   border-radius: 999px;
-  border: 1px solid transparent;
+  border: 1px solid var(--border-light);
   transition: all 0.16s ease;
-  min-height: 36px;
+  min-height: 38px;
   display: inline-flex;
   align-items: center;
+  gap: 6px;
 }
 
-.nav-pill:hover,
+.nav-pill:hover {
+  background: #FFFFFF;
+  color: var(--ink-primary);
+  border-color: var(--border-strong);
+  transform: translateY(-1px);
+}
+
 .nav-pill.active {
-  background: var(--bg-navy);
+  background: var(--bg-indigo);
   color: #FFFFFF;
+  border-color: var(--bg-indigo);
+  box-shadow: 0 4px 12px rgba(33, 46, 75, 0.22);
+}
+
+.nav-pill.nav-headlines.active {
+  background: linear-gradient(135deg, #2563EB, #0D9488);
+  border-color: transparent;
 }
 
 .nav-pill.nav-learn {
   background: var(--accent-brass-soft);
   color: #78350F;
-  border-color: #FDE68A;
+  border-color: #FCD34D;
 }
 
+.nav-pill.nav-learn.active,
 .nav-pill.nav-learn:hover {
-  background: #92400E;
+  background: #B45309;
   color: #FFFFFF;
+  border-color: #B45309;
 }
 
-/* ---------- Alert / Availability Banner ---------- */
+/* Tab visibility helper (JS toggles; if JS off all sections stay visible) */
+.tab-panel.is-hidden {
+  display: none;
+}
+
+/* ---------- Alert Banner ---------- */
 .edition-alert {
   margin: 18px 0 0;
   padding: 12px 16px;
@@ -292,42 +317,46 @@ button {
   flex-wrap: wrap;
 }
 
-/* ---------- Intro & Highlights Strip ---------- */
-.edition-intro {
-  padding: 26px 0 22px;
-  border-bottom: 1px solid var(--border-light);
+/* ---------- Tab 1: HEADLINES BOARD ---------- */
+.headlines-board {
+  padding: 28px 0 34px;
 }
 
-.intro-layout {
+.headlines-hero {
+  background: linear-gradient(135deg, #FFFFFF 0%, #EEF6FF 55%, #EEFBF8 100%);
+  border: 1px solid #DCE7F5;
+  border-radius: var(--radius-lg);
+  padding: 24px 26px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-card);
   display: grid;
-  grid-template-columns: 1.45fr 1fr;
-  gap: 28px;
-  align-items: start;
+  grid-template-columns: 1.35fr 0.95fr;
+  gap: 24px;
+  align-items: center;
 }
 
 .intro-eyebrow {
   font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--accent-blue);
-  font-weight: 600;
+  color: var(--accent-india);
+  font-weight: 700;
   margin-bottom: 8px;
 }
 
 .intro-lead {
   font-family: var(--font-serif);
   font-size: clamp(1.35rem, 2.5vw, 1.85rem);
-  line-height: 1.32;
-  margin: 0 0 12px;
+  line-height: 1.3;
+  margin: 0 0 10px;
   color: var(--ink-primary);
 }
 
 .intro-note {
   margin: 0;
   color: var(--ink-secondary);
-  font-size: 0.96rem;
-  max-width: 62ch;
+  font-size: 0.95rem;
 }
 
 .reading-badges {
@@ -339,30 +368,29 @@ button {
 
 .meta-chip {
   font-family: var(--font-mono);
-  font-size: 0.75rem;
-  background: var(--bg-tint);
+  font-size: 0.74rem;
+  background: rgba(255, 255, 255, 0.85);
   color: var(--ink-secondary);
-  padding: 4px 10px;
-  border-radius: var(--radius-sm);
+  padding: 5px 11px;
+  border-radius: 999px;
   border: 1px solid var(--border-light);
 }
 
 .highlights-box {
-  background: var(--bg-surface);
-  border: 1px solid var(--border-light);
-  border-top: 3px solid var(--accent-blue);
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #E2E8F0;
+  border-left: 4px solid var(--accent-world);
   border-radius: var(--radius-md);
-  padding: 18px 20px;
-  box-shadow: var(--shadow-card);
+  padding: 16px 18px;
 }
 
 .highlights-title {
-  margin: 0 0 12px;
+  margin: 0 0 10px;
   font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--accent-blue);
+  color: var(--accent-world);
 }
 
 .highlights-list {
@@ -370,11 +398,11 @@ button {
   padding: 0;
   list-style: none;
   display: grid;
-  gap: 10px;
+  gap: 9px;
 }
 
 .highlights-list li {
-  font-size: 0.91rem;
+  font-size: 0.89rem;
   line-height: 1.45;
   padding-left: 14px;
   position: relative;
@@ -386,61 +414,200 @@ button {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: var(--accent-brass);
+  background: var(--accent-mh);
   position: absolute;
   left: 0;
   top: 8px;
 }
 
-.highlights-list strong {
+.headlines-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.headline-group-card {
+  background: var(--bg-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.headline-group-head {
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.headline-group-card[data-cat="world"] .headline-group-head { background: var(--accent-world-soft); color: var(--accent-world); }
+.headline-group-card[data-cat="maharashtra"] .headline-group-head { background: var(--accent-mh-soft); color: var(--accent-mh); }
+.headline-group-card[data-cat="india"] .headline-group-head { background: var(--accent-india-soft); color: var(--accent-india); }
+.headline-group-card[data-cat="sports"] .headline-group-head { background: var(--accent-sports-soft); color: var(--accent-sports); }
+.headline-group-card[data-cat="entertainment"] .headline-group-head { background: var(--accent-cinema-soft); color: var(--accent-cinema); }
+.headline-group-card[data-cat="other"] .headline-group-head { background: var(--accent-other-soft); color: var(--accent-other); }
+
+.headline-group-head h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+}
+
+.btn-jump-tab {
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid currentColor;
+  color: inherit;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.headline-items {
+  list-style: none;
+  margin: 0;
+  padding: 8px 18px 16px;
+  display: grid;
+  gap: 14px;
+}
+
+.headline-item {
+  padding-top: 12px;
+  border-top: 1px dashed var(--border-light);
+}
+
+.headline-item:first-child {
+  border-top: none;
+  padding-top: 6px;
+}
+
+.headline-item-title {
+  margin: 0 0 6px;
+  font-family: var(--font-serif);
+  font-size: 1.07rem;
+  line-height: 1.3;
   color: var(--ink-primary);
+}
+
+.headline-stress-list {
+  margin: 0 0 8px;
+  padding-left: 17px;
+  display: grid;
+  gap: 4px;
+  font-size: 0.86rem;
+  color: var(--ink-secondary);
+}
+
+.headline-item-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+.headline-mini-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.link-chip {
+  background: var(--bg-tint);
+  border: none;
+  color: var(--ink-primary);
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.link-chip:hover {
+  background: var(--bg-indigo);
+  color: #FFFFFF;
+}
+
+.headlines-bottom-strip {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
+}
+
+.promo-card {
+  background: linear-gradient(135deg, #FFFDF5 0%, #FEF3C7 100%);
+  border: 1px solid #FCD34D;
+  border-radius: var(--radius-md);
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.promo-card.whoswho-promo {
+  background: linear-gradient(135deg, #FFFFFF 0%, #EEF2FF 100%);
+  border-color: #C7D2FE;
 }
 
 /* ---------- Editorial Section Headers ---------- */
 .desk-section {
-  padding: 36px 0 28px;
-  border-bottom: 1px solid var(--border-light);
+  padding: 34px 0 30px;
 }
 
 .section-header {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   gap: 10px 20px;
   margin-bottom: 22px;
-  padding-bottom: 10px;
-  border-bottom: 2px solid var(--ink-primary);
+  padding: 14px 20px;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-card);
 }
+
+.desk-section[id="world"] .section-header { border-left: 5px solid var(--accent-world); }
+.desk-section[id="india"] .section-header { border-left: 5px solid var(--accent-india); }
+.desk-section[id="maharashtra"] .section-header { border-left: 5px solid var(--accent-mh); }
+.desk-section[id="sports"] .section-header { border-left: 5px solid var(--accent-sports); }
+.desk-section[id="entertainment"] .section-header { border-left: 5px solid var(--accent-cinema); }
+.desk-section[id="other"] .section-header { border-left: 5px solid var(--accent-other); }
+.desk-section[id="learn-today"] .section-header { border-left: 5px solid var(--accent-brass); }
+.desk-section[id="whos-who"] .section-header { border-left: 5px solid var(--bg-indigo); }
 
 .section-title {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: clamp(1.55rem, 2.8vw, 2.05rem);
+  font-size: clamp(1.45rem, 2.5vw, 1.9rem);
   font-weight: 700;
   letter-spacing: -0.015em;
-  display: flex;
-  align-items: center;
-  gap: 10px;
 }
 
 .section-kicker {
   font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   color: var(--ink-muted);
   text-transform: uppercase;
   letter-spacing: 0.06em;
 }
 
-/* ---------- Story Cards & Grids ---------- */
+/* ---------- Story Cards & Key Point Boxes ---------- */
 .story-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
-}
-
-.story-grid.three-col {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
 }
 
 .story-card {
@@ -462,7 +629,7 @@ button {
 .story-card.featured {
   grid-column: span 2;
   display: grid;
-  grid-template-columns: 1.05fr 1fr;
+  grid-template-columns: 1.02fr 1fr;
 }
 
 .story-media {
@@ -474,7 +641,7 @@ button {
 
 .story-card.featured .story-media {
   aspect-ratio: auto;
-  min-height: 280px;
+  min-height: 290px;
   height: 100%;
 }
 
@@ -490,10 +657,10 @@ button {
   bottom: 0;
   left: 0;
   right: 0;
-  padding: 6px 10px;
-  background: linear-gradient(transparent, rgba(15, 23, 42, 0.78));
+  padding: 6px 12px;
+  background: linear-gradient(transparent, rgba(15, 23, 42, 0.75));
   color: #F8FAFC;
-  font-size: 0.72rem;
+  font-size: 0.71rem;
   font-family: var(--font-mono);
 }
 
@@ -518,13 +685,13 @@ button {
   font-size: 0.7rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
-  padding: 3px 9px;
+  letter-spacing: 0.05em;
+  padding: 4px 10px;
   border-radius: 999px;
 }
 
-.cat-india { background: var(--accent-blue-soft); color: var(--accent-blue); }
-.cat-world { background: var(--accent-teal-soft); color: var(--accent-teal); }
+.cat-india { background: var(--accent-india-soft); color: var(--accent-india); }
+.cat-world { background: var(--accent-world-soft); color: var(--accent-world); }
 .cat-maharashtra { background: var(--accent-mh-soft); color: var(--accent-mh); }
 .cat-sports { background: var(--accent-sports-soft); color: var(--accent-sports); }
 .cat-entertainment { background: var(--accent-cinema-soft); color: var(--accent-cinema); }
@@ -532,28 +699,64 @@ button {
 
 .story-date {
   font-family: var(--font-mono);
-  font-size: 0.73rem;
+  font-size: 0.72rem;
   color: var(--ink-muted);
 }
 
 .story-headline {
   margin: 0 0 10px;
   font-family: var(--font-serif);
-  font-size: clamp(1.18rem, 2vw, 1.45rem);
+  font-size: clamp(1.18rem, 2vw, 1.44rem);
   line-height: 1.26;
   font-weight: 700;
   color: var(--ink-primary);
 }
 
 .story-card.featured .story-headline {
-  font-size: clamp(1.4rem, 2.5vw, 1.8rem);
+  font-size: clamp(1.38rem, 2.4vw, 1.75rem);
+}
+
+.key-points-box {
+  background: var(--bg-paper);
+  border-radius: var(--radius-sm);
+  padding: 11px 14px;
+  margin: 0 0 12px;
+  border-left: 3px solid var(--accent-india);
+}
+
+.story-card[data-cat="world"] .key-points-box { background: #F4FCFB; border-left-color: var(--accent-world); }
+.story-card[data-cat="maharashtra"] .key-points-box { background: #FFF8F4; border-left-color: var(--accent-mh); }
+.story-card[data-cat="india"] .key-points-box { background: #F4F8FF; border-left-color: var(--accent-india); }
+.story-card[data-cat="sports"] .key-points-box { background: #F3FCF6; border-left-color: var(--accent-sports); }
+.story-card[data-cat="entertainment"] .key-points-box { background: #FAF5FF; border-left-color: var(--accent-cinema); }
+.story-card[data-cat="other"] .key-points-box { background: #F5F7FF; border-left-color: var(--accent-other); }
+
+.key-points-label {
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+  display: block;
+  margin-bottom: 5px;
+}
+
+.key-points-list {
+  margin: 0;
+  padding-left: 16px;
+  display: grid;
+  gap: 5px;
+  font-size: 0.88rem;
+  color: var(--ink-primary);
+  line-height: 1.45;
 }
 
 .story-summary {
-  margin: 0 0 14px;
-  font-size: 0.94rem;
+  margin: 0 0 12px;
+  font-size: 0.92rem;
   color: var(--ink-secondary);
-  line-height: 1.58;
+  line-height: 1.56;
 }
 
 .story-footer {
@@ -568,7 +771,7 @@ button {
 }
 
 .source-attr {
-  font-size: 0.78rem;
+  font-size: 0.77rem;
   color: var(--ink-muted);
   font-weight: 600;
 }
@@ -580,40 +783,40 @@ button {
 }
 
 .btn-brief {
-  background: var(--bg-navy);
+  background: var(--bg-indigo);
   color: #FFFFFF;
   border: none;
-  border-radius: var(--radius-sm);
-  padding: 8px 13px;
-  font-size: 0.82rem;
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 0.81rem;
   font-weight: 600;
-  min-height: 38px;
+  min-height: 36px;
   transition: background 0.16s ease;
 }
 
 .btn-brief:hover {
-  background: var(--accent-blue);
+  background: var(--accent-india);
 }
 
 .source-link {
   font-size: 0.81rem;
   font-weight: 600;
   text-decoration: none;
-  color: var(--accent-blue);
+  color: var(--accent-india);
   padding: 6px 4px;
 }
 
-/* ---------- Expandable Dossier / Full Story Details ---------- */
+/* ---------- Expandable Dossier ---------- */
 .story-dossier-inline {
-  margin-top: 14px;
+  margin-top: 8px;
   border-top: 1px dashed var(--border-strong);
-  padding-top: 10px;
+  padding-top: 8px;
 }
 
 .story-dossier-inline summary {
-  font-size: 0.84rem;
+  font-size: 0.82rem;
   font-weight: 600;
-  color: var(--accent-blue);
+  color: var(--accent-india);
   cursor: pointer;
   padding: 4px 0;
   list-style: none;
@@ -624,28 +827,28 @@ button {
 }
 
 .dossier-blocks {
-  margin-top: 12px;
+  margin-top: 10px;
   display: grid;
-  gap: 12px;
-  font-size: 0.9rem;
+  gap: 10px;
+  font-size: 0.89rem;
 }
 
 .dossier-block {
   background: var(--bg-paper);
-  border-left: 3px solid var(--accent-blue);
+  border-left: 3px solid var(--accent-india);
   padding: 10px 14px;
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
 }
 
-.dossier-block.fact { border-left-color: #15803D; }
-.dossier-block.context { border-left-color: #1E4D7B; }
-.dossier-block.analysis { border-left-color: #B45309; }
+.dossier-block.fact { border-left-color: #15803D; background: #F3FCF6; }
+.dossier-block.context { border-left-color: #2563EB; background: #F4F8FF; }
+.dossier-block.analysis { border-left-color: #B45309; background: #FFFBF0; }
 .dossier-block.unconfirmed { border-left-color: #DC2626; background: #FEF2F2; }
 
 .dossier-label {
   display: block;
   font-family: var(--font-mono);
-  font-size: 0.71rem;
+  font-size: 0.7rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -653,87 +856,164 @@ button {
   margin-bottom: 4px;
 }
 
-/* ---------- Maharashtra Dedicated Section & Politician Profiles ---------- */
-.maharashtra-desk {
-  background: linear-gradient(180deg, #FFFDF9 0%, #FAF5EC 100%);
-  border-top: 1px solid var(--border-light);
+/* ---------- Compact Photo Who's Who (Maharashtra, India, World) ---------- */
+.whoswho-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
 }
 
-.maharashtra-desk .section-header {
-  border-bottom-color: var(--accent-mh);
-}
-
-.profiles-panel {
-  margin-top: 26px;
+.who-pill {
   background: var(--bg-surface);
-  border: 1px solid #F2D6C8;
-  border-radius: var(--radius-md);
-  padding: 20px 22px;
+  border: 1px solid var(--border-light);
+  color: var(--ink-secondary);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 0.82rem;
+  font-weight: 600;
 }
 
-.profiles-panel-head {
+.who-pill.active {
+  background: var(--bg-indigo);
+  color: #FFFFFF;
+  border-color: var(--bg-indigo);
+}
+
+.whoswho-group {
+  margin-bottom: 24px;
+}
+
+.whoswho-group.is-hidden {
+  display: none;
+}
+
+.whoswho-group-title {
+  margin: 0 0 12px;
+  font-family: var(--font-serif);
+  font-size: 1.24rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.whoswho-group-sub {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+}
+
+.whoswho-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 12px;
+}
+
+.who-mini-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  box-shadow: var(--shadow-card);
+}
+
+.who-avatar {
+  width: 54px;
+  height: 54px;
+  border-radius: 12px;
+  object-fit: cover;
+  object-position: top center;
+  flex-shrink: 0;
+  background: var(--bg-tint);
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 2px 8px rgba(29, 39, 59, 0.12);
+}
+
+.who-avatar-fallback {
+  width: 54px;
+  height: 54px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #212E4B, #2563EB);
+  color: #FFFFFF;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.who-info {
+  min-width: 0;
+}
+
+.who-name {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  line-height: 1.25;
+}
+
+.who-role {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--accent-mh);
+  margin: 2px 0 5px;
+}
+
+.whoswho-group[data-group="india"] .who-role { color: var(--accent-india); }
+.whoswho-group[data-group="world"] .who-role { color: var(--accent-world); }
+
+.who-note {
+  margin: 0;
+  font-size: 0.81rem;
+  line-height: 1.42;
+  color: var(--ink-secondary);
+}
+
+/* Inline compact Maharashtra Who's Who strip inside #maharashtra */
+.mh-inline-who {
+  margin-top: 24px;
+  background: linear-gradient(135deg, #FFFDF9 0%, #FFF4EC 100%);
+  border: 1px solid #F6D8C6;
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+}
+
+.mh-inline-who-head {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  align-items: baseline;
+  align-items: center;
   gap: 8px;
-  margin-bottom: 16px;
+  margin-bottom: 14px;
 }
 
-.profiles-panel-head h3 {
+.mh-inline-who-head h3 {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: 1.28rem;
+  font-size: 1.18rem;
   color: var(--accent-mh);
-}
-
-.profiles-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
-}
-
-.profile-card {
-  background: var(--bg-paper);
-  border: 1px solid var(--border-light);
-  border-radius: var(--radius-sm);
-  padding: 14px 15px;
-}
-
-.profile-name {
-  margin: 0 0 2px;
-  font-weight: 700;
-  font-size: 0.98rem;
-  color: var(--ink-primary);
-}
-
-.profile-role {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: var(--accent-mh);
-  margin-bottom: 8px;
-  display: block;
-}
-
-.profile-card p {
-  margin: 0;
-  font-size: 0.85rem;
-  line-height: 1.5;
-  color: var(--ink-secondary);
 }
 
 /* ---------- Daily Learning Module ---------- */
 .learn-section {
-  background: var(--bg-learn);
-  border-top: 2px solid var(--accent-brass);
-  border-bottom: 2px solid var(--accent-brass);
+  background: linear-gradient(180deg, #FFFDF5 0%, #FAF6EE 100%);
 }
 
 .learn-card {
   background: var(--bg-surface);
-  border: 1px solid #EADDC4;
+  border: 1px solid #F0DFC2;
   border-radius: var(--radius-lg);
-  padding: clamp(20px, 3.5vw, 36px);
+  padding: clamp(20px, 3.5vw, 34px);
   box-shadow: var(--shadow-card);
 }
 
@@ -760,7 +1040,7 @@ button {
 
 .learn-title {
   font-family: var(--font-serif);
-  font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
   line-height: 1.18;
   margin: 0 0 14px;
   color: var(--ink-primary);
@@ -768,12 +1048,12 @@ button {
 
 .learn-hook {
   font-family: var(--font-serif);
-  font-size: 1.16rem;
+  font-size: 1.13rem;
   line-height: 1.55;
-  color: var(--accent-blue);
-  background: var(--accent-blue-soft);
-  padding: 16px 20px;
-  border-left: 4px solid var(--accent-blue);
+  color: #1E3A8A;
+  background: #EFF6FF;
+  padding: 15px 19px;
+  border-left: 4px solid var(--accent-india);
   border-radius: 0 var(--radius-md) var(--radius-md) 0;
   margin-bottom: 24px;
 }
@@ -781,14 +1061,14 @@ button {
 .learn-columns {
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
-  gap: 28px;
+  gap: 26px;
   align-items: start;
 }
 
 .learn-prose h4 {
   font-family: var(--font-serif);
-  font-size: 1.22rem;
-  margin: 20px 0 8px;
+  font-size: 1.18rem;
+  margin: 18px 0 7px;
   color: var(--ink-primary);
 }
 
@@ -815,7 +1095,7 @@ button {
 
 .learn-visual-caption {
   margin: 10px 0 0;
-  font-size: 0.8rem;
+  font-size: 0.79rem;
   color: var(--ink-muted);
   font-family: var(--font-mono);
 }
@@ -833,7 +1113,7 @@ button {
 .takeaways-box h4 {
   margin: 0 0 10px;
   font-family: var(--font-mono);
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   text-transform: uppercase;
   letter-spacing: 0.07em;
   color: var(--ink-primary);
@@ -844,12 +1124,12 @@ button {
   padding-left: 18px;
   display: grid;
   gap: 8px;
-  font-size: 0.93rem;
+  font-size: 0.92rem;
   color: var(--ink-secondary);
 }
 
 .think-question {
-  background: var(--bg-navy);
+  background: linear-gradient(135deg, #212E4B, #1E4E68);
   color: var(--ink-on-dark);
   border-radius: var(--radius-md);
   padding: 18px 20px;
@@ -858,24 +1138,24 @@ button {
 .think-question span {
   display: block;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.71rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #FCD34D;
+  color: #FDE68A;
   margin-bottom: 8px;
 }
 
 .think-question p {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: 1.06rem;
+  font-size: 1.04rem;
   line-height: 1.48;
 }
 
 /* ---------- Previous Editions & Archive ---------- */
 .archive-strip {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
   gap: 14px;
 }
 
@@ -889,22 +1169,23 @@ button {
   border-radius: var(--radius-md);
   text-decoration: none;
   color: inherit;
+  box-shadow: var(--shadow-card);
   transition: border-color 0.16s ease, transform 0.16s ease;
 }
 
 .edition-pill-card:hover {
-  border-color: var(--accent-blue);
+  border-color: var(--accent-india);
   transform: translateY(-2px);
 }
 
 .edition-pill-card.current {
-  border-color: var(--accent-blue);
-  background: var(--accent-blue-soft);
+  border-color: var(--accent-india);
+  background: #EFF6FF;
 }
 
 .edition-date-label {
   font-family: var(--font-serif);
-  font-size: 1.15rem;
+  font-size: 1.14rem;
   font-weight: 700;
   color: var(--ink-primary);
 }
@@ -917,13 +1198,13 @@ button {
 .edition-tag {
   font-family: var(--font-mono);
   font-size: 0.7rem;
-  color: var(--accent-blue);
+  color: var(--accent-india);
   text-transform: uppercase;
 }
 
 /* ---------- Suggestion Box ---------- */
 .suggestion-section {
-  background: var(--bg-tint);
+  background: linear-gradient(180deg, #FAF6EE 0%, #F0ECE3 100%);
 }
 
 .suggestion-layout {
@@ -972,16 +1253,16 @@ button {
 .form-field select:focus,
 .form-field textarea:focus,
 .form-field input:focus {
-  outline: 2px solid var(--accent-blue);
-  border-color: var(--accent-blue);
+  outline: 2px solid var(--accent-india);
+  border-color: var(--accent-india);
 }
 
 .btn-submit {
-  background: var(--bg-navy);
+  background: var(--bg-indigo);
   color: #FFFFFF;
   border: none;
-  border-radius: var(--radius-sm);
-  padding: 12px 20px;
+  border-radius: 999px;
+  padding: 12px 22px;
   font-size: 0.95rem;
   font-weight: 600;
   min-height: 44px;
@@ -989,7 +1270,7 @@ button {
 }
 
 .btn-submit:hover {
-  background: var(--accent-blue);
+  background: var(--accent-india);
 }
 
 .btn-submit:disabled {
@@ -1018,13 +1299,13 @@ button {
   border: 1px solid #FCA5A5;
 }
 
-/* ---------- Story Briefing Modal (Desktop + Mobile) ---------- */
+/* ---------- Modal ---------- */
 .brief-modal {
   position: fixed;
   inset: 0;
   z-index: 100;
-  background: rgba(15, 23, 42, 0.6);
-  backdrop-filter: blur(4px);
+  background: rgba(20, 29, 47, 0.58);
+  backdrop-filter: blur(5px);
   display: none;
   align-items: center;
   justify-content: center;
@@ -1065,16 +1346,16 @@ button {
 
 .modal-content-body h2 {
   font-family: var(--font-serif);
-  font-size: 1.65rem;
+  font-size: 1.62rem;
   line-height: 1.25;
   margin: 8px 0 12px;
 }
 
 /* ---------- Footer ---------- */
 .site-footer {
-  background: var(--bg-navy);
+  background: var(--bg-indigo-deep);
   color: #CBD5E1;
-  padding: 36px 0 40px;
+  padding: 34px 0 38px;
   font-size: 0.88rem;
 }
 
@@ -1114,28 +1395,22 @@ button {
   .masthead-meta-right {
     text-align: center;
   }
-  .intro-layout,
+  .headlines-hero,
+  .headlines-grid,
+  .headlines-bottom-strip,
   .learn-columns,
   .takeaways-box,
   .suggestion-layout,
   .footer-grid {
     grid-template-columns: 1fr;
   }
-  .story-grid.three-col {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .profiles-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }
 
 @media (max-width: 720px) {
   .container {
-    padding: 0 15px;
+    padding: 0 14px;
   }
-  .story-grid,
-  .story-grid.three-col,
-  .profiles-grid {
+  .story-grid {
     grid-template-columns: 1fr;
   }
   .story-card.featured {
@@ -1148,6 +1423,12 @@ button {
   }
   .story-body {
     padding: 16px 17px 18px;
+  }
+  .headlines-hero {
+    padding: 18px 17px;
+  }
+  .whoswho-grid {
+    grid-template-columns: 1fr;
   }
   .brief-dialog {
     padding: 20px 18px;

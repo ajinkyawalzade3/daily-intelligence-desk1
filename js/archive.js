@@ -63,9 +63,12 @@
           .reverse()
           .map(
             (item) => `
-            <div class="profile-card">
-              <span class="profile-role">Day ${item.dayNumber} • ${item.category === 'FINANCE' ? 'Finance' : 'Theories & Case Studies'} • ${escapeHtml(item.date)}</span>
-              <h4 class="profile-name">${escapeHtml(item.title)}</h4>
+            <div class="who-mini-card">
+              <div class="who-avatar-fallback" style="background:linear-gradient(135deg,#B45309,#F59E0B);">D${item.dayNumber}</div>
+              <div class="who-info">
+                <h4 class="who-name">${escapeHtml(item.title)}</h4>
+                <span class="who-role" style="color:var(--accent-brass);">${item.category === 'FINANCE' ? 'Finance' : 'Theories & Case Studies'} • ${escapeHtml(item.date)}</span>
+              </div>
             </div>
           `
           )

@@ -33,7 +33,8 @@ await test('Required core files and directories exist', async () => {
     'editions/2026-12-10.html',
     'data/editions.json',
     'data/learning-history.json',
-    'data/maharashtra-profiles.json'
+    'data/maharashtra-profiles.json',
+    'data/whos-who.json'
   ];
   for (const rel of required) {
     await fs.access(path.join(ROOT_DIR, rel));
@@ -45,16 +46,18 @@ await test('Homepage and sample edition contain all 6 news sections + Learning +
   const editionHtml = await fs.readFile(path.join(EDITIONS_DIR, '2026-12-10.html'), 'utf8');
 
   for (const html of [indexHtml, editionHtml]) {
-    for (const id of ['india', 'world', 'maharashtra', 'sports', 'entertainment', 'other', 'learn-today', 'previous-editions', 'suggestion-box']) {
+    for (const id of ['headlines', 'india', 'world', 'maharashtra', 'sports', 'entertainment', 'other', 'learn-today', 'whos-who', 'previous-editions', 'suggestion-box']) {
       assert.match(html, new RegExp(`id="${id}"`), `Missing section #${id}`);
     }
+    assert.match(html, /class="key-points-box"/, 'Stories must display highlighted key takeaways');
+    assert.match(html, /class="who-avatar"/, 'Who is Who must include leader portraits');
     assert.doesNotMatch(html, /id="fashion"/i, 'Must not include Fashion section');
     assert.doesNotMatch(html, /id="science"/i, 'Must not include Science section');
     assert.doesNotMatch(html, /vertexaisearch\.cloud\.google\.com/, 'Must not expose search redirect links');
     assert.match(html, /Devendra Fadnavis/);
     assert.match(html, /Sunetra Pawar/);
-    assert.match(html, /Eknath Shinde/);
-    assert.match(html, /Rohit Pawar/);
+    assert.match(html, /Narendra Modi/);
+    assert.match(html, /Mark Carney/);
   }
 });
 

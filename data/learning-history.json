@@ -1,7 +1,7 @@
 {
   "sequenceRule": "Alternate strictly between FINANCE and THEORIES_AND_CASE_STUDIES across consecutive editions without restarting on calendar changes.",
-  "lastCategory": "FINANCE",
-  "nextCategory": "THEORIES_AND_CASE_STUDIES",
+  "lastCategory": "THEORIES_AND_CASE_STUDIES",
+  "nextCategory": "FINANCE",
   "coveredTopics": [
     {
       "date": "2026-12-10",
@@ -9,6 +9,13 @@
       "category": "FINANCE",
       "slug": "visa-four-party-tollbooth-economics",
       "title": "How Visa Makes ~50% Operating Margins Without Lending a Rupee"
+    },
+    {
+      "date": "2026-12-13",
+      "dayNumber": 2,
+      "category": "THEORIES_AND_CASE_STUDIES",
+      "slug": "principal-agent-problem",
+      "title": "The Principal–Agent Problem: Why Smart Organizations Make Dumb Decisions"
     }
   ]
 }

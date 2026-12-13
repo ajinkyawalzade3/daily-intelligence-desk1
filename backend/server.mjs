@@ -28,7 +28,8 @@ const PUBLIC_FILES = new Set([
   '/sw.js',
   '/data/editions.json',
   '/data/learning-history.json',
-  '/data/maharashtra-profiles.json'
+  '/data/maharashtra-profiles.json',
+  '/data/whos-who.json'
 ]);
 
 const PUBLIC_PREFIXES = ['/css/', '/js/', '/assets/', '/editions/'];

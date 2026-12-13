@@ -1,0 +1,134 @@
+{
+  "updatedAt": "2026-12-13",
+  "groups": [
+    {
+      "id": "maharashtra",
+      "title": "Maharashtra",
+      "subtitle": "State Cabinet, Coalition & Key Opposition Voices",
+      "leaders": [
+        {
+          "name": "Devendra Fadnavis",
+          "role": "Chief Minister • BJP",
+          "note": "Leads the Mahayuti govt; steering the Nagpur Winter Session & Delimitation ratification.",
+          "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Shri_Devendra_Gangadharrao_Fadnavis.jpg/330px-Shri_Devendra_Gangadharrao_Fadnavis.jpg"
+        },
+        {
+          "name": "Eknath Shinde",
+          "role": "Deputy CM • Shiv Sena",
+          "note": "Former CM (2022–24); oversees urban infra and coordinates Shiv Sena MLAs in Mahayuti.",
+          "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Eknath_Shinde_SS.jpg/330px-Eknath_Shinde_SS.jpg"
+        },
+        {
+          "name": "Sunetra Pawar",
+          "role": "Deputy CM • NCP President",
+          "note": "Took charge after Ajit Pawar's passing in Jan 2026; leading her first Winter Session.",
+          "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5f/President_of_India%2C_Pratibha_Patil_%28left%29_with_Sunetra_Ajitdada_Pawar_%28right%29_at_Rashtrapati_Bhavan_%28cropped%29_%282%29.jpg"
+        },
+        {
+          "name": "Chandrashekhar Bawankule",
+          "role": "Revenue Minister • BJP",
+          "note": "Senior Vidarbha leader; negotiated directly with Nagpur farmers' protest delegations.",
+          "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/The_Maharashtra_Energy_Minister%2C_Shri_Chandrashkahr_Bawankule_calling_on_the_Minister_of_State_%28IC%29_for_Power_and_New_and_Renewable_Energy%2C_Shri_Raj_Kumar_Singh%2C_in_New_Delhi_on_October_16%2C_2017_%28cropped%29.jpg/330px-thumbnail.jpg"
+        },
+        {
+          "name": "Rohit Pawar",
+          "role": "MLA (Karjat-Jamkhed) • NCP (SP)",
+          "note": "Opposition leader who led the Nagpur tractor march demanding farmer loan relief.",
+          "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/RR_Pawar.png/330px-RR_Pawar.png"
+        },
+        {
+          "name": "Sharad Pawar",
+          "role": "NCP (SP) Chief • MP",
+          "note": "4-time former CM; his party's Delimitation vote sparked friction inside the MVA opposition.",
+          "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/The_Union_Minister_for_Agriculture_and_Food_Processing_Industries%2C_Shri_Sharad_Pawar_addressing_at_the_launch_of_the_Sahana_Group%E2%80%99s_New_Marathi_Channel_%E2%80%9CJai_Maharashtra%E2%80%9D%2C_in_Mumbai_on_April_27%2C_2013_%28cropped%29.jpg/330px-thumbnail.jpg"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India",
+      "subtitle": "Union Government, RBI & National Opposition",
+      "leaders": [
+        {
+          "name": "Narendra Modi",
+          "role": "Prime Minister of India • BJP",
+          "note": "Heads the Union government; leading India's G20, US, Canada & Europe diplomatic outreach.",
+          "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg/330px-The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg"
+        },
+        {
+          "name": "Droupadi Murmu",
+          "role": "President of India",
+          "note": "Constitutional head of state; summons Parliamentary sessions and gives assent to Bills.",
+          "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/President_of_India_Droupadi_Murmu_official_portrait_%28cropped%29.jpg/330px-President_of_India_Droupadi_Murmu_official_portrait_%28cropped%29.jpg"
+        },
+        {
+          "name": "Sanjay Malhotra",
+          "role": "Governor • Reserve Bank of India",
+          "note": "Steering monetary policy (6.00% repo rate) and bank cyber/AI supervision since Dec 2024.",
+          "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Sanjay_Malhotra_RBI.jpg/330px-Sanjay_Malhotra_RBI.jpg"
+        },
+        {
+          "name": "Nirmala Sitharaman",
+          "role": "Union Finance Minister",
+          "note": "Leads fiscal policy, taxation reforms, and India's capital expenditure push.",
+          "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Am_11._April_2025_empfing_Au%C3%9Fenministerin_Beate_Meinl-Reisinger_die_indische_Finanzministerin_Nirmala_Sitharaman_in_Wien_%2854445397025%29_%28cropped%29.jpg/330px-Am_11._April_2025_empfing_Au%C3%9Fenministerin_Beate_Meinl-Reisinger_die_indische_Finanzministerin_Nirmala_Sitharaman_in_Wien_%2854445397025%29_%28cropped%29.jpg"
+        },
+        {
+          "name": "Amit Shah",
+          "role": "Union Home Minister",
+          "note": "Oversees internal security, policing, and the I4C national cybercrime crackdown.",
+          "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Shri_Amit_Shah_in_Raigad.jpg/330px-Shri_Amit_Shah_in_Raigad.jpg"
+        },
+        {
+          "name": "S. Jaishankar",
+          "role": "External Affairs Minister",
+          "note": "Steers bilateral trade diplomacy with the US, Canada, Europe, and the Global South.",
+          "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/The_official_portrait_of_External_Minister_Subrahmanyam_Jaishankar.jpg/330px-The_official_portrait_of_External_Minister_Subrahmanyam_Jaishankar.jpg"
+        },
+        {
+          "name": "Rahul Gandhi",
+          "role": "Leader of Opposition • Congress",
+          "note": "Heads the Lok Sabha opposition; leading protests on delimitation and federal issues.",
+          "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Rahul_Gandhi.png/330px-Rahul_Gandhi.png"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "subtitle": "Key Global Leaders Shaping International Headlines",
+      "leaders": [
+        {
+          "name": "Donald Trump",
+          "role": "President • United States",
+          "note": "Shaping US tariff negotiations, G20 talks, and global trade & security posture.",
+          "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg"
+        },
+        {
+          "name": "Mark Carney",
+          "role": "Prime Minister • Canada",
+          "note": "Former central banker; driving Canada's renewed strategic trade reset with India.",
+          "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg/330px-Mark_Carney_Argentina_v_Spain_19_July_2026-303_%283x4_close_up_cropped%29.jpg"
+        },
+        {
+          "name": "Andy Burnham",
+          "role": "Prime Minister • United Kingdom",
+          "note": "Assumed office in July 2026; advancing UK AI safety standards and online regulation.",
+          "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Prime_Minister_Andy_Burnham_portrait_%28cropped%29.jpg/330px-Prime_Minister_Andy_Burnham_portrait_%28cropped%29.jpg"
+        },
+        {
+          "name": "Gadi Eisenkot",
+          "role": "Prime Minister • Israel",
+          "note": "Former IDF chief leading a new Israeli coalition transition in the Knesset.",
+          "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/330px-Gadi_Eisenkot_2_%28cropped%29.jpg"
+        },
+        {
+          "name": "Xi Jinping",
+          "role": "President • China",
+          "note": "Directs Beijing's tech self-reliance, export controls, and Indo-Pacific strategy.",
+          "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Prime_Minister_Keir_Starmer_visits_China_%2855066713683%29_%28cropped%2Bangle%29.jpg/330px-Prime_Minister_Keir_Starmer_visits_China_%2855066713683%29_%28cropped%2Bangle%29.jpg"
+        }
+      ]
+    }
+  ]
+}
