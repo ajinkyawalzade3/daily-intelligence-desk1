@@ -37,7 +37,7 @@ function toBriefStory(item, categoryId, categoryLabel, isFeatured) {
     summary,
     whatHappened: summary,
     whyItMatters: `Selected from ${item.source} for today's ${categoryLabel} briefing. Check original reporting for full policy or market implications.`,
-    backgroundContext: 'Automated RSS curation without an external LLM API key configured; structured directly from verified publisher feed metadata.',
+    backgroundContext: 'Structured directly from verified publisher RSS metadata; open the source link for full background reporting.',
     peopleOrgs: item.source,
     eventDate: item.pubDate ? item.pubDate.slice(0, 16) : 'Recent',
     publishedAt: item.pubDate || 'Verified feed timestamp',
@@ -47,7 +47,7 @@ function toBriefStory(item, categoryId, categoryLabel, isFeatured) {
     imageCaption: item.imageUrl ? `Image via ${item.source}` : '',
     epistemic: {
       confirmed: `Headline, publication timestamp, and summary sourced directly from ${item.source} RSS feed.`,
-      analysis: 'Full multi-source editorial synthesis enriches this card when server-side GEMINI_API_KEY is enabled.'
+      analysis: 'Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis.'
     }
   };
 }
