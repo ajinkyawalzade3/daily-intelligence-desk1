@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-14",
+  "displayDate": "14 December 2026",
+  "dayOfWeek": "Monday",
+  "editionNumber": 3,
+  "readingMinutes": "10–15 min",
+  "introHeadline": "Budget for 2027-28 may treat global shocks as new normal",
+  "introMessage": "Automated morning intelligence briefing for 14 December 2026 compiled from verified RSS feeds.",
+  "highlights": [
+    {
+      "tag": "India",
+      "text": "Budget for 2027-28 may treat global shocks as new normal"
+    },
+    {
+      "tag": "World",
+      "text": "Burnham will call out Putin if he joins G20 via video"
+    },
+    {
+      "tag": "Maharashtra Politics",
+      "text": "NCP(SP) mulls over forming a third front, Congress calls it BJP’s ‘B Team’"
+    },
+    {
+      "tag": "Sports",
+      "text": "Stick to cricket at pressers: BCCI’s directive to players and support staff"
+    }
+  ],
+  "sections": [
+    {
+      "id": "india",
+      "title": "India",
+      "kicker": "India",
+      "stories": [
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India",
+          "featured": true,
+          "headline": "Budget for 2027-28 may treat global shocks as new normal",
+          "keyPoints": [
+            "Even though the Indian economy has weathered the Ukraine and West Asia wars relatively well, the Budget is expected to balance capital and r",
+            "Reported by LiveMint (Economy) (Mon, 14 Dec 2026)"
+          ],
+          "summary": "Even though the Indian economy has weathered the Ukraine and West Asia wars relatively well, the Budget is expected to balance capital and revenue spending while making room for measures that cushion the economy against future disruptions.",
+          "whatHappened": "Even though the Indian economy has weathered the Ukraine and West Asia wars relatively well, the Budget is expected to balance capital and revenue spending while making room for measures that cushion the economy against future disruptions.",
+          "whyItMatters": "Selected from LiveMint (Economy) for today's India briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "LiveMint (Economy)",
+          "eventDate": "Mon, 14 Dec 2026",
+          "publishedAt": "Mon, 14 Dec 2026 05:31:01 +0530",
+          "source": "LiveMint (Economy)",
+          "url": "https://www.livemint.com/economy/union-budget-2027-28-global-oil-shock-iran-war-11797161750568.html",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/13/1600x900/logo/Nirmala-Sitharaman-14_1738402928187_1797175448989_OD1U_6598d792-f47a-496d-97ec-f0debf723fca_fHTm.jpg",
+          "imageCaption": "Image via LiveMint (Economy)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from LiveMint (Economy) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India",
+          "featured": false,
+          "headline": "Budget 2027-28: CII urges Centre to target 4% fiscal deficit, raise capex to ₹12.7 lakh crore",
+          "keyPoints": [
+            "The industry body has also proposed institutionalising a minimum annual central government capital expenditure target of 3% of GDP under the",
+            "Reported by LiveMint (Economy) (Sun, 13 Dec 2026)"
+          ],
+          "summary": "The industry body has also proposed institutionalising a minimum annual central government capital expenditure target of 3% of GDP under the Fiscal Responsibility and Budget Management framework",
+          "whatHappened": "The industry body has also proposed institutionalising a minimum annual central government capital expenditure target of 3% of GDP under the Fiscal Responsibility and Budget Management framework",
+          "whyItMatters": "Selected from LiveMint (Economy) for today's India briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "LiveMint (Economy)",
+          "eventDate": "Sun, 13 Dec 2026",
+          "publishedAt": "Sun, 13 Dec 2026 17:28:38 +0530",
+          "source": "LiveMint (Economy)",
+          "url": "https://www.livemint.com/economy/budget-2027-28-cii-urges-centre-to-target-4-fiscal-deficit-raise-capex-to-rs-12-7-lakh-crore-11797161846482.html",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/13/1600x900/logo/PTI11-20-2026-000075B-0_1797162578155_Y8i6_1797162639883_a2mQ_b5c699fb-53a1-4876-aa09-f21ea5403267_5Q5A.jpg",
+          "imageCaption": "Image via LiveMint (Economy)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from LiveMint (Economy) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India",
+          "featured": false,
+          "headline": "Onion prices crash by 55% in a month; Bhujbal seeks Centre’s intervention",
+          "keyPoints": [
+            "The Maharashtra Minister has sought increased procurement through NAFED and NCCF, a stable export policy, and financial assistance for setti",
+            "Reported by The Hindu (National) (Sun, 13 Dec 2026)"
+          ],
+          "summary": "The Maharashtra Minister has sought increased procurement through NAFED and NCCF, a stable export policy, and financial assistance for setting up an onion processing facility at Lasalgaon",
+          "whatHappened": "The Maharashtra Minister has sought increased procurement through NAFED and NCCF, a stable export policy, and financial assistance for setting up an onion processing facility at Lasalgaon",
+          "whyItMatters": "Selected from The Hindu (National) for today's India briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (National)",
+          "eventDate": "Sun, 13 Dec 2026",
+          "publishedAt": "Sun, 13 Dec 2026 21:24:15 +0530",
+          "source": "The Hindu (National)",
+          "url": "https://www.thehindu.com/news/national/maharashtra/onion-prices-crash-by-55-in-a-month-bhujbal-seeks-centres-intervention/article71810946.ece",
+          "image": "https://th-i.thgim.com/public/incoming/b65i27/article71811519.ece/alternates/LANDSCAPE_1200/20261209128L.jpg",
+          "imageCaption": "Image via The Hindu (National)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (National) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "kicker": "World",
+      "stories": [
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": true,
+          "headline": "Burnham will call out Putin if he joins G20 via video",
+          "keyPoints": [
+            "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+            "Reported by BBC News (World) (Mon, 14 Dec 2026)"
+          ],
+          "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+          "whatHappened": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+          "whyItMatters": "Selected from BBC News (World) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "BBC News (World)",
+          "eventDate": "Mon, 14 Dec 2026",
+          "publishedAt": "Mon, 14 Dec 2026 01:18:38 GMT",
+          "source": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffda/live/0fc87bc0-f71f-11f1-8809-836296c609cb.png",
+          "imageCaption": "Image via BBC News (World)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from BBC News (World) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "Getting very close with India: Donald Trump on trade deal",
+          "keyPoints": [
+            "Prime Minister Modi arrived in Miami on a three-day visit to participate in the G20 Leaders’ Summit at the invitation of President Trump",
+            "Reported by The Hindu (International) (Mon, 14 Dec 2026)"
+          ],
+          "summary": "Prime Minister Modi arrived in Miami on a three-day visit to participate in the G20 Leaders’ Summit at the invitation of President Trump",
+          "whatHappened": "Prime Minister Modi arrived in Miami on a three-day visit to participate in the G20 Leaders’ Summit at the invitation of President Trump",
+          "whyItMatters": "Selected from The Hindu (International) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (International)",
+          "eventDate": "Mon, 14 Dec 2026",
+          "publishedAt": "Mon, 14 Dec 2026 06:44:10 +0530",
+          "source": "The Hindu (International)",
+          "url": "https://www.thehindu.com/news/international/getting-very-close-with-india-donald-trump-on-trade-deal/article71812616.ece",
+          "image": "https://th-i.thgim.com/public/incoming/jmmrd3/article71812620.ece/alternates/LANDSCAPE_1200/AP12_13_2026_000050B.jpg",
+          "imageCaption": "Image via The Hindu (International)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (International) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "India, Canada announce task force on transnational crime, annual summit meeting",
+          "keyPoints": [
+            "India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in t",
+            "Reported by The Hindu (International) (Sun, 13 Dec 2026)"
+          ],
+          "summary": "India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country",
+          "whatHappened": "India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country",
+          "whyItMatters": "Selected from The Hindu (International) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (International)",
+          "eventDate": "Sun, 13 Dec 2026",
+          "publishedAt": "Sun, 13 Dec 2026 18:38:11 +0530",
+          "source": "The Hindu (International)",
+          "url": "https://www.thehindu.com/news/national/india-canada-announce-task-force-on-transnational-crime-annual-summit-meeting/article71810866.ece",
+          "image": "https://th-i.thgim.com/public/incoming/l89lmd/article71810873.ece/alternates/LANDSCAPE_1200/20261213260L.jpg",
+          "imageCaption": "Image via The Hindu (International)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (International) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "maharashtra",
+      "title": "Maharashtra Politics",
+      "kicker": "Maharashtra Politics",
+      "stories": [
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": true,
+          "headline": "NCP(SP) mulls over forming a third front, Congress calls it BJP’s ‘B Team’",
+          "keyPoints": [
+            "Congress asks whether the NCP(SP) has walked out of Indian National Developmental Inclusive Alliance (INDIA)",
+            "Reported by The Hindu (Mumbai) (Sat, 12 Dec 2026)"
+          ],
+          "summary": "Congress asks whether the NCP(SP) has walked out of Indian National Developmental Inclusive Alliance (INDIA)",
+          "whatHappened": "Congress asks whether the NCP(SP) has walked out of Indian National Developmental Inclusive Alliance (INDIA)",
+          "whyItMatters": "Selected from The Hindu (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Mumbai)",
+          "eventDate": "Sat, 12 Dec 2026",
+          "publishedAt": "Sat, 12 Dec 2026 20:56:09 +0530",
+          "source": "The Hindu (Mumbai)",
+          "url": "https://www.thehindu.com/news/national/maharashtra/sule-speaks-of-need-for-non-bjp-non-congress-front-b-team-of-bjp-says-sapkal/article71807597.ece",
+          "image": "https://th-i.thgim.com/public/incoming/s9bhss/article71807608.ece/alternates/LANDSCAPE_1200/20261202399L.jpg",
+          "imageCaption": "Image via The Hindu (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "Narendra Modi, Amit Shah and Gautam Adani extend birthday greetings to Sharad Pawar",
+          "keyPoints": [
+            "Maharashtra Chief Minister Devendra Fadnavis also took to X to wish Mr.",
+            "Key figure: Devendra Fadnavis (Chief Minister of Maharashtra)"
+          ],
+          "summary": "Maharashtra Chief Minister Devendra Fadnavis also took to X to wish Mr. Pawar a long life and good health",
+          "whatHappened": "Maharashtra Chief Minister Devendra Fadnavis also took to X to wish Mr. Pawar a long life and good health",
+          "whyItMatters": "Selected from The Hindu (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Devendra Fadnavis (Chief Minister of Maharashtra, Bharatiya Janata Party (BJP) — Mahayuti Alliance): Steering the 2026 Nagpur Winter Session, defending the ratification of the Constitution (132nd Amendment) & Delimitation Bill, and overseeing state responses to rural water distress and urban infrastructure. Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President, Nationalist Congress Party (NCP) — Mahayuti Alliance): Leading her first Winter Session as Deputy Chief Minister; she moved Maharashtra's legislative resolution ratifying Parliament's Delimitation Bill while urging NCP legislators to prioritize drought relief. Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed), NCP (Sharadchandra Pawar) — MVA Opposition): Led the 'Nyay Hakk Tractor Morcha' toward Nagpur's Vidhan Bhavan demanding farm loan waivers and drought aid, pausing the march only after securing formal talks with a Monday deadline. Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament, NCP (Sharadchandra Pawar) — Maha Vikas Aghadi (MVA)): His party's parliamentary support for the Delimitation Bill sparked sharp friction with MVA partners Congress and Shiv Sena (UBT) at the start of the Nagpur session.",
+          "peopleOrgs": "Devendra Fadnavis (Chief Minister of Maharashtra), Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President), Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed)), Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament)",
+          "eventDate": "Sat, 12 Dec 2026",
+          "publishedAt": "Sat, 12 Dec 2026 20:00:40 +0530",
+          "source": "The Hindu (Mumbai)",
+          "url": "https://www.thehindu.com/news/national/maharashtra/narendra-modi-amit-shah-and-gautam-adani-extend-birthday-greetings-to-sharad-pawar/article71808048.ece",
+          "image": "https://th-i.thgim.com/public/incoming/cx2hm6/article71808232.ece/alternates/LANDSCAPE_1200/20261212206L.jpg",
+          "imageCaption": "Image via The Hindu (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "NCP-SP cancels customary birthday ceremony of Sharad Pawar, to conduct public welfare initiatives",
+          "keyPoints": [
+            "Mr.",
+            "Key figure: Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President)"
+          ],
+          "summary": "Mr. Pawar will be celebrating the 87th birthday on December 12 by organising several public welfare and relief activities, said Nationalist Congress Party (SP)",
+          "whatHappened": "Mr. Pawar will be celebrating the 87th birthday on December 12 by organising several public welfare and relief activities, said Nationalist Congress Party (SP)",
+          "whyItMatters": "Selected from The Hindu (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President, Nationalist Congress Party (NCP) — Mahayuti Alliance): Leading her first Winter Session as Deputy Chief Minister; she moved Maharashtra's legislative resolution ratifying Parliament's Delimitation Bill while urging NCP legislators to prioritize drought relief. Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed), NCP (Sharadchandra Pawar) — MVA Opposition): Led the 'Nyay Hakk Tractor Morcha' toward Nagpur's Vidhan Bhavan demanding farm loan waivers and drought aid, pausing the march only after securing formal talks with a Monday deadline. Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament, NCP (Sharadchandra Pawar) — Maha Vikas Aghadi (MVA)): His party's parliamentary support for the Delimitation Bill sparked sharp friction with MVA partners Congress and Shiv Sena (UBT) at the start of the Nagpur session.",
+          "peopleOrgs": "Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President), Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed)), Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament)",
+          "eventDate": "Sat, 12 Dec 2026",
+          "publishedAt": "Sat, 12 Dec 2026 02:09:40 +0530",
+          "source": "The Hindu (Mumbai)",
+          "url": "https://www.thehindu.com/news/national/maharashtra/ncp-sp-cancels-customary-birthday-ceremony-of-sharad-pawar-to-conduct-public-welfare-initiatives/article71804932.ece",
+          "image": "https://th-i.thgim.com/public/incoming/ysix0a/article71805769.ece/alternates/LANDSCAPE_1200/TH26-Snehal-ShaGNKGRPPE6.3.jpg.jpg",
+          "imageCaption": "Image via The Hindu (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "title": "Sports",
+      "kicker": "Sports",
+      "stories": [
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": true,
+          "headline": "Stick to cricket at pressers: BCCI’s directive to players and support staff",
+          "keyPoints": [
+            "The Board’s diktat comes in the wake of head coach Gambhir’s sharp remarks against the commentators and former India captains following the ",
+            "Reported by The Hindu (Sport) (Sun, 13 Dec 2026)"
+          ],
+          "summary": "The Board’s diktat comes in the wake of head coach Gambhir’s sharp remarks against the commentators and former India captains following the drawn Test series in New Zealand",
+          "whatHappened": "The Board’s diktat comes in the wake of head coach Gambhir’s sharp remarks against the commentators and former India captains following the drawn Test series in New Zealand",
+          "whyItMatters": "Selected from The Hindu (Sport) for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Sport)",
+          "eventDate": "Sun, 13 Dec 2026",
+          "publishedAt": "Sun, 13 Dec 2026 19:01:02 +0530",
+          "source": "The Hindu (Sport)",
+          "url": "https://www.thehindu.com/sport/cricket/stick-to-cricket-at-pressers-bccisdirective-to-players-and-support-staff/article71810975.ece",
+          "image": "https://th-i.thgim.com/public/incoming/z0w0v2/article71810955.ece/alternates/LANDSCAPE_1200/GettyImages-2307043376.jpg",
+          "imageCaption": "Image via The Hindu (Sport)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Sport) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": false,
+          "headline": "Kohli scores 56th ODI hundred, surpasses Tendulkar’s record",
+          "keyPoints": [
+            "It was Kohli’s 56th ODI hundred and 87th century in international cricket.",
+            "Reported by The Hindu (Sport) (Sun, 13 Dec 2026)"
+          ],
+          "summary": "It was Kohli’s 56th ODI hundred and 87th century in international cricket. Tendulkar has 60 List A hundreds but holds the record for the most centuries in international cricket — 100",
+          "whatHappened": "It was Kohli’s 56th ODI hundred and 87th century in international cricket. Tendulkar has 60 List A hundreds but holds the record for the most centuries in international cricket — 100",
+          "whyItMatters": "Selected from The Hindu (Sport) for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Sport)",
+          "eventDate": "Sun, 13 Dec 2026",
+          "publishedAt": "Sun, 13 Dec 2026 18:17:00 +0530",
+          "source": "The Hindu (Sport)",
+          "url": "https://www.thehindu.com/sport/cricket/kohli-scores-56th-odi-hundred-surpasses-tendulkars-record/article71810621.ece",
+          "image": "https://th-i.thgim.com/public/incoming/p6yet0/article71810635.ece/alternates/LANDSCAPE_1200/PTI12_13_2026_000356A.jpg",
+          "imageCaption": "Image via The Hindu (Sport)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Sport) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": false,
+          "headline": "'Positive and brave' - have Arsenal got their confidence back?",
+          "keyPoints": [
+            "Speaking on Match of the Day, Danny Murphy praises Arsenal's \"outstanding\" attack as they eased to a 4-1 victory against Bournemouth, taking",
+            "Reported by BBC Sport (Sun, 13 Dec 2026)"
+          ],
+          "summary": "Speaking on Match of the Day, Danny Murphy praises Arsenal's \"outstanding\" attack as they eased to a 4-1 victory against Bournemouth, taking them six points clear at the top of the Premier League.",
+          "whatHappened": "Speaking on Match of the Day, Danny Murphy praises Arsenal's \"outstanding\" attack as they eased to a 4-1 victory against Bournemouth, taking them six points clear at the top of the Premier League.",
+          "whyItMatters": "Selected from BBC Sport for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "BBC Sport",
+          "eventDate": "Sun, 13 Dec 2026",
+          "publishedAt": "Sun, 13 Dec 2026 23:44:16 GMT",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cmwy8z61dwwzo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8170/live/3d181680-f74c-11f1-8195-9b194497d3ab.jpg",
+          "imageCaption": "Image via BBC Sport",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from BBC Sport RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "entertainment",
+      "title": "Movies & Entertainment",
+      "kicker": "Movies & Entertainment",
+      "stories": [
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": true,
+          "headline": "IFFK 2026 | ‘Ekadesham’ movie review: Don Palathara deftly merges the reel and the real in a film about the industry’s strugglers",
+          "keyPoints": [
+            "The film, which revels in the imperfections and uncertainties in its form and content, almost appears to be a rebellion against the supremel",
+            "Reported by The Hindu (Entertainment) (Sun, 13 Dec 2026)"
+          ],
+          "summary": "The film, which revels in the imperfections and uncertainties in its form and content, almost appears to be a rebellion against the supremely polished and soulless AI art",
+          "whatHappened": "The film, which revels in the imperfections and uncertainties in its form and content, almost appears to be a rebellion against the supremely polished and soulless AI art",
+          "whyItMatters": "Selected from The Hindu (Entertainment) for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Entertainment)",
+          "eventDate": "Sun, 13 Dec 2026",
+          "publishedAt": "Sun, 13 Dec 2026 19:46:01 +0530",
+          "source": "The Hindu (Entertainment)",
+          "url": "https://www.thehindu.com/news/national/kerala/iffk-2026-ekadesham-movie-review-don-palathara-deftly-merges-the-reel-and-the-real-in-a-film-about-the-industrys-strugglers/article71811117.ece",
+          "image": "https://th-i.thgim.com/public/news/national/kerala/4jhnlv/article71811104.ece/alternates/LANDSCAPE_1200/Ekadesham.jpg",
+          "imageCaption": "Image via The Hindu (Entertainment)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Entertainment) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": false,
+          "headline": "Makkal Kaavalan row: why does the CBFC censor caste in Indian cinema? | Insight India",
+          "keyPoints": [
+            "The CBFC’s decision to remove the protagonist’s name, Ambethkar, from Tamil film Makkal Kaavalan sparked widespread backlash before the boar",
+            "Reported by The Hindu (Entertainment) (Sat, 12 Dec 2026)"
+          ],
+          "summary": "The CBFC’s decision to remove the protagonist’s name, Ambethkar, from Tamil film Makkal Kaavalan sparked widespread backlash before the board agreed to reverse its decision. Why did the name become so contentious, and why do films that address caste continue t",
+          "whatHappened": "The CBFC’s decision to remove the protagonist’s name, Ambethkar, from Tamil film Makkal Kaavalan sparked widespread backlash before the board agreed to reverse its decision. Why did the name become so contentious, and why do films that address caste continue t",
+          "whyItMatters": "Selected from The Hindu (Entertainment) for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Entertainment)",
+          "eventDate": "Sat, 12 Dec 2026",
+          "publishedAt": "Sat, 12 Dec 2026 19:13:51 +0530",
+          "source": "The Hindu (Entertainment)",
+          "url": "https://www.thehindu.com/videos/shows/makkal-kaavalan-row-why-does-the-cbfc-censor-caste-in-indian-cinema-insight-india/article71808038.ece",
+          "image": "https://th-i.thgim.com/public/incoming/x0dxlf/article71808010.ece/alternates/LANDSCAPE_1200/INSIGHT%20INDIA%20.png",
+          "imageCaption": "Image via The Hindu (Entertainment)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Entertainment) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": false,
+          "headline": "Malayalam cinema in 2026: Have time-travel/loop films finally announced their arrival?",
+          "keyPoints": [
+            "As 2026 draws to a close, Malayalam cinema has had a mixed year.",
+            "Reported by The Hindu (Entertainment) (Sat, 12 Dec 2026)"
+          ],
+          "summary": "As 2026 draws to a close, Malayalam cinema has had a mixed year. While several highly anticipated, star-studded films failed to impress audiences, feel-good dramas and police procedurals struck gold at the box office. However, 2026 has also been a year of expe",
+          "whatHappened": "As 2026 draws to a close, Malayalam cinema has had a mixed year. While several highly anticipated, star-studded films failed to impress audiences, feel-good dramas and police procedurals struck gold at the box office. However, 2026 has also been a year of expe",
+          "whyItMatters": "Selected from The Hindu (Entertainment) for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Entertainment)",
+          "eventDate": "Sat, 12 Dec 2026",
+          "publishedAt": "Sat, 12 Dec 2026 12:19:52 +0530",
+          "source": "The Hindu (Entertainment)",
+          "url": "https://www.thehindu.com/videos/malayalam-cinema-in-2026-have-time-travelloop-films-finally-announced-their-arrival/article71805515.ece",
+          "image": "https://th-i.thgim.com/public/incoming/k0rq2k/article71805526.ece/alternates/LANDSCAPE_1200/Malayalam%20cinema%20Thumb.jpg.jpeg",
+          "imageCaption": "Image via The Hindu (Entertainment)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Entertainment) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": "Other Interesting Developments",
+      "kicker": "Other Interesting Developments",
+      "stories": [
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": true,
+          "headline": "UK unveils draft AI safety standards ahead of G20 Summit",
+          "keyPoints": [
+            "Ahead of the G20 talks, UK's AI Security Institute (AISI), a government body that tests the safety of advanced artificial intelligence (AI) ",
+            "Reported by LiveMint (Technology) (Sun, 13 Dec 2026)"
+          ],
+          "summary": "Ahead of the G20 talks, UK's AI Security Institute (AISI), a government body that tests the safety of advanced artificial intelligence (AI) models, has unveiled the first drafts of voluntary standards for advanced AI systems, as per a statement by the Governme",
+          "whatHappened": "Ahead of the G20 talks, UK's AI Security Institute (AISI), a government body that tests the safety of advanced artificial intelligence (AI) models, has unveiled the first drafts of voluntary standards for advanced AI systems, as per a statement by the Governme",
+          "whyItMatters": "Selected from LiveMint (Technology) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "LiveMint (Technology)",
+          "eventDate": "Sun, 13 Dec 2026",
+          "publishedAt": "Sun, 13 Dec 2026 11:53:46 +0530",
+          "source": "LiveMint (Technology)",
+          "url": "https://www.livemint.com/technology/uk-unveils-draft-ai-safety-standards-ahead-of-g20-summit-11797143027064.html",
+          "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech1_1734536428801_1734536438047.jpg",
+          "imageCaption": "Image via LiveMint (Technology)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from LiveMint (Technology) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": false,
+          "headline": "CoreWeave's Nasdaq-100 exit, $65 billion market value wipeout: What's going wrong at the AI cloud firm?",
+          "keyPoints": [
+            "CoreWeave shares have plunged as the company faces Nasdaq-100 removal, heavy debt and interest costs, insider selling, and concerns about cu",
+            "Reported by LiveMint (Companies) (Sun, 13 Dec 2026)"
+          ],
+          "summary": "CoreWeave shares have plunged as the company faces Nasdaq-100 removal, heavy debt and interest costs, insider selling, and concerns about customer concentration and the AI infrastructure sector.&nbsp;",
+          "whatHappened": "CoreWeave shares have plunged as the company faces Nasdaq-100 removal, heavy debt and interest costs, insider selling, and concerns about customer concentration and the AI infrastructure sector.&nbsp;",
+          "whyItMatters": "Selected from LiveMint (Companies) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "LiveMint (Companies)",
+          "eventDate": "Sun, 13 Dec 2026",
+          "publishedAt": "Sun, 13 Dec 2026 08:00:38 +0530",
+          "source": "LiveMint (Companies)",
+          "url": "https://www.livemint.com/companies/news/coreweaves-nasdaq-100-exit-65-billion-market-value-wipeout-whats-going-wrong-at-the-ai-cloud-firm-11797127318407.html",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/13/1600x900/logo/nasdaq_1797128851215_EkYW_1797128851423_J7FI_f9a5f318-457c-41f2-a376-c817b53a0ba4_FziN.png",
+          "imageCaption": "Image via LiveMint (Companies)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from LiveMint (Companies) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": false,
+          "headline": "Microsoft Azure suffers global outage: What caused it, what is the impact and when will services recover?",
+          "keyPoints": [
+            "Downdetector also flagged reports that show possible problems with Microsoft Azure.",
+            "Reported by LiveMint (Companies) (Mon, 14 Dec 2026)"
+          ],
+          "summary": "Downdetector also flagged reports that show possible problems with Microsoft Azure. Microsoft Azure is Microsoft's cloud computing platform offering Infrastructure as a Service (IaaS) and Platform as a Service (PaaS) solutions, virtual machines, app services, ",
+          "whatHappened": "Downdetector also flagged reports that show possible problems with Microsoft Azure. Microsoft Azure is Microsoft's cloud computing platform offering Infrastructure as a Service (IaaS) and Platform as a Service (PaaS) solutions, virtual machines, app services, ",
+          "whyItMatters": "Selected from LiveMint (Companies) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "LiveMint (Companies)",
+          "eventDate": "Mon, 14 Dec 2026",
+          "publishedAt": "Mon, 14 Dec 2026 06:57:59 +0530",
+          "source": "LiveMint (Companies)",
+          "url": "https://www.livemint.com/companies/news/microsoft-azure-suffers-global-outage-what-caused-it-what-is-the-impact-and-when-will-services-recover-11797211106568.html",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Azure_Global_Outage_Alert_1797211485101_1jbY_1797211488208_bSHE_c1be4369-a858-4f63-adc8-ea744719f5a2_hjw1.png",
+          "imageCaption": "Image via LiveMint (Companies)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from LiveMint (Companies) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    }
+  ],
+  "learningModule": {
+    "dayNumber": 3,
+    "category": "FINANCE",
+    "categoryLabel": "DAY 3 • FINANCE • 6 MIN READ",
+    "slug": "discounted-cash-flow-valuation",
+    "title": "How a DCF Valuation Actually Works (And Why One Tiny Number Changes Everything)",
+    "hook": "Why can two Wall Street analysts look at the exact same company and argue it is worth either ₹800 or ₹1,600 a share? Almost always, the answer hides inside the Terminal Value of a Discounted Cash Flow model.",
+    "simpleExplanation": "A Discounted Cash Flow (DCF) valuation asks a simple question: if you owned a business forever and could pocket every rupee of spare cash it generates after paying bills and reinvesting, what is that stream of future cash worth today?",
+    "howItWorks": "Step 1: Project Free Cash Flow (cash from operations minus capital expenditures) for 5–10 years. Step 2: Discount each future year back to today using WACC (Weighted Average Cost of Capital)—because ₹100 five years from now is worth less than ₹100 in your pocket today. Step 3: Add a Terminal Value for all years beyond Year 10, usually assuming a modest perpetual growth rate (2%–4%).",
+    "realWorldExample": "Suppose a fast-growing Indian software firm generates ₹100 crore in Free Cash Flow today. If an analyst assumes a 9% discount rate and 4% perpetual growth, Terminal Value explodes; bump the discount rate to 12% when central banks raise interest rates (like RBI hiking to 6.00%), and long-duration growth stocks drop sharply in present value.",
+    "whyRelevant": "Understanding DCF stops you from treating analyst price targets as objective truth. It reveals why rising interest rates hit high-growth tech valuations harder than steady dividend payers.",
+    "visualCaption": "Present value shrinks future cash flows via the discount rate (WACC); Terminal Value often dominates 60–75% of total valuation.",
+    "visualSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 680 340'><rect width='680' height='340' rx='14' fill='#FAF8F4'/><text x='340' y='34' text-anchor='middle' font-family='Georgia, serif' font-size='18' font-weight='700' fill='#131B26'>ANATOMY OF A DCF VALUATION</text><rect x='40' y='85' width='105' height='150' rx='8' fill='#EBF2F8' stroke='#1E4D7B' stroke-width='2'/><text x='92' y='140' text-anchor='middle' font-family='monospace' font-size='12' font-weight='700' fill='#1E4D7B'>YR 1–3</text><text x='92' y='162' text-anchor='middle' font-family='sans-serif' font-size='11' fill='#3B4654'>High visibility</text><text x='92' y='180' text-anchor='middle' font-family='sans-serif' font-size='11' fill='#3B4654'>Light discount</text><rect x='165' y='105' width='105' height='130' rx='8' fill='#EBF2F8' stroke='#1E4D7B' stroke-width='2'/><text x='217' y='152' text-anchor='middle' font-family='monospace' font-size='12' font-weight='700' fill='#1E4D7B'>YR 4–10</text><text x='217' y='174' text-anchor='middle' font-family='sans-serif' font-size='11' fill='#3B4654'>Fading growth</text><text x='217' y='192' text-anchor='middle' font-family='sans-serif' font-size='11' fill='#3B4654'>Steeper WACC</text><rect x='295' y='68' width='345' height='167' rx='10' fill='#FEF3C7' stroke='#A65E18' stroke-width='2.5'/><text x='467' y='118' text-anchor='middle' font-family='Georgia, serif' font-size='17' font-weight='700' fill='#78350F'>TERMINAL VALUE (Years 11 → ∞)</text><text x='467' y='146' text-anchor='middle' font-family='sans-serif' font-size='13' fill='#3B4654'>Often accounts for 60%–75% of total value</text><text x='467' y='172' text-anchor='middle' font-family='monospace' font-size='12' fill='#9A3412'>TV = FCF₁₀ × (1 + g) ÷ (WACC − g)</text><text x='467' y='200' text-anchor='middle' font-family='sans-serif' font-size='11.5' fill='#3B4654'>Sensitive to 1% shifts in WACC or perpetual growth (g)</text><rect x='40' y='260' width='600' height='48' rx='8' fill='#131B26'/><text x='340' y='289' text-anchor='middle' font-family='sans-serif' font-size='12.5' fill='#F8FAFC'>Intrinsic Value = Sum of Discounted Cash Flows + Present Value of Terminal Value</text></svg>",
+    "takeaways": [
+      "A business is worth the present value of the cash it can distribute, not accounting profits alone.",
+      "Higher interest rates raise the discount rate (WACC), disproportionately compressing valuations of far-off future earnings.",
+      "Always inspect a valuation model’s Terminal Value assumptions—small tweaks there sway targets more than Year 1 earnings."
+    ],
+    "thoughtQuestion": "If a company grows revenue at 25% a year while burning cash, what has to be true in Year 8 for its DCF value to hold up?",
+    "date": "2026-12-14"
+  }
+}

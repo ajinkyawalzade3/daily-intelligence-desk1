@@ -1,9 +1,19 @@
 {
-  "lastSuccessfulUpdate": "2026-12-13T06:25:04.007Z",
+  "lastSuccessfulUpdate": "2026-12-14T02:20:41.215Z",
   "updateStatus": "ok",
-  "statusMessage": "Published 18 verified items and Day 2 lesson.",
-  "latestDate": "2026-12-13",
+  "statusMessage": "Published 18 verified items and Day 3 lesson.",
+  "latestDate": "2026-12-14",
   "editions": [
+    {
+      "date": "2026-12-14",
+      "displayDate": "14 December 2026",
+      "dayOfWeek": "Monday",
+      "file": "editions/2026-12-14.html",
+      "headline": "Budget for 2027-28 may treat global shocks as new normal",
+      "learningCategory": "FINANCE",
+      "learningTopic": "How a DCF Valuation Actually Works (And Why One Tiny Number Changes Everything)",
+      "storyCount": 18
+    },
     {
       "date": "2026-12-13",
       "displayDate": "13 December 2026",

@@ -1,7 +1,7 @@
 {
   "sequenceRule": "Alternate strictly between FINANCE and THEORIES_AND_CASE_STUDIES across consecutive editions without restarting on calendar changes.",
-  "lastCategory": "THEORIES_AND_CASE_STUDIES",
-  "nextCategory": "FINANCE",
+  "lastCategory": "FINANCE",
+  "nextCategory": "THEORIES_AND_CASE_STUDIES",
   "coveredTopics": [
     {
       "date": "2026-12-10",
@@ -16,6 +16,13 @@
       "category": "THEORIES_AND_CASE_STUDIES",
       "slug": "principal-agent-problem",
       "title": "The Principal–Agent Problem: Why Smart Organizations Make Dumb Decisions"
+    },
+    {
+      "date": "2026-12-14",
+      "dayNumber": 3,
+      "category": "FINANCE",
+      "slug": "discounted-cash-flow-valuation",
+      "title": "How a DCF Valuation Actually Works (And Why One Tiny Number Changes Everything)"
     }
   ]
 }
