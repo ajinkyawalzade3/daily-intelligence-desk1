@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-15",
+  "displayDate": "15 December 2026",
+  "dayOfWeek": "Tuesday",
+  "editionNumber": 4,
+  "readingMinutes": "10–15 min",
+  "introHeadline": "India inflation, record trade deficit keep RBI under pressure",
+  "introMessage": "Automated morning intelligence briefing for 15 December 2026 compiled from verified RSS feeds.",
+  "highlights": [
+    {
+      "tag": "India",
+      "text": "India inflation, record trade deficit keep RBI under pressure"
+    },
+    {
+      "tag": "World",
+      "text": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'"
+    },
+    {
+      "tag": "Maharashtra Politics",
+      "text": "NCP(SP) mulls over forming a third front, Congress calls it BJP’s ‘B Team’"
+    },
+    {
+      "tag": "Sports",
+      "text": "Stick to cricket at pressers: BCCI’s directive to players and support staff"
+    }
+  ],
+  "sections": [
+    {
+      "id": "india",
+      "title": "India",
+      "kicker": "India",
+      "stories": [
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India",
+          "featured": true,
+          "headline": "India inflation, record trade deficit keep RBI under pressure",
+          "keyPoints": [
+            "The inflation and trade deficit data vindicate the RBI's decision to deliver an outsized repo-rate hike and strengthen the case for further ",
+            "Reported by LiveMint (Economy) (Mon, 14 Dec 2026)"
+          ],
+          "summary": "The inflation and trade deficit data vindicate the RBI's decision to deliver an outsized repo-rate hike and strengthen the case for further tightening.",
+          "whatHappened": "The inflation and trade deficit data vindicate the RBI's decision to deliver an outsized repo-rate hike and strengthen the case for further tightening.",
+          "whyItMatters": "Selected from LiveMint (Economy) for today's India briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "LiveMint (Economy)",
+          "eventDate": "Mon, 14 Dec 2026",
+          "publishedAt": "Mon, 14 Dec 2026 22:18:18 +0530",
+          "source": "LiveMint (Economy)",
+          "url": "https://www.livemint.com/economy/india-inflation-trade-deficit-data-rbi-monetary-policy-repo-rate-indian-economy-11797265544466.html",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Delhi-Cold-Morning_1797266778454_mPeo_1797266778589_Ji4D_48a8c011-9f84-4c65-816c-261bae78dbb9_95aN.jpg",
+          "imageCaption": "Image via LiveMint (Economy)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from LiveMint (Economy) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India",
+          "featured": false,
+          "headline": "Budget for 2027-28 may treat global shocks as new normal",
+          "keyPoints": [
+            "Even though the Indian economy has weathered the Ukraine and West Asia wars relatively well, the Budget is expected to balance capital and r",
+            "Reported by LiveMint (Economy) (Mon, 14 Dec 2026)"
+          ],
+          "summary": "Even though the Indian economy has weathered the Ukraine and West Asia wars relatively well, the Budget is expected to balance capital and revenue spending while making room for measures that cushion the economy against future disruptions.",
+          "whatHappened": "Even though the Indian economy has weathered the Ukraine and West Asia wars relatively well, the Budget is expected to balance capital and revenue spending while making room for measures that cushion the economy against future disruptions.",
+          "whyItMatters": "Selected from LiveMint (Economy) for today's India briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "LiveMint (Economy)",
+          "eventDate": "Mon, 14 Dec 2026",
+          "publishedAt": "Mon, 14 Dec 2026 05:31:01 +0530",
+          "source": "LiveMint (Economy)",
+          "url": "https://www.livemint.com/economy/union-budget-2027-28-global-oil-shock-iran-war-11797161750568.html",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/13/1600x900/logo/Nirmala-Sitharaman-14_1738402928187_1797175448989_OD1U_6598d792-f47a-496d-97ec-f0debf723fca_fHTm.jpg",
+          "imageCaption": "Image via LiveMint (Economy)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from LiveMint (Economy) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India",
+          "featured": false,
+          "headline": "Budget 2027-28: CII urges Centre to target 4% fiscal deficit, raise capex to ₹12.7 lakh crore",
+          "keyPoints": [
+            "The industry body has also proposed institutionalising a minimum annual central government capital expenditure target of 3% of GDP under the",
+            "Reported by LiveMint (Economy) (Sun, 13 Dec 2026)"
+          ],
+          "summary": "The industry body has also proposed institutionalising a minimum annual central government capital expenditure target of 3% of GDP under the Fiscal Responsibility and Budget Management framework",
+          "whatHappened": "The industry body has also proposed institutionalising a minimum annual central government capital expenditure target of 3% of GDP under the Fiscal Responsibility and Budget Management framework",
+          "whyItMatters": "Selected from LiveMint (Economy) for today's India briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "LiveMint (Economy)",
+          "eventDate": "Sun, 13 Dec 2026",
+          "publishedAt": "Sun, 13 Dec 2026 17:28:38 +0530",
+          "source": "LiveMint (Economy)",
+          "url": "https://www.livemint.com/economy/budget-2027-28-cii-urges-centre-to-target-4-fiscal-deficit-raise-capex-to-rs-12-7-lakh-crore-11797161846482.html",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/13/1600x900/logo/PTI11-20-2026-000075B-0_1797162578155_Y8i6_1797162639883_a2mQ_b5c699fb-53a1-4876-aa09-f21ea5403267_5Q5A.jpg",
+          "imageCaption": "Image via LiveMint (Economy)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from LiveMint (Economy) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "kicker": "World",
+      "stories": [
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": true,
+          "headline": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+          "keyPoints": [
+            "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+            "Reported by BBC News (World) (Tue, 15 Dec 2026)"
+          ],
+          "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+          "whatHappened": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+          "whyItMatters": "Selected from BBC News (World) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "BBC News (World)",
+          "eventDate": "Tue, 15 Dec 2026",
+          "publishedAt": "Tue, 15 Dec 2026 00:57:29 GMT",
+          "source": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
+          "imageCaption": "Image via BBC News (World)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from BBC News (World) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "Diplomacy and Trump branding collide at G20 summit",
+          "keyPoints": [
+            "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+            "Reported by BBC News (World) (Mon, 14 Dec 2026)"
+          ],
+          "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+          "whatHappened": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+          "whyItMatters": "Selected from BBC News (World) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "BBC News (World)",
+          "eventDate": "Mon, 14 Dec 2026",
+          "publishedAt": "Mon, 14 Dec 2026 21:38:18 GMT",
+          "source": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46bb/live/232d91f0-f805-11f1-a11e-7d1d67700488.jpg",
+          "imageCaption": "Image via BBC News (World)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from BBC News (World) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "Putin tells G20 that Russia is open to peace with Ukraine, but European leaders hit back hard",
+          "keyPoints": [
+            "Speaking from the Valdai presidential residence in northwestern Russia, Putin rejected the Western criticism of Moscow's military actions in",
+            "Reported by The Hindu (International) (Tue, 15 Dec 2026)"
+          ],
+          "summary": "Speaking from the Valdai presidential residence in northwestern Russia, Putin rejected the Western criticism of Moscow's military actions in Ukraine as an unprovoked act of aggression",
+          "whatHappened": "Speaking from the Valdai presidential residence in northwestern Russia, Putin rejected the Western criticism of Moscow's military actions in Ukraine as an unprovoked act of aggression",
+          "whyItMatters": "Selected from The Hindu (International) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (International)",
+          "eventDate": "Tue, 15 Dec 2026",
+          "publishedAt": "Tue, 15 Dec 2026 02:05:49 +0530",
+          "source": "The Hindu (International)",
+          "url": "https://www.thehindu.com/news/international/putin-tells-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard/article71815561.ece",
+          "image": "https://th-i.thgim.com/public/incoming/f03361/article71815563.ece/alternates/LANDSCAPE_1200/2026-12-14T175813Z_2079218722_RC2L7PAKOV6G_RTRMADP_3_G20-SUMMIT.JPG",
+          "imageCaption": "Image via The Hindu (International)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (International) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "maharashtra",
+      "title": "Maharashtra Politics",
+      "kicker": "Maharashtra Politics",
+      "stories": [
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": true,
+          "headline": "NCP(SP) mulls over forming a third front, Congress calls it BJP’s ‘B Team’",
+          "keyPoints": [
+            "Congress asks whether the NCP(SP) has walked out of Indian National Developmental Inclusive Alliance (INDIA)",
+            "Reported by The Hindu (Mumbai) (Sat, 12 Dec 2026)"
+          ],
+          "summary": "Congress asks whether the NCP(SP) has walked out of Indian National Developmental Inclusive Alliance (INDIA)",
+          "whatHappened": "Congress asks whether the NCP(SP) has walked out of Indian National Developmental Inclusive Alliance (INDIA)",
+          "whyItMatters": "Selected from The Hindu (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Mumbai)",
+          "eventDate": "Sat, 12 Dec 2026",
+          "publishedAt": "Sat, 12 Dec 2026 20:56:09 +0530",
+          "source": "The Hindu (Mumbai)",
+          "url": "https://www.thehindu.com/news/national/maharashtra/sule-speaks-of-need-for-non-bjp-non-congress-front-b-team-of-bjp-says-sapkal/article71807597.ece",
+          "image": "https://th-i.thgim.com/public/incoming/s9bhss/article71807608.ece/alternates/LANDSCAPE_1200/20261202399L.jpg",
+          "imageCaption": "Image via The Hindu (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "Narendra Modi, Amit Shah and Gautam Adani extend birthday greetings to Sharad Pawar",
+          "keyPoints": [
+            "Maharashtra Chief Minister Devendra Fadnavis also took to X to wish Mr.",
+            "Key figure: Devendra Fadnavis (Chief Minister of Maharashtra)"
+          ],
+          "summary": "Maharashtra Chief Minister Devendra Fadnavis also took to X to wish Mr. Pawar a long life and good health",
+          "whatHappened": "Maharashtra Chief Minister Devendra Fadnavis also took to X to wish Mr. Pawar a long life and good health",
+          "whyItMatters": "Selected from The Hindu (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Devendra Fadnavis (Chief Minister of Maharashtra, Bharatiya Janata Party (BJP) — Mahayuti Alliance): Steering the 2026 Nagpur Winter Session, defending the ratification of the Constitution (132nd Amendment) & Delimitation Bill, and overseeing state responses to rural water distress and urban infrastructure. Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President, Nationalist Congress Party (NCP) — Mahayuti Alliance): Leading her first Winter Session as Deputy Chief Minister; she moved Maharashtra's legislative resolution ratifying Parliament's Delimitation Bill while urging NCP legislators to prioritize drought relief. Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed), NCP (Sharadchandra Pawar) — MVA Opposition): Led the 'Nyay Hakk Tractor Morcha' toward Nagpur's Vidhan Bhavan demanding farm loan waivers and drought aid, pausing the march only after securing formal talks with a Monday deadline. Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament, NCP (Sharadchandra Pawar) — Maha Vikas Aghadi (MVA)): His party's parliamentary support for the Delimitation Bill sparked sharp friction with MVA partners Congress and Shiv Sena (UBT) at the start of the Nagpur session.",
+          "peopleOrgs": "Devendra Fadnavis (Chief Minister of Maharashtra), Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President), Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed)), Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament)",
+          "eventDate": "Sat, 12 Dec 2026",
+          "publishedAt": "Sat, 12 Dec 2026 20:00:40 +0530",
+          "source": "The Hindu (Mumbai)",
+          "url": "https://www.thehindu.com/news/national/maharashtra/narendra-modi-amit-shah-and-gautam-adani-extend-birthday-greetings-to-sharad-pawar/article71808048.ece",
+          "image": "https://th-i.thgim.com/public/incoming/cx2hm6/article71808232.ece/alternates/LANDSCAPE_1200/20261212206L.jpg",
+          "imageCaption": "Image via The Hindu (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "NCP-SP cancels customary birthday ceremony of Sharad Pawar, to conduct public welfare initiatives",
+          "keyPoints": [
+            "Mr.",
+            "Key figure: Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President)"
+          ],
+          "summary": "Mr. Pawar will be celebrating the 87th birthday on December 12 by organising several public welfare and relief activities, said Nationalist Congress Party (SP)",
+          "whatHappened": "Mr. Pawar will be celebrating the 87th birthday on December 12 by organising several public welfare and relief activities, said Nationalist Congress Party (SP)",
+          "whyItMatters": "Selected from The Hindu (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President, Nationalist Congress Party (NCP) — Mahayuti Alliance): Leading her first Winter Session as Deputy Chief Minister; she moved Maharashtra's legislative resolution ratifying Parliament's Delimitation Bill while urging NCP legislators to prioritize drought relief. Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed), NCP (Sharadchandra Pawar) — MVA Opposition): Led the 'Nyay Hakk Tractor Morcha' toward Nagpur's Vidhan Bhavan demanding farm loan waivers and drought aid, pausing the march only after securing formal talks with a Monday deadline. Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament, NCP (Sharadchandra Pawar) — Maha Vikas Aghadi (MVA)): His party's parliamentary support for the Delimitation Bill sparked sharp friction with MVA partners Congress and Shiv Sena (UBT) at the start of the Nagpur session.",
+          "peopleOrgs": "Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President), Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed)), Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament)",
+          "eventDate": "Sat, 12 Dec 2026",
+          "publishedAt": "Sat, 12 Dec 2026 02:09:40 +0530",
+          "source": "The Hindu (Mumbai)",
+          "url": "https://www.thehindu.com/news/national/maharashtra/ncp-sp-cancels-customary-birthday-ceremony-of-sharad-pawar-to-conduct-public-welfare-initiatives/article71804932.ece",
+          "image": "https://th-i.thgim.com/public/incoming/ysix0a/article71805769.ece/alternates/LANDSCAPE_1200/TH26-Snehal-ShaGNKGRPPE6.3.jpg.jpg",
+          "imageCaption": "Image via The Hindu (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "title": "Sports",
+      "kicker": "Sports",
+      "stories": [
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": true,
+          "headline": "Stick to cricket at pressers: BCCI’s directive to players and support staff",
+          "keyPoints": [
+            "The Board’s diktat comes in the wake of head coach Gambhir’s sharp remarks against the commentators and former India captains following the ",
+            "Reported by The Hindu (Sport) (Sun, 13 Dec 2026)"
+          ],
+          "summary": "The Board’s diktat comes in the wake of head coach Gambhir’s sharp remarks against the commentators and former India captains following the drawn Test series in New Zealand",
+          "whatHappened": "The Board’s diktat comes in the wake of head coach Gambhir’s sharp remarks against the commentators and former India captains following the drawn Test series in New Zealand",
+          "whyItMatters": "Selected from The Hindu (Sport) for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Sport)",
+          "eventDate": "Sun, 13 Dec 2026",
+          "publishedAt": "Sun, 13 Dec 2026 19:01:02 +0530",
+          "source": "The Hindu (Sport)",
+          "url": "https://www.thehindu.com/sport/cricket/stick-to-cricket-at-pressers-bccisdirective-to-players-and-support-staff/article71810975.ece",
+          "image": "https://th-i.thgim.com/public/incoming/z0w0v2/article71810955.ece/alternates/LANDSCAPE_1200/GettyImages-2307043376.jpg",
+          "imageCaption": "Image via The Hindu (Sport)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Sport) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": false,
+          "headline": "Kohli scores 56th ODI hundred, surpasses Tendulkar’s record",
+          "keyPoints": [
+            "It was Kohli’s 56th ODI hundred and 87th century in international cricket.",
+            "Reported by The Hindu (Sport) (Sun, 13 Dec 2026)"
+          ],
+          "summary": "It was Kohli’s 56th ODI hundred and 87th century in international cricket. Tendulkar has 60 List A hundreds but holds the record for the most centuries in international cricket — 100",
+          "whatHappened": "It was Kohli’s 56th ODI hundred and 87th century in international cricket. Tendulkar has 60 List A hundreds but holds the record for the most centuries in international cricket — 100",
+          "whyItMatters": "Selected from The Hindu (Sport) for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Sport)",
+          "eventDate": "Sun, 13 Dec 2026",
+          "publishedAt": "Sun, 13 Dec 2026 18:17:00 +0530",
+          "source": "The Hindu (Sport)",
+          "url": "https://www.thehindu.com/sport/cricket/kohli-scores-56th-odi-hundred-surpasses-tendulkars-record/article71810621.ece",
+          "image": "https://th-i.thgim.com/public/incoming/p6yet0/article71810635.ece/alternates/LANDSCAPE_1200/PTI12_13_2026_000356A.jpg",
+          "imageCaption": "Image via The Hindu (Sport)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Sport) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": false,
+          "headline": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
+          "keyPoints": [
+            "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable.",
+            "Reported by BBC Sport (Mon, 14 Dec 2026)"
+          ],
+          "summary": "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
+          "whatHappened": "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
+          "whyItMatters": "Selected from BBC Sport for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "BBC Sport",
+          "eventDate": "Mon, 14 Dec 2026",
+          "publishedAt": "Mon, 14 Dec 2026 23:10:23 GMT",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b58/live/b3116cd0-f803-11f1-8c8f-abeebef60fff.jpg",
+          "imageCaption": "Image via BBC Sport",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from BBC Sport RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "entertainment",
+      "title": "Movies & Entertainment",
+      "kicker": "Movies & Entertainment",
+      "stories": [
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": true,
+          "headline": "IFFK 2026 | ‘Elephants in the Fog’ movie review: A riveting drama that treats the transgender community with respect and dignity",
+          "keyPoints": [
+            "Directed by debutant Abinash Bikram Shah and screened in the World Cinema category at the 31st IFFK, ‘Elephants in the Fog’ follows the matr",
+            "Reported by The Hindu (Entertainment) (Mon, 14 Dec 2026)"
+          ],
+          "summary": "Directed by debutant Abinash Bikram Shah and screened in the World Cinema category at the 31st IFFK, ‘Elephants in the Fog’ follows the matriarch of a Kinnar transgender community in Thori, as she seeks love and fights for dignity",
+          "whatHappened": "Directed by debutant Abinash Bikram Shah and screened in the World Cinema category at the 31st IFFK, ‘Elephants in the Fog’ follows the matriarch of a Kinnar transgender community in Thori, as she seeks love and fights for dignity",
+          "whyItMatters": "Selected from The Hindu (Entertainment) for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Entertainment)",
+          "eventDate": "Mon, 14 Dec 2026",
+          "publishedAt": "Mon, 14 Dec 2026 17:27:19 +0530",
+          "source": "The Hindu (Entertainment)",
+          "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-elephants-in-the-fog-movie-review-abinash-bikram-shah/article71813687.ece",
+          "image": "https://th-i.thgim.com/public/entertainment/movies/a35ss4/article71813948.ece/alternates/LANDSCAPE_1200/ElephantsInTheFog_PromotionalImage_UT.jpg",
+          "imageCaption": "Image via The Hindu (Entertainment)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Entertainment) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": false,
+          "headline": "IFFK 2026 | ‘Ekadesham’ movie review: Don Palathara deftly merges the reel and the real in a film about the industry’s strugglers",
+          "keyPoints": [
+            "The film, which revels in the imperfections and uncertainties in its form and content, almost appears to be a rebellion against the supremel",
+            "Reported by The Hindu (Entertainment) (Sun, 13 Dec 2026)"
+          ],
+          "summary": "The film, which revels in the imperfections and uncertainties in its form and content, almost appears to be a rebellion against the supremely polished and soulless AI art",
+          "whatHappened": "The film, which revels in the imperfections and uncertainties in its form and content, almost appears to be a rebellion against the supremely polished and soulless AI art",
+          "whyItMatters": "Selected from The Hindu (Entertainment) for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Entertainment)",
+          "eventDate": "Sun, 13 Dec 2026",
+          "publishedAt": "Sun, 13 Dec 2026 19:46:01 +0530",
+          "source": "The Hindu (Entertainment)",
+          "url": "https://www.thehindu.com/news/national/kerala/iffk-2026-ekadesham-movie-review-don-palathara-deftly-merges-the-reel-and-the-real-in-a-film-about-the-industrys-strugglers/article71811117.ece",
+          "image": "https://th-i.thgim.com/public/news/national/kerala/4jhnlv/article71811104.ece/alternates/LANDSCAPE_1200/Ekadesham.jpg",
+          "imageCaption": "Image via The Hindu (Entertainment)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Entertainment) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": false,
+          "headline": "IFFK 2026 | ‘Fjord’ movie review: Cristian Mungiu’s film is dressed up as a balanced take, but clearly takes a side",
+          "keyPoints": [
+            "One cannot miss the weight of arguments and well-thought-out portrayals the filmmaker adds in favour of the conservative side in what appear",
+            "Reported by The Hindu (Entertainment) (Tue, 15 Dec 2026)"
+          ],
+          "summary": "One cannot miss the weight of arguments and well-thought-out portrayals the filmmaker adds in favour of the conservative side in what appears as a balanced take on the tussle between conservatism and progressive values",
+          "whatHappened": "One cannot miss the weight of arguments and well-thought-out portrayals the filmmaker adds in favour of the conservative side in what appears as a balanced take on the tussle between conservatism and progressive values",
+          "whyItMatters": "Selected from The Hindu (Entertainment) for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Entertainment)",
+          "eventDate": "Tue, 15 Dec 2026",
+          "publishedAt": "Tue, 15 Dec 2026 00:34:20 +0530",
+          "source": "The Hindu (Entertainment)",
+          "url": "https://www.thehindu.com/news/national/kerala/iffk-2026-fjord-movie-review-cristian-mungius-film-is-dressed-up-as-a-balanced-take-but-clearly-takes-a-side/article71814711.ece",
+          "image": "https://th-i.thgim.com/public/news/national/kerala/h5qww1/article71814710.ece/alternates/LANDSCAPE_1200/fjord.jpg",
+          "imageCaption": "Image via The Hindu (Entertainment)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Entertainment) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": "Other Interesting Developments",
+      "kicker": "Other Interesting Developments",
+      "stories": [
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": true,
+          "headline": "Nvidia buys 14% stake in L&T Group’s AI and data centre firm",
+          "keyPoints": [
+            "LTN Compute, valued at about ₹1,557 crore by Nvidia, plans to build and operate AI data centres, including a Chennai facility equipped with ",
+            "Reported by LiveMint (Companies) (Mon, 14 Dec 2026)"
+          ],
+          "summary": "LTN Compute, valued at about ₹1,557 crore by Nvidia, plans to build and operate AI data centres, including a Chennai facility equipped with Nvidia GPUs.",
+          "whatHappened": "LTN Compute, valued at about ₹1,557 crore by Nvidia, plans to build and operate AI data centres, including a Chennai facility equipped with Nvidia GPUs.",
+          "whyItMatters": "Selected from LiveMint (Companies) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "LiveMint (Companies)",
+          "eventDate": "Mon, 14 Dec 2026",
+          "publishedAt": "Mon, 14 Dec 2026 22:47:21 +0530",
+          "source": "LiveMint (Companies)",
+          "url": "https://www.livemint.com/companies/news/nvidia-buys-stake-l-t-group-ai-data-centre-firm-ltn-compute-vyoma-ai-savills-11797262993072.html",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/MEGASPEED-NVIDIA-SHAO-2_1797266044120_K2i4_1797266056885_ABbV_7e631e9e-4170-40b5-ae35-277127a2feaf_rb9p.JPG",
+          "imageCaption": "Image via LiveMint (Companies)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from LiveMint (Companies) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": false,
+          "headline": "UK must build more data centres to support AI, says ex-PM Blair",
+          "keyPoints": [
+            "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+            "Reported by BBC News (Technology) (Mon, 14 Dec 2026)"
+          ],
+          "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+          "whatHappened": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+          "whyItMatters": "Selected from BBC News (Technology) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "BBC News (Technology)",
+          "eventDate": "Mon, 14 Dec 2026",
+          "publishedAt": "Mon, 14 Dec 2026 15:57:56 GMT",
+          "source": "BBC News (Technology)",
+          "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c4e/live/bc9f7ca0-f7eb-11f1-a11e-7d1d67700488.jpg",
+          "imageCaption": "Image via BBC News (Technology)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from BBC News (Technology) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": false,
+          "headline": "Prolonged global outages raise cyber terror concerns, India needs dedicated cyber laws: Expert",
+          "keyPoints": [
+            "Prolonged disruptions affecting social media platforms and banking services could indicate coordinated cyber attacks rather than isolated te",
+            "Reported by LiveMint (Technology) (Mon, 14 Dec 2026)"
+          ],
+          "summary": "Prolonged disruptions affecting social media platforms and banking services could indicate coordinated cyber attacks rather than isolated technical glitches, with India needing dedicated legislation on cybersecurity, cyber resilience and artificial intelligenc",
+          "whatHappened": "Prolonged disruptions affecting social media platforms and banking services could indicate coordinated cyber attacks rather than isolated technical glitches, with India needing dedicated legislation on cybersecurity, cyber resilience and artificial intelligenc",
+          "whyItMatters": "Selected from LiveMint (Technology) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "LiveMint (Technology)",
+          "eventDate": "Mon, 14 Dec 2026",
+          "publishedAt": "Mon, 14 Dec 2026 18:10:05 +0530",
+          "source": "LiveMint (Technology)",
+          "url": "https://www.livemint.com/technology/prolonged-global-outages-raise-cyber-terror-concerns-india-needs-dedicated-cyber-laws-expert-11797252005940.html",
+          "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech1_1734536428801_1734536438047.jpg",
+          "imageCaption": "Image via LiveMint (Technology)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from LiveMint (Technology) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    }
+  ],
+  "learningModule": {
+    "dayNumber": 4,
+    "category": "THEORIES_AND_CASE_STUDIES",
+    "categoryLabel": "DAY 4 • THEORIES & CASE STUDIES • 6 MIN READ",
+    "slug": "tragedy-of-the-commons",
+    "title": "The Tragedy of the Commons: Why Individual Rationality Can Ruin Shared Resources",
+    "hook": "Every farmer adds one more cow to a shared village pasture because it helps their own family. A decade later, the grass disappears for everyone. Why does rational self-interest produce collective disaster?",
+    "simpleExplanation": "The Tragedy of the Commons describes a situation where individuals share an open, finite resource—like groundwater, clean air, or highway space—and each person captures 100% of the benefit of using more while sharing the depletion cost with everyone else.",
+    "howItWorks": "Because the private gain of extracting one extra unit exceeds your tiny fraction of the shared damage, every rational actor keeps extracting—even when everyone knows the system will collapse if nobody restrains themselves.",
+    "realWorldExample": "Think of urban groundwater extraction or Maharashtra farmers drilling deeper borewells during dry spells: each extra pump rescues one farm this season, but collectively lowers the water table for an entire watershed. Elinor Ostrom won the Nobel Prize showing communities can solve commons traps without pure privatisation through clear local rules, monitoring, and graduated sanctions.",
+    "whyRelevant": "From AI data centres drawing municipal water to traffic congestion and orbital space debris, the Tragedy of the Commons explains why voluntary goodwill rarely solves shared-resource stress without smart governance.",
+    "visualCaption": "Asymmetric payoff: private benefit stays concentrated while depletion cost is socialized across all users.",
+    "visualSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 680 320'><rect width='680' height='320' rx='14' fill='#FAF8F4'/><text x='340' y='34' text-anchor='middle' font-family='Georgia, serif' font-size='18' font-weight='700' fill='#131B26'>THE TRAGEDY OF THE COMMONS</text><circle cx='340' cy='155' r='74' fill='#E6F4F2' stroke='#0F6B66' stroke-width='3'/><text x='340' y='150' text-anchor='middle' font-family='Georgia, serif' font-size='15' font-weight='700' fill='#0F6B66'>SHARED</text><text x='340' y='170' text-anchor='middle' font-family='Georgia, serif' font-size='15' font-weight='700' fill='#0F6B66'>RESOURCE</text><rect x='40' y='92' width='175' height='58' rx='8' fill='#FFFFFF' stroke='#1E4D7B' stroke-width='2'/><text x='127' y='117' text-anchor='middle' font-family='sans-serif' font-size='12.5' font-weight='700' fill='#1E4D7B'>User A extracts +1 unit</text><text x='127' y='136' text-anchor='middle' font-family='monospace' font-size='11' fill='#166534'>+100% private gain</text><rect x='465' y='92' width='175' height='58' rx='8' fill='#FFFFFF' stroke='#1E4D7B' stroke-width='2'/><text x='552' y='117' text-anchor='middle' font-family='sans-serif' font-size='12.5' font-weight='700' fill='#1E4D7B'>User B extracts +1 unit</text><text x='552' y='136' text-anchor='middle' font-family='monospace' font-size='11' fill='#166534'>+100% private gain</text><rect x='135' y='252' width='410' height='48' rx='8' fill='#9A3412'/><text x='340' y='281' text-anchor='middle' font-family='sans-serif' font-size='12.5' font-weight='600' fill='#FFFFFF'>Cost of depletion is split among all users → Overuse &amp; Collapse</text></svg>",
+    "takeaways": [
+      "Open-access resources incentivize overuse because gains are private while depletion is shared.",
+      "Appealing purely to individual morality fails when non-cooperators profit at cooperators’ expense.",
+      "Solutions require pricing externalities, clear quotas, or Elinor Ostrom-style local self-governance."
+    ],
+    "thoughtQuestion": "Where in your daily city life do you see a Tragedy of the Commons playing out—and would pricing, quotas, or community norms fix it best?",
+    "date": "2026-12-15"
+  }
+}

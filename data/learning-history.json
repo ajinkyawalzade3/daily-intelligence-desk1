@@ -1,7 +1,7 @@
 {
   "sequenceRule": "Alternate strictly between FINANCE and THEORIES_AND_CASE_STUDIES across consecutive editions without restarting on calendar changes.",
-  "lastCategory": "FINANCE",
-  "nextCategory": "THEORIES_AND_CASE_STUDIES",
+  "lastCategory": "THEORIES_AND_CASE_STUDIES",
+  "nextCategory": "FINANCE",
   "coveredTopics": [
     {
       "date": "2026-12-10",
@@ -23,6 +23,13 @@
       "category": "FINANCE",
       "slug": "discounted-cash-flow-valuation",
       "title": "How a DCF Valuation Actually Works (And Why One Tiny Number Changes Everything)"
+    },
+    {
+      "date": "2026-12-15",
+      "dayNumber": 4,
+      "category": "THEORIES_AND_CASE_STUDIES",
+      "slug": "tragedy-of-the-commons",
+      "title": "The Tragedy of the Commons: Why Individual Rationality Can Ruin Shared Resources"
     }
   ]
 }
