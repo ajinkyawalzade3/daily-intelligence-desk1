@@ -1,9 +1,19 @@
 {
-  "lastSuccessfulUpdate": "2026-12-15T02:12:21.017Z",
+  "lastSuccessfulUpdate": "2026-12-16T01:40:34.329Z",
   "updateStatus": "ok",
-  "statusMessage": "Published 18 verified items and Day 4 lesson.",
-  "latestDate": "2026-12-15",
+  "statusMessage": "Published 18 verified items and Day 5 lesson.",
+  "latestDate": "2026-12-16",
   "editions": [
+    {
+      "date": "2026-12-16",
+      "displayDate": "16 December 2026",
+      "dayOfWeek": "Wednesday",
+      "file": "editions/2026-12-16.html",
+      "headline": "India inflation, record trade deficit keep RBI under pressure",
+      "learningCategory": "FINANCE",
+      "learningTopic": "Berkshire Hathaway's Secret Engine: How Insurance 'Float' Funds Compounding",
+      "storyCount": 18
+    },
     {
       "date": "2026-12-15",
       "displayDate": "15 December 2026",

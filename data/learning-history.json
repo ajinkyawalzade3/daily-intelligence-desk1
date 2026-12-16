@@ -1,7 +1,7 @@
 {
   "sequenceRule": "Alternate strictly between FINANCE and THEORIES_AND_CASE_STUDIES across consecutive editions without restarting on calendar changes.",
-  "lastCategory": "THEORIES_AND_CASE_STUDIES",
-  "nextCategory": "FINANCE",
+  "lastCategory": "FINANCE",
+  "nextCategory": "THEORIES_AND_CASE_STUDIES",
   "coveredTopics": [
     {
       "date": "2026-12-10",
@@ -30,6 +30,13 @@
       "category": "THEORIES_AND_CASE_STUDIES",
       "slug": "tragedy-of-the-commons",
       "title": "The Tragedy of the Commons: Why Individual Rationality Can Ruin Shared Resources"
+    },
+    {
+      "date": "2026-12-16",
+      "dayNumber": 5,
+      "category": "FINANCE",
+      "slug": "berkshire-insurance-float",
+      "title": "Berkshire Hathaway's Secret Engine: How Insurance 'Float' Funds Compounding"
     }
   ]
 }
