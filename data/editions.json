@@ -1,9 +1,19 @@
 {
-  "lastSuccessfulUpdate": "2026-12-16T01:40:34.329Z",
+  "lastSuccessfulUpdate": "2026-12-17T01:30:54.157Z",
   "updateStatus": "ok",
-  "statusMessage": "Published 18 verified items and Day 5 lesson.",
-  "latestDate": "2026-12-16",
+  "statusMessage": "Published 18 verified items and Day 6 lesson.",
+  "latestDate": "2026-12-17",
   "editions": [
+    {
+      "date": "2026-12-17",
+      "displayDate": "17 December 2026",
+      "dayOfWeek": "Thursday",
+      "file": "editions/2026-12-17.html",
+      "headline": "India-US trade deal chip math: Indian companies may spend up to $40 billion yearly on Nvidia, other US-made AI chips",
+      "learningCategory": "THEORIES_AND_CASE_STUDIES",
+      "learningTopic": "The Lindy Effect: Why Old Ideas Often Outlive Brand-New Disruptors",
+      "storyCount": 18
+    },
     {
       "date": "2026-12-16",
       "displayDate": "16 December 2026",

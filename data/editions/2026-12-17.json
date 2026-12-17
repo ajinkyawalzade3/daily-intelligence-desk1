@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-17",
+  "displayDate": "17 December 2026",
+  "dayOfWeek": "Thursday",
+  "editionNumber": 6,
+  "readingMinutes": "10–15 min",
+  "introHeadline": "India-US trade deal chip math: Indian companies may spend up to $40 billion yearly on Nvidia, other US-made AI chips",
+  "introMessage": "Automated morning intelligence briefing for 17 December 2026 compiled from verified RSS feeds.",
+  "highlights": [
+    {
+      "tag": "India",
+      "text": "India-US trade deal chip math: Indian companies may spend up to $40 billion yearly on Nvidia, other US-made AI chips"
+    },
+    {
+      "tag": "World",
+      "text": "Canada spy chief says threats rising from Russia, Iran and China; does not list India"
+    },
+    {
+      "tag": "Maharashtra Politics",
+      "text": "NCP(SP) mulls over forming a third front, Congress calls it BJP’s ‘B Team’"
+    },
+    {
+      "tag": "Sports",
+      "text": "Why Arsenal & Man City enter play-offs without fear"
+    }
+  ],
+  "sections": [
+    {
+      "id": "india",
+      "title": "India",
+      "kicker": "India",
+      "stories": [
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India",
+          "featured": true,
+          "headline": "India-US trade deal chip math: Indian companies may spend up to $40 billion yearly on Nvidia, other US-made AI chips",
+          "keyPoints": [
+            "India could spend up to $40 billion annually on US-made AI chips and data centre equipment under the proposed $500 billion India-US trade de",
+            "Reported by LiveMint (Economy) (Wed, 16 Dec 2026)"
+          ],
+          "summary": "India could spend up to $40 billion annually on US-made AI chips and data centre equipment under the proposed $500 billion India-US trade deal.",
+          "whatHappened": "India could spend up to $40 billion annually on US-made AI chips and data centre equipment under the proposed $500 billion India-US trade deal.",
+          "whyItMatters": "Selected from LiveMint (Economy) for today's India briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "LiveMint (Economy)",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 20:55:41 +0530",
+          "source": "LiveMint (Economy)",
+          "url": "https://www.livemint.com/economy/indiaus-trade-deal-chip-math-indian-companies-could-spend-up-to-40-billion-a-year-on-nvidia-ai-chips-and-gear-11797432213350.html",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/16/1600x900/logo/chip_1797434190623_AZJl_1797434190806_TNBL_bac84178-c552-429c-93b3-493027bfff83_sOQ7.png",
+          "imageCaption": "Image via LiveMint (Economy)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from LiveMint (Economy) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India",
+          "featured": false,
+          "headline": "India inflation, record trade deficit keep RBI under pressure",
+          "keyPoints": [
+            "The inflation and trade deficit data vindicate the RBI's decision to deliver an outsized repo-rate hike and strengthen the case for further ",
+            "Reported by LiveMint (Economy) (Mon, 14 Dec 2026)"
+          ],
+          "summary": "The inflation and trade deficit data vindicate the RBI's decision to deliver an outsized repo-rate hike and strengthen the case for further tightening.",
+          "whatHappened": "The inflation and trade deficit data vindicate the RBI's decision to deliver an outsized repo-rate hike and strengthen the case for further tightening.",
+          "whyItMatters": "Selected from LiveMint (Economy) for today's India briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "LiveMint (Economy)",
+          "eventDate": "Mon, 14 Dec 2026",
+          "publishedAt": "Mon, 14 Dec 2026 22:18:18 +0530",
+          "source": "LiveMint (Economy)",
+          "url": "https://www.livemint.com/economy/india-inflation-trade-deficit-data-rbi-monetary-policy-repo-rate-indian-economy-11797265544466.html",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Delhi-Cold-Morning_1797266778454_mPeo_1797266778589_Ji4D_48a8c011-9f84-4c65-816c-261bae78dbb9_95aN.jpg",
+          "imageCaption": "Image via LiveMint (Economy)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from LiveMint (Economy) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India",
+          "featured": false,
+          "headline": "Budget for 2027-28 may treat global shocks as new normal",
+          "keyPoints": [
+            "Even though the Indian economy has weathered the Ukraine and West Asia wars relatively well, the Budget is expected to balance capital and r",
+            "Reported by LiveMint (Economy) (Mon, 14 Dec 2026)"
+          ],
+          "summary": "Even though the Indian economy has weathered the Ukraine and West Asia wars relatively well, the Budget is expected to balance capital and revenue spending while making room for measures that cushion the economy against future disruptions.",
+          "whatHappened": "Even though the Indian economy has weathered the Ukraine and West Asia wars relatively well, the Budget is expected to balance capital and revenue spending while making room for measures that cushion the economy against future disruptions.",
+          "whyItMatters": "Selected from LiveMint (Economy) for today's India briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "LiveMint (Economy)",
+          "eventDate": "Mon, 14 Dec 2026",
+          "publishedAt": "Mon, 14 Dec 2026 05:31:01 +0530",
+          "source": "LiveMint (Economy)",
+          "url": "https://www.livemint.com/economy/union-budget-2027-28-global-oil-shock-iran-war-11797161750568.html",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/13/1600x900/logo/Nirmala-Sitharaman-14_1738402928187_1797175448989_OD1U_6598d792-f47a-496d-97ec-f0debf723fca_fHTm.jpg",
+          "imageCaption": "Image via LiveMint (Economy)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from LiveMint (Economy) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "World",
+      "kicker": "World",
+      "stories": [
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": true,
+          "headline": "Canada spy chief says threats rising from Russia, Iran and China; does not list India",
+          "keyPoints": [
+            "Dan Rogers, director of the Canadian Security Intelligence Service, in an ‌annual speech said while Canada has been less directly affected b",
+            "Reported by The Hindu (International) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "Dan Rogers, director of the Canadian Security Intelligence Service, in an ‌annual speech said while Canada has been less directly affected by hybrid ‌attacks ⁠Russia has conducted in Europe",
+          "whatHappened": "Dan Rogers, director of the Canadian Security Intelligence Service, in an ‌annual speech said while Canada has been less directly affected by hybrid ‌attacks ⁠Russia has conducted in Europe",
+          "whyItMatters": "Selected from The Hindu (International) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (International)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 05:07:44 +0530",
+          "source": "The Hindu (International)",
+          "url": "https://www.thehindu.com/news/international/canada-spy-chief-says-threats-rising-from-russia-iran-and-china-does-not-list-india/article71824684.ece",
+          "image": "https://th-i.thgim.com/public/incoming/qea22n/article71824685.ece/alternates/LANDSCAPE_1200/dan.jpg",
+          "imageCaption": "Image via The Hindu (International)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (International) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
+          "keyPoints": [
+            "‘The FTA represents more than 20% of the world’s GDP, two billion people, the biggest FTA we have ever had, either India or Europe’ said the",
+            "Reported by The Hindu (International) (Wed, 16 Dec 2026)"
+          ],
+          "summary": "‘The FTA represents more than 20% of the world’s GDP, two billion people, the biggest FTA we have ever had, either India or Europe’ said the Ambassador of the European Union to India Jean-Eric Paquet",
+          "whatHappened": "‘The FTA represents more than 20% of the world’s GDP, two billion people, the biggest FTA we have ever had, either India or Europe’ said the Ambassador of the European Union to India Jean-Eric Paquet",
+          "whyItMatters": "Selected from The Hindu (International) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (International)",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 13:42:45 +0530",
+          "source": "The Hindu (International)",
+          "url": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
+          "image": "https://th-i.thgim.com/public/incoming/syjy6h/article71819079.ece/alternates/LANDSCAPE_1200/Jean-Eric%20Paquet%20European%20Union%20Ambassador%20to%20India%20%208.JPG",
+          "imageCaption": "Image via The Hindu (International)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (International) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "Trump deepens Zelenskyy rift as Ukraine war hijacks G20 summit; pushes to hold elections in Ukraine",
+          "keyPoints": [
+            "“I believe that Putin wants to make a deal; I don’t believe that Zelenskyy wants to make a deal.",
+            "Reported by The Hindu (International) (Wed, 16 Dec 2026)"
+          ],
+          "summary": "“I believe that Putin wants to make a deal; I don’t believe that Zelenskyy wants to make a deal. Now, I may be wrong, but I just don’t believe it,” says Donald Trump",
+          "whatHappened": "“I believe that Putin wants to make a deal; I don’t believe that Zelenskyy wants to make a deal. Now, I may be wrong, but I just don’t believe it,” says Donald Trump",
+          "whyItMatters": "Selected from The Hindu (International) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (International)",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 07:45:17 +0530",
+          "source": "The Hindu (International)",
+          "url": "https://www.thehindu.com/news/national/trump-deepens-zelenskyy-rift-as-ukraine-war-hijacks-g20-summit-pushes-to-hold-elections-in-ukraine/article71820759.ece",
+          "image": "https://th-i.thgim.com/public/incoming/algbtq/article71820781.ece/alternates/LANDSCAPE_1200/G2__Summit_47783.jpg",
+          "imageCaption": "Image via The Hindu (International)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (International) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "maharashtra",
+      "title": "Maharashtra Politics",
+      "kicker": "Maharashtra Politics",
+      "stories": [
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": true,
+          "headline": "NCP(SP) mulls over forming a third front, Congress calls it BJP’s ‘B Team’",
+          "keyPoints": [
+            "Congress asks whether the NCP(SP) has walked out of Indian National Developmental Inclusive Alliance (INDIA)",
+            "Reported by The Hindu (Mumbai) (Sat, 12 Dec 2026)"
+          ],
+          "summary": "Congress asks whether the NCP(SP) has walked out of Indian National Developmental Inclusive Alliance (INDIA)",
+          "whatHappened": "Congress asks whether the NCP(SP) has walked out of Indian National Developmental Inclusive Alliance (INDIA)",
+          "whyItMatters": "Selected from The Hindu (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Mumbai)",
+          "eventDate": "Sat, 12 Dec 2026",
+          "publishedAt": "Sat, 12 Dec 2026 20:56:09 +0530",
+          "source": "The Hindu (Mumbai)",
+          "url": "https://www.thehindu.com/news/national/maharashtra/sule-speaks-of-need-for-non-bjp-non-congress-front-b-team-of-bjp-says-sapkal/article71807597.ece",
+          "image": "https://th-i.thgim.com/public/incoming/s9bhss/article71807608.ece/alternates/LANDSCAPE_1200/20261202399L.jpg",
+          "imageCaption": "Image via The Hindu (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "Narendra Modi, Amit Shah and Gautam Adani extend birthday greetings to Sharad Pawar",
+          "keyPoints": [
+            "Maharashtra Chief Minister Devendra Fadnavis also took to X to wish Mr.",
+            "Key figure: Devendra Fadnavis (Chief Minister of Maharashtra)"
+          ],
+          "summary": "Maharashtra Chief Minister Devendra Fadnavis also took to X to wish Mr. Pawar a long life and good health",
+          "whatHappened": "Maharashtra Chief Minister Devendra Fadnavis also took to X to wish Mr. Pawar a long life and good health",
+          "whyItMatters": "Selected from The Hindu (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Devendra Fadnavis (Chief Minister of Maharashtra, Bharatiya Janata Party (BJP) — Mahayuti Alliance): Steering the 2026 Nagpur Winter Session, defending the ratification of the Constitution (132nd Amendment) & Delimitation Bill, and overseeing state responses to rural water distress and urban infrastructure. Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President, Nationalist Congress Party (NCP) — Mahayuti Alliance): Leading her first Winter Session as Deputy Chief Minister; she moved Maharashtra's legislative resolution ratifying Parliament's Delimitation Bill while urging NCP legislators to prioritize drought relief. Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed), NCP (Sharadchandra Pawar) — MVA Opposition): Led the 'Nyay Hakk Tractor Morcha' toward Nagpur's Vidhan Bhavan demanding farm loan waivers and drought aid, pausing the march only after securing formal talks with a Monday deadline. Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament, NCP (Sharadchandra Pawar) — Maha Vikas Aghadi (MVA)): His party's parliamentary support for the Delimitation Bill sparked sharp friction with MVA partners Congress and Shiv Sena (UBT) at the start of the Nagpur session.",
+          "peopleOrgs": "Devendra Fadnavis (Chief Minister of Maharashtra), Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President), Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed)), Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament)",
+          "eventDate": "Sat, 12 Dec 2026",
+          "publishedAt": "Sat, 12 Dec 2026 20:00:40 +0530",
+          "source": "The Hindu (Mumbai)",
+          "url": "https://www.thehindu.com/news/national/maharashtra/narendra-modi-amit-shah-and-gautam-adani-extend-birthday-greetings-to-sharad-pawar/article71808048.ece",
+          "image": "https://th-i.thgim.com/public/incoming/cx2hm6/article71808232.ece/alternates/LANDSCAPE_1200/20261212206L.jpg",
+          "imageCaption": "Image via The Hindu (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "NCP-SP cancels customary birthday ceremony of Sharad Pawar, to conduct public welfare initiatives",
+          "keyPoints": [
+            "Mr.",
+            "Key figure: Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President)"
+          ],
+          "summary": "Mr. Pawar will be celebrating the 87th birthday on December 12 by organising several public welfare and relief activities, said Nationalist Congress Party (SP)",
+          "whatHappened": "Mr. Pawar will be celebrating the 87th birthday on December 12 by organising several public welfare and relief activities, said Nationalist Congress Party (SP)",
+          "whyItMatters": "Selected from The Hindu (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President, Nationalist Congress Party (NCP) — Mahayuti Alliance): Leading her first Winter Session as Deputy Chief Minister; she moved Maharashtra's legislative resolution ratifying Parliament's Delimitation Bill while urging NCP legislators to prioritize drought relief. Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed), NCP (Sharadchandra Pawar) — MVA Opposition): Led the 'Nyay Hakk Tractor Morcha' toward Nagpur's Vidhan Bhavan demanding farm loan waivers and drought aid, pausing the march only after securing formal talks with a Monday deadline. Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament, NCP (Sharadchandra Pawar) — Maha Vikas Aghadi (MVA)): His party's parliamentary support for the Delimitation Bill sparked sharp friction with MVA partners Congress and Shiv Sena (UBT) at the start of the Nagpur session.",
+          "peopleOrgs": "Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President), Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed)), Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament)",
+          "eventDate": "Sat, 12 Dec 2026",
+          "publishedAt": "Sat, 12 Dec 2026 02:09:40 +0530",
+          "source": "The Hindu (Mumbai)",
+          "url": "https://www.thehindu.com/news/national/maharashtra/ncp-sp-cancels-customary-birthday-ceremony-of-sharad-pawar-to-conduct-public-welfare-initiatives/article71804932.ece",
+          "image": "https://th-i.thgim.com/public/incoming/ysix0a/article71805769.ece/alternates/LANDSCAPE_1200/TH26-Snehal-ShaGNKGRPPE6.3.jpg.jpg",
+          "imageCaption": "Image via The Hindu (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "title": "Sports",
+      "kicker": "Sports",
+      "stories": [
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": true,
+          "headline": "Why Arsenal & Man City enter play-offs without fear",
+          "keyPoints": [
+            "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-off",
+            "Reported by BBC Sport (Thu, 17 Dec 2026)"
+          ],
+          "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+          "whatHappened": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+          "whyItMatters": "Selected from BBC Sport for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "BBC Sport",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 00:20:59 GMT",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab5/live/3fdd3680-f9a8-11f1-83aa-1be806eb3ef7.png",
+          "imageCaption": "Image via BBC Sport",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from BBC Sport RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": false,
+          "headline": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+          "keyPoints": [
+            "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+            "Reported by BBC Sport (Wed, 16 Dec 2026)"
+          ],
+          "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+          "whatHappened": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+          "whyItMatters": "Selected from BBC Sport for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "BBC Sport",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 19:05:54 GMT",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d7d/live/3dce2b10-f944-11f1-91f0-89536d3253f4.jpg",
+          "imageCaption": "Image via BBC Sport",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from BBC Sport RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": false,
+          "headline": "India to tour Ireland for first time in 21 years",
+          "keyPoints": [
+            "Reigning Women's Cricket World Cup champions India will play two white-ball series in Ireland next summer.",
+            "Reported by BBC Sport (Wed, 16 Dec 2026)"
+          ],
+          "summary": "Reigning Women's Cricket World Cup champions India will play two white-ball series in Ireland next summer.",
+          "whatHappened": "Reigning Women's Cricket World Cup champions India will play two white-ball series in Ireland next summer.",
+          "whyItMatters": "Selected from BBC Sport for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "BBC Sport",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 18:12:38 GMT",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/c8wy595qvx4zo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c485/live/485581a0-f971-11f1-bfa6-13e94cc62d08.jpg",
+          "imageCaption": "Image via BBC Sport",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from BBC Sport RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "entertainment",
+      "title": "Movies & Entertainment",
+      "kicker": "Movies & Entertainment",
+      "stories": [
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": true,
+          "headline": "IFFK 2026 | ‘No Paradise If You Are Killed by a Woman’ movie review: A war drama with a human core",
+          "keyPoints": [
+            "Norwegian-Kurdish director Halkawt Mustafa’s war drama No Paradise If You Are Killed by a Woman, screened in the World Cinema section at the",
+            "Reported by The Hindu (Entertainment) (Wed, 16 Dec 2026)"
+          ],
+          "summary": "Norwegian-Kurdish director Halkawt Mustafa’s war drama No Paradise If You Are Killed by a Woman, screened in the World Cinema section at the 31st IFFK, follows sniper Vian in war-torn Mosul as she searches for her sister, Helin, amid ISIS atrocities",
+          "whatHappened": "Norwegian-Kurdish director Halkawt Mustafa’s war drama No Paradise If You Are Killed by a Woman, screened in the World Cinema section at the 31st IFFK, follows sniper Vian in war-torn Mosul as she searches for her sister, Helin, amid ISIS atrocities",
+          "whyItMatters": "Selected from The Hindu (Entertainment) for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Entertainment)",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 23:25:22 +0530",
+          "source": "The Hindu (Entertainment)",
+          "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-no-paradise-if-you-are-killed-by-a-woman-movie-review/article71823012.ece",
+          "image": "https://th-i.thgim.com/public/incoming/bqf796/article71823205.ece/alternates/LANDSCAPE_1200/NO%20PARADISE%20IF%20YOU%20ARE%20KILLED%20BY%20A%20WOMAN.jpg",
+          "imageCaption": "Image via The Hindu (Entertainment)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Entertainment) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": false,
+          "headline": "IFFK 2026 | ‘Leftover’ movie review: Salim Ahamed’s social drama is a harrowing critique of systemic imbalances",
+          "keyPoints": [
+            "‘Leftover’, a social drama screened at the 31st IFFK in the Malayalam Cinema Today category, follows forest officer Jeevan and his wife Kave",
+            "Reported by The Hindu (Entertainment) (Tue, 15 Dec 2026)"
+          ],
+          "summary": "‘Leftover’, a social drama screened at the 31st IFFK in the Malayalam Cinema Today category, follows forest officer Jeevan and his wife Kaveri as they chase the truth about their son’s identity",
+          "whatHappened": "‘Leftover’, a social drama screened at the 31st IFFK in the Malayalam Cinema Today category, follows forest officer Jeevan and his wife Kaveri as they chase the truth about their son’s identity",
+          "whyItMatters": "Selected from The Hindu (Entertainment) for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Entertainment)",
+          "eventDate": "Tue, 15 Dec 2026",
+          "publishedAt": "Tue, 15 Dec 2026 20:30:54 +0530",
+          "source": "The Hindu (Entertainment)",
+          "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-leftover-movie-review-salim-ahameds-social-drama-is-a-harrowing-critique-of-systemic-imbalances/article71818436.ece",
+          "image": "https://th-i.thgim.com/public/incoming/2c4oh5/article71818522.ece/alternates/LANDSCAPE_1200/Copy%20of%20RMS00739%202.JPG",
+          "imageCaption": "Image via The Hindu (Entertainment)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Entertainment) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": false,
+          "headline": "IFFK 2026 | ‘Black Money For White Days’ movie review: A sharp tragicomedy on greed, corruption and relationships",
+          "keyPoints": [
+            "Black Money For White Days, which screened at the 31st IFFK in the World Cinema category, is a hilarious take on a corrupt system and betray",
+            "Reported by The Hindu (Entertainment) (Tue, 15 Dec 2026)"
+          ],
+          "summary": "Black Money For White Days, which screened at the 31st IFFK in the World Cinema category, is a hilarious take on a corrupt system and betrayals",
+          "whatHappened": "Black Money For White Days, which screened at the 31st IFFK in the World Cinema category, is a hilarious take on a corrupt system and betrayals",
+          "whyItMatters": "Selected from The Hindu (Entertainment) for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Entertainment)",
+          "eventDate": "Tue, 15 Dec 2026",
+          "publishedAt": "Tue, 15 Dec 2026 19:51:42 +0530",
+          "source": "The Hindu (Entertainment)",
+          "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-black-money-for-white-days-movie-review-a-sharp-tragicomedy-on-greed-corruption-and-relationships/article71818120.ece",
+          "image": "https://th-i.thgim.com/public/incoming/rv0kjo/article71818167.ece/alternates/LANDSCAPE_1200/IMG_20261215_180731.jpg.jpeg",
+          "imageCaption": "Image via The Hindu (Entertainment)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Entertainment) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": "Other Interesting Developments",
+      "kicker": "Other Interesting Developments",
+      "stories": [
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": true,
+          "headline": "Ramps valuation soars to $78 billion as investors bet big on AI fintech",
+          "keyPoints": [
+            "RAMP-FUNDING:Ramp's valuation soars to $78 billion as investors bet big on AI fintech",
+            "Reported by LiveMint (Companies) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "RAMP-FUNDING:Ramp's valuation soars to $78 billion as investors bet big on AI fintech",
+          "whatHappened": "RAMP-FUNDING:Ramp's valuation soars to $78 billion as investors bet big on AI fintech",
+          "whyItMatters": "Selected from LiveMint (Companies) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "LiveMint (Companies)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 00:23:21 +0530",
+          "source": "LiveMint (Companies)",
+          "url": "https://www.livemint.com/companies/ramps-valuation-soars-to-78-billion-as-investors-bet-big-on-ai-fintech-11797447201525.html",
+          "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/company_2_1733465085102_1733465089141.png",
+          "imageCaption": "Image via LiveMint (Companies)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from LiveMint (Companies) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": false,
+          "headline": "Google to pay $1 billion to settle FTC children’s privacy claims, give schools AI-free search",
+          "keyPoints": [
+            "Google came under fire in November after it announced a new AI policy for K-12 schools.",
+            "Reported by LiveMint (Companies) (Wed, 16 Dec 2026)"
+          ],
+          "summary": "Google came under fire in November after it announced a new AI policy for K-12 schools. Early reports said students at schools that rejected AI would lose access to Google Search.",
+          "whatHappened": "Google came under fire in November after it announced a new AI policy for K-12 schools. Early reports said students at schools that rejected AI would lose access to Google Search.",
+          "whyItMatters": "Selected from LiveMint (Companies) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "LiveMint (Companies)",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 23:08:18 +0530",
+          "source": "LiveMint (Companies)",
+          "url": "https://www.livemint.com/companies/news/google-to-pay-1-billion-to-settle-ftc-children-s-privacy-claims-give-schools-ai-free-search-11797440933541.html",
+          "image": "https://www.livemint.com/lm-img/img/2026/12/16/1600x900/logo/AI_1797441259712_B2cn_1797441283544_dDN2_977da506-054b-493c-98f4-b2e676408710_qzZe.jpg",
+          "imageCaption": "Image via LiveMint (Companies)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from LiveMint (Companies) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": false,
+          "headline": "Voice AI in education needs to move beyond chatbots, focus on authentication and infrastructure: Report",
+          "keyPoints": [
+            "The adoption of voice artificial intelligence (AI) in the education sector needs to move beyond chatbots and human-like conversations, with ",
+            "Reported by LiveMint (Technology) (Tue, 15 Dec 2026)"
+          ],
+          "summary": "The adoption of voice artificial intelligence (AI) in the education sector needs to move beyond chatbots and human-like conversations, with authentication, security, and integration with existing institutional systems for wider use, according to an industry re",
+          "whatHappened": "The adoption of voice artificial intelligence (AI) in the education sector needs to move beyond chatbots and human-like conversations, with authentication, security, and integration with existing institutional systems for wider use, according to an industry re",
+          "whyItMatters": "Selected from LiveMint (Technology) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "LiveMint (Technology)",
+          "eventDate": "Tue, 15 Dec 2026",
+          "publishedAt": "Tue, 15 Dec 2026 14:22:33 +0530",
+          "source": "LiveMint (Technology)",
+          "url": "https://www.livemint.com/technology/voice-ai-in-education-needs-to-move-beyond-chatbots-focus-on-authentication-and-infrastructure-report-11797324753578.html",
+          "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg",
+          "imageCaption": "Image via LiveMint (Technology)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from LiveMint (Technology) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    }
+  ],
+  "learningModule": {
+    "dayNumber": 6,
+    "category": "THEORIES_AND_CASE_STUDIES",
+    "categoryLabel": "DAY 6 • THEORIES & CASE STUDIES • 6 MIN READ",
+    "slug": "lindy-effect",
+    "title": "The Lindy Effect: Why Old Ideas Often Outlive Brand-New Disruptors",
+    "hook": "If a Broadway play has run for 100 days, expect it to run another 100. If a book has been read for 2,000 years, expect it to survive another 2,000. Why does age sometimes predict MORE remaining life rather than decay?",
+    "simpleExplanation": "Unlike biological things (which age and die), non-perishable things—ideas, institutions, technologies, books, and cultural habits—tend to gain expected remaining lifespan the longer they have already survived.",
+    "howItWorks": "Every decade an idea survives, it passes through wars, recessions, technology shifts, and changing fashions. Survival acts as a relentless stress test: fragile fads die early, leaving behind robust concepts that have proven they solve recurring human problems.",
+    "realWorldExample": "Gold, double-entry bookkeeping (codified in 1494), the wheel, and Mahabharata epics have outlasted thousands of 'revolutionary' apps and financial schemes. In tech, SQL (1970s) and Unix pipelines still power modern AI infrastructure decades after flashier frameworks vanished.",
+    "whyRelevant": "The Lindy Effect protects you from hype cycles: before betting your career or savings on a brand-new trend, check what time-tested foundation it builds on—or whether an ancient habit is quietly more durable.",
+    "visualCaption": "Perishable bodies decay with age; non-perishable ideas signal robustness through survival.",
+    "visualSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 680 300'><rect width='680' height='300' rx='14' fill='#FAF8F4'/><text x='340' y='34' text-anchor='middle' font-family='Georgia, serif' font-size='18' font-weight='700' fill='#131B26'>THE LINDY EFFECT: MORTAL VS. NON-PERISHABLE</text><rect x='45' y='80' width='270' height='155' rx='12' fill='#FFF1EB' stroke='#9A3412' stroke-width='2'/><text x='180' y='112' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='700' fill='#9A3412'>Perishable (Humans, Cars)</text><text x='180' y='142' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#3B4654'>Each extra year lived →</text><text x='180' y='164' text-anchor='middle' font-family='sans-serif' font-size='12' font-weight='700' fill='#9A3412'>SHORTER remaining life</text><rect x='365' y='80' width='270' height='155' rx='12' fill='#EBF2F8' stroke='#1E4D7B' stroke-width='2'/><text x='500' y='112' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='700' fill='#1E4D7B'>Non-Perishable (Ideas, Books)</text><text x='500' y='142' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#3B4654'>Each extra decade survived →</text><text x='500' y='164' text-anchor='middle' font-family='sans-serif' font-size='12' font-weight='700' fill='#1E4D7B'>LONGER expected future</text></svg>",
+    "takeaways": [
+      "Time is the toughest filter: surviving decades proves an idea is resilient to shifting regimes.",
+      "Distinguish perishable physical assets from non-perishable protocols, texts, and habits.",
+      "When choosing tools or reading material, weight Lindy classics higher than last week’s viral trend."
+    ],
+    "thoughtQuestion": "Which modern technology from the past five years do you think will pass the Lindy test 30 years from now, and why?",
+    "date": "2026-12-17"
+  }
+}

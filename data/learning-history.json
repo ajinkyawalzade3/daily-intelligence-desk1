@@ -1,7 +1,7 @@
 {
   "sequenceRule": "Alternate strictly between FINANCE and THEORIES_AND_CASE_STUDIES across consecutive editions without restarting on calendar changes.",
-  "lastCategory": "FINANCE",
-  "nextCategory": "THEORIES_AND_CASE_STUDIES",
+  "lastCategory": "THEORIES_AND_CASE_STUDIES",
+  "nextCategory": "FINANCE",
   "coveredTopics": [
     {
       "date": "2026-12-10",
@@ -37,6 +37,13 @@
       "category": "FINANCE",
       "slug": "berkshire-insurance-float",
       "title": "Berkshire Hathaway's Secret Engine: How Insurance 'Float' Funds Compounding"
+    },
+    {
+      "date": "2026-12-17",
+      "dayNumber": 6,
+      "category": "THEORIES_AND_CASE_STUDIES",
+      "slug": "lindy-effect",
+      "title": "The Lindy Effect: Why Old Ideas Often Outlive Brand-New Disruptors"
     }
   ]
 }
