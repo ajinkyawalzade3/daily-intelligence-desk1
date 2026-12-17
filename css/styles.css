@@ -536,10 +536,22 @@ mark.hl,
   color: #FFFFFF;
 }
 
+.headline-link {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+.headline-link:hover {
+  color: var(--accent-india);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 .headlines-bottom-strip {
   margin-top: 24px;
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
+  grid-template-columns: 1fr;
   gap: 20px;
 }
 

@@ -50,6 +50,11 @@ await test('Homepage and sample edition contain all 6 news sections + Learning +
       assert.match(html, new RegExp(`id="${id}"`), `Missing section #${id}`);
     }
     assert.match(html, /class="key-points-box"/, 'Stories must display highlighted key takeaways');
+    assert.match(html, /class="headline-link"/, 'Headlines must link directly to source articles');
+    assert.doesNotMatch(html, /Read Full Brief/, 'Must not render Read Full Brief button');
+    assert.doesNotMatch(html, />Source ↗<\/a>/, 'Must not render Source button under stories');
+    assert.doesNotMatch(html, /<mark class="hl">(?:19|20)\d{2}<\/mark>/, 'Must not highlight years/dates');
+    assert.doesNotMatch(html, /class="promo-card whoswho-promo"/, 'Headlines tab must not show Who is Who promo');
     assert.match(html, /class="who-avatar"/, 'Who is Who must include leader portraits');
     assert.doesNotMatch(html, /id="fashion"/i, 'Must not include Fashion section');
     assert.doesNotMatch(html, /id="science"/i, 'Must not include Science section');

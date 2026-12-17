@@ -14,11 +14,22 @@ function escapeHtml(str = '') {
 
 function highlightKeyPhrase(text = '') {
   const escaped = escapeHtml(text);
-  // Highlight monetary amounts, percentages, numbers with units, and dates cleanly
-  return escaped.replace(
-    /((?:₹|\$|€)?\d[\d,.]*(?:\s?(?:crore|lakh|billion|million|bps|%|km|hours?|months?|years?))?|\b\d{1,2}\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{4}\b)/gi,
+  // Protect dates and years from ever being highlighted, then highlight only impactful numbers/figures/metrics
+  const placeholders = [];
+  const masked = escaped.replace(
+    /\b(?:\d{1,2}(?:st|nd|rd|th)?\s+(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)(?:,?\s+\d{4})?|(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+\d{1,2}(?:st|nd|rd|th)?(?:,?\s+\d{4})?|(?:19|20)\d{2}(?:[–-]\d{2,4})?|FY\d{2,4})\b/gi,
+    (m) => {
+      placeholders.push(m);
+      return `__DATE_TOKEN_${placeholders.length - 1}__`;
+    }
+  );
+
+  const highlighted = masked.replace(
+    /((?:₹|\$|€)\s?\d[\d,.]*(?:\s?(?:crore|lakh|billion|million|trillion|cr))?|\b\d[\d,.]*\s?(?:%|percent|per cent|bps|basis points)\b|\b\d[\d,.]*\s+(?:crore|lakh|billion|million|trillion|km|hours?|months?|years?|paise|rupees?|points?|prisoners?|villages?|tankers?|locations?|arrested|seats?|goals?)\b)/gi,
     '<mark class="hl">$1</mark>'
   );
+
+  return highlighted.replace(/__DATE_TOKEN_(\d+)__/g, (_, i) => placeholders[Number(i)]);
 }
 
 function deriveKeyPoints(story) {
@@ -76,7 +87,9 @@ function renderStoryCard(story) {
           <span class="cat-badge ${catClass}">${escapeHtml(story.categoryLabel)}</span>
           <span class="story-date">Published: ${escapeHtml(story.publishedAt)}</span>
         </div>
-        <h3 class="story-headline">${escapeHtml(story.headline)}</h3>
+        <h3 class="story-headline">
+          <a class="headline-link" href="${escapeHtml(story.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(story.headline)}</a>
+        </h3>
 
         <div class="key-points-box">
           <span class="key-points-label">Key Takeaways</span>
@@ -112,10 +125,6 @@ function renderStoryCard(story) {
 
         <div class="story-footer">
           <span class="source-attr">${escapeHtml(story.source)}</span>
-          <div class="story-actions">
-            <button type="button" class="btn-brief">Read Full Brief</button>
-            <a class="source-link" href="${escapeHtml(story.url)}" target="_blank" rel="noopener noreferrer">Source ↗</a>
-          </div>
         </div>
       </div>
     </article>
@@ -264,11 +273,6 @@ function renderHeadlinesTab(edition) {
             <div class="intro-eyebrow">Today's Headlines • ${escapeHtml(edition.displayDate)}</div>
             <h2 class="intro-lead">${escapeHtml(edition.introHeadline)}</h2>
             <p class="intro-note">${escapeHtml(edition.introMessage)}</p>
-            <div class="reading-badges">
-              <span class="meta-chip">⏱ ${escapeHtml(edition.readingMinutes)} briefing</span>
-              <span class="meta-chip">✦ Key points highlighted</span>
-              <span class="meta-chip">✓ Verified sources</span>
-            </div>
           </div>
           <aside class="highlights-box" aria-label="At a Glance">
             <h3 class="highlights-title">Today At a Glance</h3>
@@ -295,16 +299,14 @@ function renderHeadlinesTab(edition) {
                     const pts = deriveKeyPoints(s).slice(0, 2);
                     return `
                     <li class="headline-item">
-                      <h4 class="headline-item-title">${escapeHtml(s.headline)}</h4>
+                      <h4 class="headline-item-title">
+                        <a class="headline-link" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.headline)}</a>
+                      </h4>
                       <ul class="headline-stress-list">
                         ${pts.map((p) => `<li>${highlightKeyPhrase(p)}</li>`).join('')}
                       </ul>
                       <div class="headline-item-meta">
                         <span>${escapeHtml(s.source)} • ${escapeHtml(s.publishedAt)}</span>
-                        <div class="headline-mini-actions">
-                          <button type="button" class="link-chip btn-brief" data-story-id="${escapeHtml(s.id)}">Full Brief</button>
-                          <a class="link-chip" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">Source ↗</a>
-                        </div>
                       </div>
                     </li>
                   `;
@@ -325,17 +327,7 @@ function renderHeadlinesTab(edition) {
               <p style="margin:0;font-size:0.9rem;color:var(--ink-secondary);">${escapeHtml(lm.hook)}</p>
             </div>
             <div>
-              <button type="button" class="btn-brief" data-tab-target="learn-today">Read Today's 6-Min Lesson →</button>
-            </div>
-          </div>
-          <div class="promo-card whoswho-promo">
-            <div>
-              <span class="cat-badge cat-india">Know Who's Who</span>
-              <h3 style="font-family:var(--font-serif);margin:10px 0 6px;font-size:1.25rem;">Maharashtra, India &amp; World Leaders</h3>
-              <p style="margin:0;font-size:0.9rem;color:var(--ink-secondary);">Crisp photo reference cards explaining who each minister, central banker, and global leader is—and why they matter right now.</p>
-            </div>
-            <div>
-              <button type="button" class="btn-brief" data-tab-target="whos-who">Open Who's Who →</button>
+              <button type="button" class="btn-brief" data-tab-target="learn-today">Read Today's Lesson →</button>
             </div>
           </div>
         </div>
@@ -435,8 +427,8 @@ export function renderEditionHtml(edition, { whosWho, editionsMeta, basePrefix =
           <p class="masthead-tagline">Calm Context, Highlighted Takeaways &amp; Daily Learning</p>
         </div>
         <div class="masthead-meta-right">
-          Reading Time: ${escapeHtml(edition.readingMinutes)}<br/>
-          ${(edition.sections || []).reduce((n, s) => n + (s.stories?.length || 0), 0)} Verified Briefs + 1 Deep Lesson
+          World • Maharashtra • India<br/>
+          Edition #${edition.editionNumber}
         </div>
       </div>
     </div>
