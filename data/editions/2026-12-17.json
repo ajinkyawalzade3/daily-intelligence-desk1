@@ -1,0 +1,924 @@
+{
+  "date": "2026-12-17",
+  "displayDate": "17 December 2026",
+  "dayOfWeek": "Thursday",
+  "editionNumber": 7,
+  "readingMinutes": "10–15 min",
+  "introHeadline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+  "introMessage": "Automated morning intelligence briefing for 17 December 2026 compiled from verified RSS feeds.",
+  "highlights": [
+    {
+      "tag": "World",
+      "text": "India and EU sign 'mother of all deals' as Trump reshapes global trade"
+    },
+    {
+      "tag": "Maharashtra Politics",
+      "text": "Raj Thackeray targets BJP over MLC's refusal to speak in Marathi in legislature"
+    },
+    {
+      "tag": "India & Finance",
+      "text": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries"
+    },
+    {
+      "tag": "Sports",
+      "text": "India Women Set For Historic Ireland Tour After 21 Years, Full Schedule Revealed"
+    }
+  ],
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "kicker": "World",
+      "stories": [
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": true,
+          "headline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+          "keyPoints": [
+            "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+            "Reported by BBC News (World) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+          "whatHappened": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+          "whyItMatters": "Selected from BBC News (World) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "BBC News (World)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 06:22:05 GMT",
+          "source": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
+          "imageCaption": "Image via BBC News (World)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from BBC News (World) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+          "keyPoints": [
+            "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+            "Reported by BBC News (World) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+          "whatHappened": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+          "whyItMatters": "Selected from BBC News (World) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "BBC News (World)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 05:13:55 GMT",
+          "source": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6a3/live/1353bc60-f9f3-11f1-857b-116d6e26972c.jpg",
+          "imageCaption": "Image via BBC News (World)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from BBC News (World) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+          "keyPoints": [
+            "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nation",
+            "Reported by The Guardian (World) (Wed, 16 Dec 2026)"
+          ],
+          "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the Unite",
+          "whatHappened": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the Unite",
+          "whyItMatters": "Selected from The Guardian (World) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Guardian (World)",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 16:31:39 GMT",
+          "source": "The Guardian (World)",
+          "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+          "image": "https://i.guim.co.uk/img/media/6543c67ade280cd9f818c910ff14d9b431b42eaa/598_0_7200_5760/master/7200.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=17388c6b9c39b3031b43851020b7d583",
+          "imageCaption": "Image via The Guardian (World)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Guardian (World) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "China hails U.S. ties after G20 talks, despite tensions",
+          "keyPoints": [
+            "The fourth face-to-face talk this year between U.S.",
+            "Reported by The Hindu (International) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "The fourth face-to-face talk this year between U.S. President Trump and Chinese counterpart Xi Jinping “sent a positive signal” about bilateral ties, said China’s Foreign Minister Wang Yi",
+          "whatHappened": "The fourth face-to-face talk this year between U.S. President Trump and Chinese counterpart Xi Jinping “sent a positive signal” about bilateral ties, said China’s Foreign Minister Wang Yi",
+          "whyItMatters": "Selected from The Hindu (International) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (International)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 11:18:53 +0530",
+          "source": "The Hindu (International)",
+          "url": "https://www.thehindu.com/news/international/china-hails-us-ties-after-g20-talks-despite-tensions/article71825749.ece",
+          "image": "https://th-i.thgim.com/public/incoming/d91h3i/article71825803.ece/alternates/LANDSCAPE_1200/AP12_16_2026_000006A.jpg",
+          "imageCaption": "Image via The Hindu (International)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (International) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "India condemns ‘accidental’ Israeli strike on UN post in Syria; three Nepalese personnel killed",
+          "keyPoints": [
+            "Respecting the sanctity and inviolability of UN promises and personnel is fundamental for international peace and security, the MEA's statem",
+            "Reported by The Hindu (International) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "Respecting the sanctity and inviolability of UN promises and personnel is fundamental for international peace and security, the MEA's statement said without mentioning Israel",
+          "whatHappened": "Respecting the sanctity and inviolability of UN promises and personnel is fundamental for international peace and security, the MEA's statement said without mentioning Israel",
+          "whyItMatters": "Selected from The Hindu (International) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (International)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 07:57:17 +0530",
+          "source": "The Hindu (International)",
+          "url": "https://www.thehindu.com/news/national/india-condemns-accidental-israeli-strike-on-un-post-in-syria-three-nepalese-personnel-killed/article71825420.ece",
+          "image": "https://th-i.thgim.com/public/incoming/cqxtyp/article71825421.ece/alternates/LANDSCAPE_1200/2026-12-16T182248Z_2072233984_RC229PAKT2EL_RTRMADP_3_SYRIA-SECURITY-ISRAEL-UN.JPG",
+          "imageCaption": "Image via The Hindu (International)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (International) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+          "keyPoints": [
+            "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such s",
+            "Reported by NPR World (Wed, 16 Dec 2026)"
+          ],
+          "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
+          "whatHappened": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
+          "whyItMatters": "Selected from NPR World for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "NPR World",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 01:48:18 -0500",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+          "image": "",
+          "imageCaption": "",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from NPR World RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "maharashtra",
+      "title": "Maharashtra Politics",
+      "kicker": "Maharashtra Politics",
+      "stories": [
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": true,
+          "headline": "Raj Thackeray targets BJP over MLC's refusal to speak in Marathi in legislature",
+          "keyPoints": [
+            "The controversy erupted during the ongoing winter session of the Maharashtra Legislature in Nagpur after Singh began speaking in Hindi durin",
+            "Reported by Mid-Day (Mumbai) (2026-12-17T12:30)"
+          ],
+          "summary": "The controversy erupted during the ongoing winter session of the Maharashtra Legislature in Nagpur after Singh began speaking in Hindi during a discussion on the use of treated water from sewage treatment plants",
+          "whatHappened": "The controversy erupted during the ongoing winter session of the Maharashtra Legislature in Nagpur after Singh began speaking in Hindi during a discussion on the use of treated water from sewage treatment plants",
+          "whyItMatters": "Selected from Mid-Day (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Mid-Day (Mumbai)",
+          "eventDate": "2026-12-17T12:30",
+          "publishedAt": "2026-12-17T12:30:01",
+          "source": "Mid-Day (Mumbai)",
+          "url": "https://www.mid-day.com/mumbai/mumbai-news/article/raj-thackeray-slams-bjp-over-mlcs-refusal-to-speak-in-marathi-urges-maharashtra-cm-devendra-fadnavis-to-reprimand-him-23664426",
+          "image": "https://images.mid-day.com/images/images/2026/dec/RajThackerayXNew_1797490636436_d.jpg",
+          "imageCaption": "Image via Mid-Day (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Mid-Day (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "Opposition stages protest in Maharashtra legislature, demands farm loan waiver",
+          "keyPoints": [
+            "Congress and Shiv Sena (UBT) legislators participated in the demonstration, raising slogans demanding relief for farmers and opposing the po",
+            "Reported by Mid-Day (Mumbai) (2026-12-17T12:21)"
+          ],
+          "summary": "Congress and Shiv Sena (UBT) legislators participated in the demonstration, raising slogans demanding relief for farmers and opposing the port project",
+          "whatHappened": "Congress and Shiv Sena (UBT) legislators participated in the demonstration, raising slogans demanding relief for farmers and opposing the port project",
+          "whyItMatters": "Selected from Mid-Day (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Mid-Day (Mumbai)",
+          "eventDate": "2026-12-17T12:21",
+          "publishedAt": "2026-12-17T12:21:43",
+          "source": "Mid-Day (Mumbai)",
+          "url": "https://www.mid-day.com/mumbai/mumbai-news/article/opposition-stages-protest-in-maharashtra-legislature-demands-farm-loan-waiver-and-scrapping-of-vadhvan-port-23664424",
+          "image": "https://images.mid-day.com/images/images/2026/dec/PTI_20261214423_41649429_1797490141273_d.jpg",
+          "imageCaption": "Image via Mid-Day (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Mid-Day (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "Maharashtra chief minister Devendra Fadnavis meets BJP legislators, ministers, discusses drought",
+          "keyPoints": [
+            "Fadnavis discussed the challenges the government faces and stressed the need for concerted efforts to overcome them",
+            "Key figure: Devendra Fadnavis (Chief Minister of Maharashtra)"
+          ],
+          "summary": "Fadnavis discussed the challenges the government faces and stressed the need for concerted efforts to overcome them",
+          "whatHappened": "Fadnavis discussed the challenges the government faces and stressed the need for concerted efforts to overcome them",
+          "whyItMatters": "Selected from Hindustan Times (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Devendra Fadnavis (Chief Minister of Maharashtra, Bharatiya Janata Party (BJP) — Mahayuti Alliance): Steering the 2026 Nagpur Winter Session, defending the ratification of the Constitution (132nd Amendment) & Delimitation Bill, and overseeing state responses to rural water distress and urban infrastructure.",
+          "peopleOrgs": "Devendra Fadnavis (Chief Minister of Maharashtra)",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 09:28:35 +0530",
+          "source": "Hindustan Times (Mumbai)",
+          "url": "https://www.hindustantimes.com/cities/mumbai-news/maharashtra-chief-minister-devendra-fadnavis-meets-bjp-legislators-ministers-discusses-drought-101797393516364.html",
+          "image": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/logo/Maharashtra-chief-minister-Devendra-Fadnavis---X-_1797393511936_f7tS.png",
+          "imageCaption": "Image via Hindustan Times (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Hindustan Times (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "Sena factions clash over credit for Siddhivinayak temple Deepmala",
+          "keyPoints": [
+            "MUMBAI: What should have been a ceremonial inauguration of a newly constructed Deepmala behind the Shri Siddhivinayak Temple turned into a p",
+            "Key figure: Eknath Shinde (Deputy Chief Minister of Maharashtra)"
+          ],
+          "summary": "MUMBAI: What should have been a ceremonial inauguration of a newly constructed Deepmala behind the Shri Siddhivinayak Temple turned into a political confrontation on Tuesday evening, with members of the Eknath Shinde-led Shiv Sena and the Uddhav Thackeray-led ",
+          "whatHappened": "MUMBAI: What should have been a ceremonial inauguration of a newly constructed Deepmala behind the Shri Siddhivinayak Temple turned into a political confrontation on Tuesday evening, with members of the Eknath Shinde-led Shiv Sena and the Uddhav Thackeray-led ",
+          "whyItMatters": "Selected from Hindustan Times (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Eknath Shinde (Deputy Chief Minister of Maharashtra, Shiv Sena — Mahayuti Alliance): Co-leads the ruling coalition's urban development and regional infrastructure agenda while coordinating Shiv Sena legislators during the Nagpur Winter Session.",
+          "peopleOrgs": "Eknath Shinde (Deputy Chief Minister of Maharashtra)",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 07:52:00 +0530",
+          "source": "Hindustan Times (Mumbai)",
+          "url": "https://www.hindustantimes.com/cities/mumbai-news/sena-factions-clash-over-credit-for-siddhivinayak-temple-deepmala-101797362193330.html",
+          "image": "https://www.hindustantimes.com/ht-img/img/2026/09/22/1600x900/Cities_Image_Ai_Generated_2_version_1790062416079_y1DW_1790062447010_L0sX_ed9b5eee-44ba-4f65-bb29-aee7b16f9ea7_THhB.png",
+          "imageCaption": "Image via Hindustan Times (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Hindustan Times (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "Pune Metro to strengthen CCTV surveillance on existing routes",
+          "keyPoints": [
+            "Pune Metro director (works) Atul Gadgil said the provision would be incorporated into all new projects",
+            "Reported by Hindustan Times (Pune) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "Pune Metro director (works) Atul Gadgil said the provision would be incorporated into all new projects",
+          "whatHappened": "Pune Metro director (works) Atul Gadgil said the provision would be incorporated into all new projects",
+          "whyItMatters": "Selected from Hindustan Times (Pune) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Hindustan Times (Pune)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 07:39:10 +0530",
+          "source": "Hindustan Times (Pune)",
+          "url": "https://www.hindustantimes.com/cities/pune-news/pune-metro-to-strengthen-cctv-surveillance-on-existing-routes-101797446445763.html",
+          "image": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/logo/Aligned-with-train-entrances--the-doors-open-when-_1797446441094_N5nz.jpg",
+          "imageCaption": "Image via Hindustan Times (Pune)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Hindustan Times (Pune) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "Pawar saved Congress for 50 years, yet the party defaced his posters due to an ideological difference, says Fadnavis",
+          "keyPoints": [
+            "CM Fadnavis terms Congress a ‘selfish’ party that cannot keep friends once its interest is served",
+            "Key figure: Devendra Fadnavis (Chief Minister of Maharashtra)"
+          ],
+          "summary": "CM Fadnavis terms Congress a ‘selfish’ party that cannot keep friends once its interest is served",
+          "whatHappened": "CM Fadnavis terms Congress a ‘selfish’ party that cannot keep friends once its interest is served",
+          "whyItMatters": "Selected from The Hindu (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Devendra Fadnavis (Chief Minister of Maharashtra, Bharatiya Janata Party (BJP) — Mahayuti Alliance): Steering the 2026 Nagpur Winter Session, defending the ratification of the Constitution (132nd Amendment) & Delimitation Bill, and overseeing state responses to rural water distress and urban infrastructure. Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President, Nationalist Congress Party (NCP) — Mahayuti Alliance): Leading her first Winter Session as Deputy Chief Minister; she moved Maharashtra's legislative resolution ratifying Parliament's Delimitation Bill while urging NCP legislators to prioritize drought relief. Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed), NCP (Sharadchandra Pawar) — MVA Opposition): Led the 'Nyay Hakk Tractor Morcha' toward Nagpur's Vidhan Bhavan demanding farm loan waivers and drought aid, pausing the march only after securing formal talks with a Monday deadline. Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament, NCP (Sharadchandra Pawar) — Maha Vikas Aghadi (MVA)): His party's parliamentary support for the Delimitation Bill sparked sharp friction with MVA partners Congress and Shiv Sena (UBT) at the start of the Nagpur session.",
+          "peopleOrgs": "Devendra Fadnavis (Chief Minister of Maharashtra), Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President), Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed)), Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament)",
+          "eventDate": "Tue, 08 Dec 2026",
+          "publishedAt": "Tue, 08 Dec 2026 23:23:03 +0530",
+          "source": "The Hindu (Mumbai)",
+          "url": "https://www.thehindu.com/news/national/maharashtra/pawar-saved-congress-for-50-years-yet-the-party-defaced-his-posters-due-to-an-ideological-difference-says-fadnavis/article71792879.ece",
+          "image": "https://th-i.thgim.com/public/incoming/tkz4zk/article71792993.ece/alternates/LANDSCAPE_1200/PTI12_08_2026_000386B.jpg",
+          "imageCaption": "Image via The Hindu (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India & Finance",
+      "kicker": "India & Finance",
+      "stories": [
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India & Finance",
+          "featured": true,
+          "headline": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
+          "keyPoints": [
+            "Indian government bonds weakened Thursday as Middle East tensions lifted oil prices and unsettled markets.",
+            "Reported by Economic Times (Markets) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "Indian government bonds weakened Thursday as Middle East tensions lifted oil prices and unsettled markets. The 2036 bond yield rose to 7.2355%, while Brent crude hit $88 a barrel. Higher oil could expand India’s import bill, pressure the rupee and fuel inflati",
+          "whatHappened": "Indian government bonds weakened Thursday as Middle East tensions lifted oil prices and unsettled markets. The 2036 bond yield rose to 7.2355%, while Brent crude hit $88 a barrel. Higher oil could expand India’s import bill, pressure the rupee and fuel inflati",
+          "whyItMatters": "Selected from Economic Times (Markets) for today's India & Finance briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Economic Times (Markets)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 11:17:44 +0530",
+          "source": "Economic Times (Markets)",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
+          "image": "https://img.etimg.com/photo/msid-136810686,imgsize-55564.cms",
+          "imageCaption": "Image via Economic Times (Markets)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Economic Times (Markets) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India & Finance",
+          "featured": false,
+          "headline": "Rupee falls 28 paise to 92.41 against US dollar in early trade",
+          "keyPoints": [
+            "The rupee slipped 28 paise to 92.41 against the US dollar in early Thursday trading, as rising crude prices, a firmer dollar and falling equ",
+            "Reported by Economic Times (Markets) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "The rupee slipped 28 paise to 92.41 against the US dollar in early Thursday trading, as rising crude prices, a firmer dollar and falling equities outweighed optimism over the India-EU trade deal. Brent gained 2.11% to USD 88 a barrel, while the dollar index he",
+          "whatHappened": "The rupee slipped 28 paise to 92.41 against the US dollar in early Thursday trading, as rising crude prices, a firmer dollar and falling equities outweighed optimism over the India-EU trade deal. Brent gained 2.11% to USD 88 a barrel, while the dollar index he",
+          "whyItMatters": "Selected from Economic Times (Markets) for today's India & Finance briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Economic Times (Markets)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 11:15:17 +0530",
+          "source": "Economic Times (Markets)",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-28-paise-to-92-41-against-us-dollar-in-early-trade/articleshow/136810638.cms",
+          "image": "https://img.etimg.com/photo/msid-136810638,imgsize-103.cms",
+          "imageCaption": "Image via Economic Times (Markets)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Economic Times (Markets) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India & Finance",
+          "featured": false,
+          "headline": "‘Samajhne wale samajh jaate hain’: Piyush Goyal’s Raj Kapoor reference in dig at Opposition over India’s trade deals",
+          "keyPoints": [
+            "Piyush Goyal's remarks also come as the INDIA bloc pushes for a debate on the India-US trade deal during the winter session of the Parliamen",
+            "Reported by Hindustan Times (India) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "Piyush Goyal's remarks also come as the INDIA bloc pushes for a debate on the India-US trade deal during the winter session of the Parliament.",
+          "whatHappened": "Piyush Goyal's remarks also come as the INDIA bloc pushes for a debate on the India-US trade deal during the winter session of the Parliament.",
+          "whyItMatters": "Selected from Hindustan Times (India) for today's India & Finance briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Hindustan Times (India)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 11:16:55 +0530",
+          "source": "Hindustan Times (India)",
+          "url": "https://www.hindustantimes.com/india-news/samajhne-wale-samajh-jaate-hain-piyush-goyal-dig-at-opposition-with-a-raj-kapoor-reference-over-india-trade-deals-us-eu-canada-101797482694870.html",
+          "image": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/logo/ANI-20261215116-0_1797484578023_GuG9_1797484585097_SuB7_d6457db5-2ed6-40be-8aef-a4df4d44fd21_QN3z.jpg",
+          "imageCaption": "Image via Hindustan Times (India)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Hindustan Times (India) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India & Finance",
+          "featured": false,
+          "headline": "CBDT mandates disclosures for foreign firms seeking data centre tax relief",
+          "keyPoints": [
+            "Foreign companies claiming data centre tax exemptions and Indian operators of specified centres must file annual disclosures under the new r",
+            "Reported by Business Standard (Policy) (Tue, 15 Dec 2026)"
+          ],
+          "summary": "Foreign companies claiming data centre tax exemptions and Indian operators of specified centres must file annual disclosures under the new rules effective from December 14",
+          "whatHappened": "Foreign companies claiming data centre tax exemptions and Indian operators of specified centres must file annual disclosures under the new rules effective from December 14",
+          "whyItMatters": "Selected from Business Standard (Policy) for today's India & Finance briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Business Standard (Policy)",
+          "eventDate": "Tue, 15 Dec 2026",
+          "publishedAt": "Tue, 15 Dec 2026 18:27:46 +0530",
+          "source": "Business Standard (Policy)",
+          "url": "https://www.business-standard.com/economy/news/cbdt-mandates-disclosures-for-foreign-firms-seeking-data-centre-tax-relief-126121501133_1.html",
+          "image": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261215/full-126121501133.jpg",
+          "imageCaption": "Image via Business Standard (Policy)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Business Standard (Policy) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India & Finance",
+          "featured": false,
+          "headline": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The Valsad Mahila Nagrik Sahakari Bank Ltd., Valsad Gujarat– Extension of period",
+          "keyPoints": [
+            "The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to The Valsad Mahila ",
+            "Reported by RBI Official Press Releases (Thu, 17 Dec 2026)"
+          ],
+          "summary": "The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to The Valsad Mahila Nagrik Sahakari Bank Ltd., Valsad Gujarat vide Directive No. AMD.DOS.SSM.No.S831/11-03-153/2025-2026 dated December 17, ",
+          "whatHappened": "The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to The Valsad Mahila Nagrik Sahakari Bank Ltd., Valsad Gujarat vide Directive No. AMD.DOS.SSM.No.S831/11-03-153/2025-2026 dated December 17, ",
+          "whyItMatters": "Selected from RBI Official Press Releases for today's India & Finance briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "RBI Official Press Releases",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 13:35:00",
+          "source": "RBI Official Press Releases",
+          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64211",
+          "image": "",
+          "imageCaption": "",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from RBI Official Press Releases RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India & Finance",
+          "featured": false,
+          "headline": "Fresh data may show tourism's GDP share far higher than 5.22%: Secretary",
+          "keyPoints": [
+            "The tourism ministry plans to revive the tourism satellite account and international passenger survey to better capture the sector's contrib",
+            "Reported by Business Standard (Policy) (Wed, 16 Dec 2026)"
+          ],
+          "summary": "The tourism ministry plans to revive the tourism satellite account and international passenger survey to better capture the sector's contribution to the Indian economy.",
+          "whatHappened": "The tourism ministry plans to revive the tourism satellite account and international passenger survey to better capture the sector's contribution to the Indian economy.",
+          "whyItMatters": "Selected from Business Standard (Policy) for today's India & Finance briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Business Standard (Policy)",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 18:21:14 +0530",
+          "source": "Business Standard (Policy)",
+          "url": "https://www.business-standard.com/economy/news/fresh-data-may-show-tourism-s-gdp-share-far-higher-than-5-22-secretary-126121601106_1.html",
+          "image": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261216/full-126121601106.jpg",
+          "imageCaption": "Image via Business Standard (Policy)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Business Standard (Policy) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "title": "Sports",
+      "kicker": "Sports",
+      "stories": [
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": true,
+          "headline": "India Women Set For Historic Ireland Tour After 21 Years, Full Schedule Revealed",
+          "keyPoints": [
+            "Ireland have confirmed that reigning ICC Women's Cricket World Cup champions India and 2024 ICC Women's T20 World Cup winners New Zealand wi",
+            "Reported by NDTV Sports (Thu, 17 Dec 2026)"
+          ],
+          "summary": "Ireland have confirmed that reigning ICC Women's Cricket World Cup champions India and 2024 ICC Women's T20 World Cup winners New Zealand will tour the country in 2027 for a white-ball series.",
+          "whatHappened": "Ireland have confirmed that reigning ICC Women's Cricket World Cup champions India and 2024 ICC Women's T20 World Cup winners New Zealand will tour the country in 2027 for a white-ball series.",
+          "whyItMatters": "Selected from NDTV Sports for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "NDTV Sports",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 13:01:54 +0530",
+          "source": "NDTV Sports",
+          "url": "https://sports.ndtv.com/cricket/india-women-set-for-historic-ireland-tour-after-21-years-full-schedule-revealed-12476224#publisher=newsstand",
+          "image": "https://c.ndtvimg.com/2026-10/blmuou7_india-women-bcci_625x300_16_October_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+          "imageCaption": "Image via NDTV Sports",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from NDTV Sports RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": false,
+          "headline": "Why Arsenal & Man City enter play-offs without fear",
+          "keyPoints": [
+            "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-off",
+            "Reported by BBC Sport (Thu, 17 Dec 2026)"
+          ],
+          "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+          "whatHappened": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+          "whyItMatters": "Selected from BBC Sport for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "BBC Sport",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 00:20:59 GMT",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab5/live/3fdd3680-f9a8-11f1-83aa-1be806eb3ef7.png",
+          "imageCaption": "Image via BBC Sport",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from BBC Sport RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": false,
+          "headline": "The evolution of Arsenal - what is the next step for Arteta?",
+          "keyPoints": [
+            "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
+            "Reported by BBC Sport (Thu, 17 Dec 2026)"
+          ],
+          "summary": "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
+          "whatHappened": "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
+          "whyItMatters": "Selected from BBC Sport for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "BBC Sport",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 08:43:19 GMT",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c38/live/05f41060-f935-11f1-a6e4-e9bb739c70df.jpg",
+          "imageCaption": "Image via BBC Sport",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from BBC Sport RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": false,
+          "headline": "Ireland to host India women for first time in 21 years in landmark 2027 series",
+          "keyPoints": [
+            "The Indian women's team's return to Ireland after more than two decades will be a significant occasion for the hosts, who will get an opport",
+            "Reported by The Hindu (Sport) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "The Indian women's team's return to Ireland after more than two decades will be a significant occasion for the hosts, who will get an opportunity to test themselves against one of the leading sides in world cricket",
+          "whatHappened": "The Indian women's team's return to Ireland after more than two decades will be a significant occasion for the hosts, who will get an opportunity to test themselves against one of the leading sides in world cricket",
+          "whyItMatters": "Selected from The Hindu (Sport) for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Sport)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 14:45:01 +0530",
+          "source": "The Hindu (Sport)",
+          "url": "https://www.thehindu.com/sport/cricket/ireland-to-host-india-women-for-first-time-in-21-years-in-landmark-2027-series/article71826478.ece",
+          "image": "https://th-i.thgim.com/public/incoming/b8osif/article71826484.ece/alternates/LANDSCAPE_1200/GettyImages-2283584103.jpg",
+          "imageCaption": "Image via The Hindu (Sport)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Sport) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": false,
+          "headline": "'Doors to IPL and BCCI closed forever' - BCCI secretary on Jansen, Marsh, Livingstone",
+          "keyPoints": [
+            "\"Those who have breached their contracts or withdrawn at the last moment will not be allowed to participate in future IPLs,\" Devajit Saikia ",
+            "Reported by ESPNcricinfo (Wed, 16 Dec 2026)"
+          ],
+          "summary": "\"Those who have breached their contracts or withdrawn at the last moment will not be allowed to participate in future IPLs,\" Devajit Saikia says",
+          "whatHappened": "\"Those who have breached their contracts or withdrawn at the last moment will not be allowed to participate in future IPLs,\" Devajit Saikia says",
+          "whyItMatters": "Selected from ESPNcricinfo for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "ESPNcricinfo",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 10:34:34 GMT",
+          "source": "ESPNcricinfo",
+          "url": "https://www.cricinfo.com/ci/content/story/1567273.html?ex_cid=OTC-RSS",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/394600/394695.jpg",
+          "imageCaption": "Image via ESPNcricinfo",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from ESPNcricinfo RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "entertainment",
+      "title": "Movies & Entertainment",
+      "kicker": "Movies & Entertainment",
+      "stories": [
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": true,
+          "headline": "IFFK 2026 | ‘No Paradise If You Are Killed by a Woman’ movie review: A war drama with a human core",
+          "keyPoints": [
+            "Norwegian-Kurdish director Halkawt Mustafa’s war drama No Paradise If You Are Killed by a Woman, screened in the World Cinema section at the",
+            "Reported by The Hindu (Entertainment) (Wed, 16 Dec 2026)"
+          ],
+          "summary": "Norwegian-Kurdish director Halkawt Mustafa’s war drama No Paradise If You Are Killed by a Woman, screened in the World Cinema section at the 31st IFFK, follows sniper Vian in war-torn Mosul as she searches for her sister, Helin, amid ISIS atrocities",
+          "whatHappened": "Norwegian-Kurdish director Halkawt Mustafa’s war drama No Paradise If You Are Killed by a Woman, screened in the World Cinema section at the 31st IFFK, follows sniper Vian in war-torn Mosul as she searches for her sister, Helin, amid ISIS atrocities",
+          "whyItMatters": "Selected from The Hindu (Entertainment) for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Entertainment)",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 23:25:22 +0530",
+          "source": "The Hindu (Entertainment)",
+          "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-no-paradise-if-you-are-killed-by-a-woman-movie-review/article71823012.ece",
+          "image": "https://th-i.thgim.com/public/incoming/bqf796/article71823205.ece/alternates/LANDSCAPE_1200/NO%20PARADISE%20IF%20YOU%20ARE%20KILLED%20BY%20A%20WOMAN.jpg",
+          "imageCaption": "Image via The Hindu (Entertainment)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Entertainment) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": false,
+          "headline": "Eetha vs Maatrubhumi Day 13 Collection: Shraddha Kapoor's Film Enters Rs 100 Crore Club, Salman Khan's Film Crosses Rs 40 Crore Mark In India",
+          "keyPoints": [
+            "Eetha’s Rs 4.75 crore net earnings on day 13 took the film’s total India net collections to Rs 102.50 crore.",
+            "Reported by NDTV Movies (Thu, 17 Dec 2026)"
+          ],
+          "summary": "Eetha’s Rs 4.75 crore net earnings on day 13 took the film’s total India net collections to Rs 102.50 crore.",
+          "whatHappened": "Eetha’s Rs 4.75 crore net earnings on day 13 took the film’s total India net collections to Rs 102.50 crore.",
+          "whyItMatters": "Selected from NDTV Movies for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "NDTV Movies",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 11:04:47 +0530",
+          "source": "NDTV Movies",
+          "url": "https://www.ndtv.com/entertainment/eetha-enters-rs-100-crore-club-on-day-13-salman-khans-maatrubhumi-sees-another-dip-12476237#publisher=newsstand",
+          "image": "https://c.ndtvimg.com/2026-12/om710eb7i_eetha_625x300_08_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+          "imageCaption": "Image via NDTV Movies",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from NDTV Movies RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": false,
+          "headline": "Vishal Bhardwaj interview: You can’t make a film like ‘Haider’ today",
+          "keyPoints": [
+            "Bollywood filmmaker Vishal Bhardwaj reflects on the shrinking space for politically charged cinema, the changing tastes of audiences and the",
+            "Reported by The Hindu (Entertainment) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "Bollywood filmmaker Vishal Bhardwaj reflects on the shrinking space for politically charged cinema, the changing tastes of audiences and the challenges of making independent-minded mainstream films",
+          "whatHappened": "Bollywood filmmaker Vishal Bhardwaj reflects on the shrinking space for politically charged cinema, the changing tastes of audiences and the challenges of making independent-minded mainstream films",
+          "whyItMatters": "Selected from The Hindu (Entertainment) for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Entertainment)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 10:30:12 +0530",
+          "source": "The Hindu (Entertainment)",
+          "url": "https://www.thehindu.com/entertainment/movies/vishal-bhardwaj-interview-tarun-tejpal-case-shakespeare-bollywood-satluj-oromeo-film-criticism/article71824485.ece",
+          "image": "https://th-i.thgim.com/public/entertainment/movies/u3rh6m/article71818210.ece/alternates/LANDSCAPE_1200/Vishal%20Bhardwaj.JPEG",
+          "imageCaption": "Image via The Hindu (Entertainment)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Entertainment) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": false,
+          "headline": "Prabhas' Fauzi Postponed Again, Film Gets April 2027 Release Date",
+          "keyPoints": [
+            "SS Rajamouli's Varanasi, starring Mahesh Babu and Priyanka Chopra, is scheduled to release on April 7, just seven days before Prabhas' film",
+            "Reported by NDTV Movies (Tue, 15 Dec 2026)"
+          ],
+          "summary": "SS Rajamouli's Varanasi, starring Mahesh Babu and Priyanka Chopra, is scheduled to release on April 7, just seven days before Prabhas' film",
+          "whatHappened": "SS Rajamouli's Varanasi, starring Mahesh Babu and Priyanka Chopra, is scheduled to release on April 7, just seven days before Prabhas' film",
+          "whyItMatters": "Selected from NDTV Movies for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "NDTV Movies",
+          "eventDate": "Tue, 15 Dec 2026",
+          "publishedAt": "Tue, 15 Dec 2026 18:24:12 +0530",
+          "source": "NDTV Movies",
+          "url": "https://www.ndtv.com/entertainment/prabhas-fauzi-postponed-again-film-gets-april-2027-release-date-12467707#publisher=newsstand",
+          "image": "https://c.ndtvimg.com/2026-12/9b7bgyymt_fauzi_625x300_15_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+          "imageCaption": "Image via NDTV Movies",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from NDTV Movies RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": "Other Interesting Developments",
+      "kicker": "Other Interesting Developments",
+      "stories": [
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": true,
+          "headline": "Google rolls out Gemini Titanium as AI-driven cyber threats raise security concerns",
+          "keyPoints": [
+            "Google has rolled out Gemini Titanium, a specialised artificial intelligence model for cybersecurity, as concerns grow over the potential us",
+            "Reported by Economic Times (Tech) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "Google has rolled out Gemini Titanium, a specialised artificial intelligence model for cybersecurity, as concerns grow over the potential use of advanced AI tools to automate cyberattacks and exploit software vulnerabilities.",
+          "whatHappened": "Google has rolled out Gemini Titanium, a specialised artificial intelligence model for cybersecurity, as concerns grow over the potential use of advanced AI tools to automate cyberattacks and exploit software vulnerabilities.",
+          "whyItMatters": "Selected from Economic Times (Tech) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Economic Times (Tech)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 11:30:24 +0530",
+          "source": "Economic Times (Tech)",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/google-rolls-out-gemini-titanium-as-ai-driven-cyber-threats-raise-security-concerns/articleshow/136810957.cms",
+          "image": "https://img.etimg.com/photo/msid-136810957,imgsize-118497.cms",
+          "imageCaption": "Image via Economic Times (Tech)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Economic Times (Tech) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": false,
+          "headline": "Anthropic halts work with AI data startup Mercor after cyberattack",
+          "keyPoints": [
+            "Anthropic has suspended work with Mercor after a cyberattack hit the startup, which provides data to train AI models, Forbes reported on Wed",
+            "Reported by Economic Times (Tech) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "Anthropic has suspended work with Mercor after a cyberattack hit the startup, which provides data to train AI models, Forbes reported on Wednesday, citing people familiar with the matter.",
+          "whatHappened": "Anthropic has suspended work with Mercor after a cyberattack hit the startup, which provides data to train AI models, Forbes reported on Wednesday, citing people familiar with the matter.",
+          "whyItMatters": "Selected from Economic Times (Tech) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Economic Times (Tech)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 08:44:45 +0530",
+          "source": "Economic Times (Tech)",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack/articleshow/136807995.cms",
+          "image": "https://img.etimg.com/photo/msid-136807995,imgsize-2217694.cms",
+          "imageCaption": "Image via Economic Times (Tech)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Economic Times (Tech) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": false,
+          "headline": "Everyone's pivoting to military space—except this deep space startup",
+          "keyPoints": [
+            "Can one build a profitable space company whose primary purpose is space exploration?",
+            "Reported by Ars Technica (Wed, 16 Dec 2026)"
+          ],
+          "summary": "Can one build a profitable space company whose primary purpose is space exploration?",
+          "whatHappened": "Can one build a profitable space company whose primary purpose is space exploration?",
+          "whyItMatters": "Selected from Ars Technica for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Ars Technica",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 14:43:16 +0000",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2-1152x648.jpeg",
+          "imageCaption": "Image via Ars Technica",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Ars Technica RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": false,
+          "headline": "Have you protected your passwords? What to do if you’re caught in a data hack",
+          "keyPoints": [
+            "Criminals can circulate personal information for years and use them for different scams, so vigilance is key Cyber-attacks are on the rise: ",
+            "Reported by The Guardian (Tech) (Wed, 16 Dec 2026)"
+          ],
+          "summary": "Criminals can circulate personal information for years and use them for different scams, so vigilance is key Cyber-attacks are on the rise: how are you adapting? Hardly a day goes by without a data hack affecting a well-known organisation. The investment platf",
+          "whatHappened": "Criminals can circulate personal information for years and use them for different scams, so vigilance is key Cyber-attacks are on the rise: how are you adapting? Hardly a day goes by without a data hack affecting a well-known organisation. The investment platf",
+          "whyItMatters": "Selected from The Guardian (Tech) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Guardian (Tech)",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 08:00:33 GMT",
+          "source": "The Guardian (Tech)",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/what-to-do-if-your-data-is-caught-in-a-hack",
+          "image": "https://i.guim.co.uk/img/media/a5a811aca4b11930a3e79b8c918e860864d3630f/356_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0e8c05074a179d51bf1140564643c3cc",
+          "imageCaption": "Image via The Guardian (Tech)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Guardian (Tech) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": false,
+          "headline": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+          "keyPoints": [
+            "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The futu",
+            "Reported by The Guardian (Tech) (Wed, 16 Dec 2026)"
+          ],
+          "summary": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jin",
+          "whatHappened": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jin",
+          "whyItMatters": "Selected from The Guardian (Tech) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Guardian (Tech)",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 05:06:20 GMT",
+          "source": "The Guardian (Tech)",
+          "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+          "image": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/397_0_3729_2984/master/3729.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=89fa4c2c7129a21adc72174e3ba0d670",
+          "imageCaption": "Image via The Guardian (Tech)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Guardian (Tech) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    }
+  ],
+  "learningModule": {
+    "dayNumber": 6,
+    "category": "THEORIES_AND_CASE_STUDIES",
+    "categoryLabel": "DAY 6 • THEORIES & CASE STUDIES • 6 MIN READ",
+    "slug": "lindy-effect",
+    "title": "The Lindy Effect: Why Old Ideas Often Outlive Brand-New Disruptors",
+    "hook": "If a Broadway play has run for 100 days, expect it to run another 100. If a book has been read for 2,000 years, expect it to survive another 2,000. Why does age sometimes predict MORE remaining life rather than decay?",
+    "simpleExplanation": "Unlike biological things (which age and die), non-perishable things—ideas, institutions, technologies, books, and cultural habits—tend to gain expected remaining lifespan the longer they have already survived.",
+    "howItWorks": "Every decade an idea survives, it passes through wars, recessions, technology shifts, and changing fashions. Survival acts as a relentless stress test: fragile fads die early, leaving behind robust concepts that have proven they solve recurring human problems.",
+    "realWorldExample": "Gold, double-entry bookkeeping (codified in 1494), the wheel, and Mahabharata epics have outlasted thousands of 'revolutionary' apps and financial schemes. In tech, SQL (1970s) and Unix pipelines still power modern AI infrastructure decades after flashier frameworks vanished.",
+    "whyRelevant": "The Lindy Effect protects you from hype cycles: before betting your career or savings on a brand-new trend, check what time-tested foundation it builds on—or whether an ancient habit is quietly more durable.",
+    "visualCaption": "Perishable bodies decay with age; non-perishable ideas signal robustness through survival.",
+    "visualSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 680 300'><rect width='680' height='300' rx='14' fill='#FAF8F4'/><text x='340' y='34' text-anchor='middle' font-family='Georgia, serif' font-size='18' font-weight='700' fill='#131B26'>THE LINDY EFFECT: MORTAL VS. NON-PERISHABLE</text><rect x='45' y='80' width='270' height='155' rx='12' fill='#FFF1EB' stroke='#9A3412' stroke-width='2'/><text x='180' y='112' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='700' fill='#9A3412'>Perishable (Humans, Cars)</text><text x='180' y='142' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#3B4654'>Each extra year lived →</text><text x='180' y='164' text-anchor='middle' font-family='sans-serif' font-size='12' font-weight='700' fill='#9A3412'>SHORTER remaining life</text><rect x='365' y='80' width='270' height='155' rx='12' fill='#EBF2F8' stroke='#1E4D7B' stroke-width='2'/><text x='500' y='112' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='700' fill='#1E4D7B'>Non-Perishable (Ideas, Books)</text><text x='500' y='142' text-anchor='middle' font-family='sans-serif' font-size='12' fill='#3B4654'>Each extra decade survived →</text><text x='500' y='164' text-anchor='middle' font-family='sans-serif' font-size='12' font-weight='700' fill='#1E4D7B'>LONGER expected future</text></svg>",
+    "takeaways": [
+      "Time is the toughest filter: surviving decades proves an idea is resilient to shifting regimes.",
+      "Distinguish perishable physical assets from non-perishable protocols, texts, and habits.",
+      "When choosing tools or reading material, weight Lindy classics higher than last week’s viral trend."
+    ],
+    "thoughtQuestion": "Which modern technology from the past five years do you think will pass the Lindy test 30 years from now, and why?",
+    "date": "2026-12-17"
+  }
+}

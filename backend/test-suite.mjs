@@ -46,7 +46,7 @@ await test('Homepage and sample edition contain all 6 news sections + Learning +
   const editionHtml = await fs.readFile(path.join(EDITIONS_DIR, '2026-12-10.html'), 'utf8');
 
   for (const html of [indexHtml, editionHtml]) {
-    for (const id of ['headlines', 'india', 'world', 'maharashtra', 'sports', 'entertainment', 'other', 'learn-today', 'whos-who', 'previous-editions', 'suggestion-box']) {
+    for (const id of ['headlines', 'india', 'world', 'maharashtra', 'sports', 'entertainment', 'other', 'learn-today', 'whos-who', 'sources', 'previous-editions', 'suggestion-box']) {
       assert.match(html, new RegExp(`id="${id}"`), `Missing section #${id}`);
     }
     assert.match(html, /class="key-points-box"/, 'Stories must display highlighted key takeaways');

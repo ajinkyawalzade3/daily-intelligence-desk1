@@ -1,9 +1,9 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { CATEGORIES, DATA_DIR, EDITIONS_DIR } from './config.mjs';
+import { CATEGORIES, DATA_DIR, EDITIONS_DIR, RSS_FEEDS } from './config.mjs';
 import { enrichCategoryWithAi, isAiConfigured } from './ai-enricher.mjs';
-import { fetchAllCategories } from './fetch-news.mjs';
+import { fetchAllCategories, normalizeHeadline } from './fetch-news.mjs';
 import { getNextLearningTopic, recordLearningTopic } from './learning-curriculum.mjs';
 import { buildEditionOutputs } from './render-edition.mjs';
 
@@ -53,6 +53,7 @@ const CATEGORY_SCORING_RULES = {
 export function rankCandidatesForCategory(items, categoryId) {
   const rules = CATEGORY_SCORING_RULES[categoryId] || { boost: /$^/, penalize: /$^/ };
   const now = Date.now();
+  const tier1Sources = new Set((RSS_FEEDS[categoryId] || []).filter((f) => f.tier === 1).map((f) => f.name));
 
   return items
     .map((item) => {
@@ -63,19 +64,83 @@ export function rankCandidatesForCategory(items, categoryId) {
       score += Math.min(boostMatches.length, 4) * 15;
       score -= penalizeMatches.length * 30;
 
+      if (tier1Sources.has(item.source)) score += 10;
       if (item.summary && item.summary.trim().length >= 60) score += 12;
       if (item.imageUrl) score += 8;
 
       if (item.pubDate) {
         const ageHours = Math.max(0, (now - new Date(item.pubDate).getTime()) / 3600000);
         if (!Number.isNaN(ageHours)) {
-          score += Math.max(0, 20 - Math.min(ageHours, 48) * 0.4);
+          score += Math.max(0, 28 - Math.min(ageHours, 72) * 0.45);
         }
       }
       return { item, score };
     })
     .sort((a, b) => b.score - a.score)
     .map((x) => x.item);
+}
+
+export function selectDiverseTopItems(rankedItems, maxItems) {
+  const selected = [];
+  const sourceCounts = new Map();
+  // Pass 1: cap at 2 items per source for multi-outlet breadth
+  for (const item of rankedItems) {
+    if (selected.length >= maxItems) break;
+    const count = sourceCounts.get(item.source) || 0;
+    if (count < 2) {
+      selected.push(item);
+      sourceCounts.set(item.source, count + 1);
+    }
+  }
+  // Pass 2: fill any remaining slots if total sources were narrow
+  if (selected.length < maxItems) {
+    const usedLinks = new Set(selected.map((s) => s.link));
+    for (const item of rankedItems) {
+      if (selected.length >= maxItems) break;
+      if (!usedLinks.has(item.link)) selected.push(item);
+    }
+  }
+  return selected;
+}
+
+async function getRecentPublishedFilters(editionsMeta, currentDateStr) {
+  const recentUrls = new Set();
+  const recentTitleWords = [];
+  const previousEditions = (editionsMeta.editions || [])
+    .filter((e) => e.date !== currentDateStr)
+    .slice(0, 3);
+
+  for (const ed of previousEditions) {
+    try {
+      const json = JSON.parse(
+        await fs.readFile(path.join(DATA_DIR, 'editions', `${ed.date}.json`), 'utf8')
+      );
+      for (const sec of json.sections || []) {
+        for (const s of sec.stories || []) {
+          if (s.url) recentUrls.add(s.url.split('?')[0].replace(/\/+$/, ''));
+          const words = new Set(normalizeHeadline(s.headline).split(' ').filter((w) => w.length > 2));
+          if (words.size > 0) recentTitleWords.push(words);
+        }
+      }
+    } catch {
+      // ignore missing historical JSON
+    }
+  }
+  return { recentUrls, recentTitleWords };
+}
+
+function filterFreshItems(items, { recentUrls, recentTitleWords }) {
+  return items.filter((item) => {
+    const cleanUrl = (item.link || '').split('?')[0].replace(/\/+$/, '');
+    if (recentUrls.has(cleanUrl)) return false;
+    const words = new Set(normalizeHeadline(item.title).split(' ').filter((w) => w.length > 2));
+    if (words.size === 0) return true;
+    return !recentTitleWords.some((prev) => {
+      let overlap = 0;
+      for (const w of words) if (prev.has(w)) overlap++;
+      return overlap / Math.min(words.size, prev.size) >= 0.55;
+    });
+  });
 }
 
 function findMatchedMaharashtraProfiles(text, profiles) {
@@ -169,11 +234,14 @@ export async function runDailyUpdate({ dateStr = getTodayIST(), force = false } 
   const profilesData = JSON.parse(
     await fs.readFile(path.join(DATA_DIR, 'maharashtra-profiles.json'), 'utf8')
   );
+  const recentFilters = await getRecentPublishedFilters(editionsMeta, dateStr);
   const aiEnabled = isAiConfigured();
 
   const sections = [];
   for (const cat of CATEGORIES) {
-    const rawCandidates = rankCandidatesForCategory(fetched.categories[cat.id] || [], cat.id);
+    const freshPool = filterFreshItems(fetched.categories[cat.id] || [], recentFilters);
+    const pool = freshPool.length >= cat.maxItems ? freshPool : (fetched.categories[cat.id] || []);
+    const rawCandidates = rankCandidatesForCategory(pool, cat.id);
     let stories = null;
 
     if (aiEnabled && rawCandidates.length > 0) {
@@ -181,6 +249,7 @@ export async function runDailyUpdate({ dateStr = getTodayIST(), force = false } 
         stories = await enrichCategoryWithAi({
           categoryId: cat.id,
           categoryLabel: cat.label,
+          maxItems: cat.maxItems,
           candidates: rawCandidates,
           profiles: profilesData.profiles || []
         });
@@ -190,7 +259,7 @@ export async function runDailyUpdate({ dateStr = getTodayIST(), force = false } 
     }
 
     if (!stories) {
-      const items = rawCandidates.slice(0, cat.maxItems);
+      const items = selectDiverseTopItems(rawCandidates, cat.maxItems);
       stories = items.map((it, idx) => toBriefStory(it, cat.id, cat.label, idx === 0, profilesData.profiles || []));
     }
 
@@ -202,7 +271,17 @@ export async function runDailyUpdate({ dateStr = getTodayIST(), force = false } 
     });
   }
 
-  const learningTopic = await getNextLearningTopic(dateStr);
+  let existingLearningModule = null;
+  if (force) {
+    try {
+      const prev = JSON.parse(await fs.readFile(editionJsonPath, 'utf8'));
+      existingLearningModule = prev.learningModule || null;
+    } catch {
+      // ignore
+    }
+  }
+
+  const learningTopic = existingLearningModule || await getNextLearningTopic(dateStr);
   const storyCount = sections.reduce((sum, s) => sum + s.stories.length, 0);
   const leadHeadline = sections[0]?.stories[0]?.headline || `Daily Briefing — ${formatDisplayDate(dateStr)}`;
 

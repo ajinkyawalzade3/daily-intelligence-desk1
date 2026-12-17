@@ -586,6 +586,100 @@ mark.hl,
 .desk-section[id="other"] .section-header { border-left: 5px solid var(--accent-other); }
 .desk-section[id="learn-today"] .section-header { border-left: 5px solid var(--accent-brass); }
 .desk-section[id="whos-who"] .section-header { border-left: 5px solid var(--bg-indigo); }
+.desk-section[id="sources"] .section-header { border-left: 5px solid var(--accent-world); }
+
+/* ---------- Curated Free Sources Directory ---------- */
+.sources-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.source-group-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.source-group-head {
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: var(--bg-paper);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.source-group-head h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.16rem;
+}
+
+.source-list {
+  list-style: none;
+  margin: 0;
+  padding: 10px 18px 16px;
+  display: grid;
+  gap: 12px;
+}
+
+.source-item {
+  padding-top: 10px;
+  border-top: 1px dashed var(--border-light);
+}
+
+.source-item:first-child {
+  border-top: none;
+  padding-top: 4px;
+}
+
+.source-item-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.source-name-link {
+  font-weight: 700;
+  font-size: 0.94rem;
+  color: var(--ink-primary);
+  text-decoration: none;
+}
+
+.source-name-link:hover {
+  color: var(--accent-india);
+  text-decoration: underline;
+}
+
+.free-pill {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+.free-pill.tier1 {
+  background: #ECFDF3;
+  color: #166534;
+}
+
+.free-pill.tier2 {
+  background: #EFF6FF;
+  color: #1E40AF;
+}
+
+.source-focus {
+  margin: 4px 0 0;
+  font-size: 0.83rem;
+  color: var(--ink-secondary);
+}
 
 .section-title {
   margin: 0;
@@ -1398,6 +1492,7 @@ mark.hl,
   .headlines-hero,
   .headlines-grid,
   .headlines-bottom-strip,
+  .sources-grid,
   .learn-columns,
   .takeaways-box,
   .suggestion-layout,

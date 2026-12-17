@@ -44,12 +44,12 @@ async function callGeminiJson(prompt, { temperature = 0.3, timeoutMs = 30000 } =
   }
 }
 
-export async function enrichCategoryWithAi({ categoryId, categoryLabel, candidates, profiles = [] }) {
+export async function enrichCategoryWithAi({ categoryId, categoryLabel, maxItems = 5, candidates, profiles = [] }) {
   if (!isAiConfigured() || !Array.isArray(candidates) || candidates.length === 0) {
     return null;
   }
 
-  const topCandidates = candidates.slice(0, 12).map((c, idx) => ({
+  const topCandidates = candidates.slice(0, 18).map((c, idx) => ({
     index: idx,
     title: c.title,
     source: c.source,
@@ -64,7 +64,7 @@ export async function enrichCategoryWithAi({ categoryId, categoryLabel, candidat
     : '';
 
   const prompt = `You are the editor of "The Daily Intelligence Desk", a neutral, grounded morning briefing for an Indian reader.
-Select the 3 most significant, non-duplicate stories from the verified RSS candidates below for the category "${categoryLabel}".
+Select up to ${maxItems} most significant, diverse, non-duplicate stories from the verified RSS candidates below for the category "${categoryLabel}".
 ${maharashtraContext}
 STRICT GROUNDING RULES:
 1. NEVER invent facts, quotes, statistics, or URLs. Use ONLY information supported by the candidate items (or clearly labelled background context).
@@ -72,7 +72,7 @@ STRICT GROUNDING RULES:
 3. Preserve each selected item's exact "index" so we retain its verified source URL, imageUrl, and pubDate.
 4. Maintain strict political neutrality, especially for Maharashtra Politics.
 5. Distinguish confirmed facts from background context, analysis, and any unconfirmed/developing details.
-6. If fewer than 3 meaningful stories exist, select fewer rather than padding.
+6. Cover distinct sub-topics and multiple sources rather than repeating the same story. If fewer than ${maxItems} meaningful stories exist, select fewer rather than padding.
 
 CANDIDATES:
 ${JSON.stringify(topCandidates, null, 2)}

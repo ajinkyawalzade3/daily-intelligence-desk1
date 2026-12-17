@@ -1,9 +1,49 @@
 {
-  "lastSuccessfulUpdate": "2026-12-13T06:25:04.007Z",
+  "lastSuccessfulUpdate": "2026-12-17T09:36:20.390Z",
   "updateStatus": "ok",
-  "statusMessage": "Published 18 verified items and Day 2 lesson.",
-  "latestDate": "2026-12-13",
+  "statusMessage": "Published 32 verified items and Day 6 lesson.",
+  "latestDate": "2026-12-17",
   "editions": [
+    {
+      "date": "2026-12-17",
+      "displayDate": "17 December 2026",
+      "dayOfWeek": "Thursday",
+      "file": "editions/2026-12-17.html",
+      "headline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "learningCategory": "THEORIES_AND_CASE_STUDIES",
+      "learningTopic": "The Lindy Effect: Why Old Ideas Often Outlive Brand-New Disruptors",
+      "storyCount": 32
+    },
+    {
+      "date": "2026-12-16",
+      "displayDate": "16 December 2026",
+      "dayOfWeek": "Wednesday",
+      "file": "editions/2026-12-16.html",
+      "headline": "India inflation, record trade deficit keep RBI under pressure",
+      "learningCategory": "FINANCE",
+      "learningTopic": "Berkshire Hathaway's Secret Engine: How Insurance 'Float' Funds Compounding",
+      "storyCount": 18
+    },
+    {
+      "date": "2026-12-15",
+      "displayDate": "15 December 2026",
+      "dayOfWeek": "Tuesday",
+      "file": "editions/2026-12-15.html",
+      "headline": "India inflation, record trade deficit keep RBI under pressure",
+      "learningCategory": "THEORIES_AND_CASE_STUDIES",
+      "learningTopic": "The Tragedy of the Commons: Why Individual Rationality Can Ruin Shared Resources",
+      "storyCount": 18
+    },
+    {
+      "date": "2026-12-14",
+      "displayDate": "14 December 2026",
+      "dayOfWeek": "Monday",
+      "file": "editions/2026-12-14.html",
+      "headline": "Budget for 2027-28 may treat global shocks as new normal",
+      "learningCategory": "FINANCE",
+      "learningTopic": "How a DCF Valuation Actually Works (And Why One Tiny Number Changes Everything)",
+      "storyCount": 18
+    },
     {
       "date": "2026-12-13",
       "displayDate": "13 December 2026",

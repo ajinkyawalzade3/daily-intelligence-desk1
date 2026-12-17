@@ -1,4 +1,4 @@
-const CACHE_NAME = 'intel-desk-v2';
+const CACHE_NAME = 'intel-desk-v3';
 const CORE_ASSETS = [
   './',
   './index.html',

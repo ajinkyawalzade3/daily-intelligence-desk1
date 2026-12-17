@@ -16,6 +16,34 @@
       "category": "THEORIES_AND_CASE_STUDIES",
       "slug": "principal-agent-problem",
       "title": "The Principal–Agent Problem: Why Smart Organizations Make Dumb Decisions"
+    },
+    {
+      "date": "2026-12-14",
+      "dayNumber": 3,
+      "category": "FINANCE",
+      "slug": "discounted-cash-flow-valuation",
+      "title": "How a DCF Valuation Actually Works (And Why One Tiny Number Changes Everything)"
+    },
+    {
+      "date": "2026-12-15",
+      "dayNumber": 4,
+      "category": "THEORIES_AND_CASE_STUDIES",
+      "slug": "tragedy-of-the-commons",
+      "title": "The Tragedy of the Commons: Why Individual Rationality Can Ruin Shared Resources"
+    },
+    {
+      "date": "2026-12-16",
+      "dayNumber": 5,
+      "category": "FINANCE",
+      "slug": "berkshire-insurance-float",
+      "title": "Berkshire Hathaway's Secret Engine: How Insurance 'Float' Funds Compounding"
+    },
+    {
+      "date": "2026-12-17",
+      "dayNumber": 6,
+      "category": "THEORIES_AND_CASE_STUDIES",
+      "slug": "lindy-effect",
+      "title": "The Lindy Effect: Why Old Ideas Often Outlive Brand-New Disruptors"
     }
   ]
 }

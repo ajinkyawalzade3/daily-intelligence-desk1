@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { DATA_DIR, EDITIONS_DIR, ROOT_DIR } from './config.mjs';
+import { DATA_DIR, EDITIONS_DIR, ROOT_DIR, RSS_FEEDS } from './config.mjs';
 
 function escapeHtml(str = '') {
   return String(str)
@@ -188,6 +188,62 @@ function renderWhosWhoSection(whosWho) {
         `
           )
           .join('')}
+      </div>
+    </section>
+  `;
+}
+
+function renderSourcesSection() {
+  const SOURCE_GROUPS = [
+    { id: 'world', title: 'World & Geopolitics' },
+    { id: 'maharashtra', title: 'Maharashtra Politics & Civic Governance' },
+    { id: 'india', title: 'India — National, Economy & RBI' },
+    { id: 'sports', title: 'Sports' },
+    { id: 'entertainment', title: 'Movies & Entertainment' },
+    { id: 'other', title: 'Tech, Startups & Other Developments' }
+  ];
+
+  const totalCount = Object.values(RSS_FEEDS).reduce((n, list) => n + list.length, 0);
+
+  return `
+    <section class="desk-section tab-panel" id="sources">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Curated Free News Sources (${totalCount} Feeds)</h2>
+          <span class="section-kicker">Zero Subscription Required • Direct Official &amp; Publisher Pages</span>
+        </div>
+        <p style="color:var(--ink-secondary);max-width:74ch;margin:0 0 22px;">
+          Every morning at 6:00 AM IST, The Daily Intelligence Desk pulls fresh reporting from these free, reputable sources, removes duplicate stories across outlets and recent days, and surfaces the most important developments in one place.
+        </p>
+
+        <div class="sources-grid">
+          ${SOURCE_GROUPS.map((g) => {
+            const feeds = RSS_FEEDS[g.id] || [];
+            return `
+              <div class="source-group-card" data-cat="${escapeHtml(g.id)}">
+                <div class="source-group-head">
+                  <h3>${escapeHtml(g.title)}</h3>
+                  <span class="cat-badge cat-${escapeHtml(g.id)}">${feeds.length} Sources</span>
+                </div>
+                <ul class="source-list">
+                  ${feeds
+                    .map(
+                      (f) => `
+                    <li class="source-item">
+                      <div class="source-item-top">
+                        <a href="${escapeHtml(f.siteUrl || f.url)}" target="_blank" rel="noopener noreferrer" class="source-name-link">${escapeHtml(f.name)} ↗</a>
+                        <span class="free-pill ${f.tier === 1 ? 'tier1' : 'tier2'}">${escapeHtml(f.freeAccess || 'Free RSS')}</span>
+                      </div>
+                      <p class="source-focus">${escapeHtml(f.focus || 'Verified news feed')}</p>
+                    </li>
+                  `
+                    )
+                    .join('')}
+                </ul>
+              </div>
+            `;
+          }).join('')}
+        </div>
       </div>
     </section>
   `;
@@ -398,6 +454,7 @@ export function renderEditionHtml(edition, { whosWho, editionsMeta, basePrefix =
         <a class="nav-pill" href="#other" data-tab-target="other">Other</a>
         <a class="nav-pill nav-learn" href="#learn-today" data-tab-target="learn-today">Learn Today</a>
         <a class="nav-pill" href="#whos-who" data-tab-target="whos-who">Who's Who</a>
+        <a class="nav-pill" href="#sources" data-tab-target="sources">Free Sources</a>
         <a class="nav-pill" href="#all" data-tab-target="all">All Sections</a>
         <a class="nav-pill" href="#previous-editions" data-tab-target="previous-editions">Archive</a>
         <a class="nav-pill" href="#suggestion-box" data-tab-target="suggestion-box">Suggestions</a>
@@ -469,6 +526,8 @@ export function renderEditionHtml(edition, { whosWho, editionsMeta, basePrefix =
 
     ${renderWhosWhoSection(whosWho)}
 
+    ${renderSourcesSection()}
+
     <section class="desk-section tab-panel" id="previous-editions">
       <div class="container">
         <div class="section-header">
@@ -536,6 +595,7 @@ export function renderEditionHtml(edition, { whosWho, editionsMeta, basePrefix =
           <li><a href="${basePrefix}index.html">Latest Daily Briefing</a></li>
           <li><a href="${basePrefix}archive.html">Date-Based Archive</a></li>
           <li><a href="#whos-who" data-tab-target="whos-who">Who's Who (Maharashtra, India, World)</a></li>
+          <li><a href="#sources" data-tab-target="sources">Curated Free Sources</a></li>
           <li><a href="#learn-today" data-tab-target="learn-today">Learn Something New Today</a></li>
         </ul>
       </div>
