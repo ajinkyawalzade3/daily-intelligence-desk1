@@ -1,0 +1,924 @@
+{
+  "date": "2026-12-18",
+  "displayDate": "18 December 2026",
+  "dayOfWeek": "Friday",
+  "editionNumber": 7,
+  "readingMinutes": "10–15 min",
+  "introHeadline": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
+  "introMessage": "Automated morning intelligence briefing for 18 December 2026 compiled from verified RSS feeds.",
+  "highlights": [
+    {
+      "tag": "World",
+      "text": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened"
+    },
+    {
+      "tag": "Maharashtra Politics",
+      "text": "BEST employees to get 7th Pay Commission benefits within two months: Prasad Lad"
+    },
+    {
+      "tag": "India & Finance",
+      "text": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war"
+    },
+    {
+      "tag": "Sports",
+      "text": "Man City to face Everton, Liverpool land Palace in EFL Cup semis"
+    }
+  ],
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "kicker": "World",
+      "stories": [
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": true,
+          "headline": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
+          "keyPoints": [
+            "Package includes ban on Russian athletes at sporting events on EU soil and sanctions additional 115 entities and individuals Ukraine’s Zelen",
+            "Reported by The Guardian (World) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "Package includes ban on Russian athletes at sporting events on EU soil and sanctions additional 115 entities and individuals Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning. On his Telegram , he welcomed the “im",
+          "whatHappened": "Package includes ban on Russian athletes at sporting events on EU soil and sanctions additional 115 entities and individuals Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning. On his Telegram , he welcomed the “im",
+          "whyItMatters": "Selected from The Guardian (World) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Guardian (World)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 14:54:44 GMT",
+          "source": "The Guardian (World)",
+          "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+          "image": "https://i.guim.co.uk/img/media/812358bceb9c7d3da137ef9b770cdda82b48d45d/429_0_3601_2882/master/3601.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1e430c14e0b351a98d1fce7a3241fed6",
+          "imageCaption": "Image via The Guardian (World)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Guardian (World) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+          "keyPoints": [
+            "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+            "Reported by Al Jazeera (Fri, 18 Dec 2026)"
+          ],
+          "summary": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+          "whatHappened": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+          "whyItMatters": "Selected from Al Jazeera for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Al Jazeera",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 00:00:00 +0000",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+          "image": "",
+          "imageCaption": "",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Al Jazeera RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+          "keyPoints": [
+            "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese ",
+            "Reported by The Guardian (World) (Wed, 16 Dec 2026)"
+          ],
+          "summary": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria. T",
+          "whatHappened": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria. T",
+          "whyItMatters": "Selected from The Guardian (World) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Guardian (World)",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 20:19:39 GMT",
+          "source": "The Guardian (World)",
+          "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+          "image": "https://i.guim.co.uk/img/media/186a6d99225e05ef302212335d6f963b5290187c/150_0_5144_4115/master/5144.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a4558526fb536b89f1b2de6bbbaeb29e",
+          "imageCaption": "Image via The Guardian (World)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Guardian (World) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "Tensions between Milei and Lula cast a shadow over the unity of Mercosur",
+          "keyPoints": [
+            "At the Mercosur summit, Brazilian President Lula took an indirect swipe at Argentina, saying that members pursuing separate trade deals ‘vio",
+            "Reported by The Hindu (International) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "At the Mercosur summit, Brazilian President Lula took an indirect swipe at Argentina, saying that members pursuing separate trade deals ‘violate the spirit of Mercosur’; with a Brazil-U.S. trade deal elusive and Argentina urging other members to sign direct pa",
+          "whatHappened": "At the Mercosur summit, Brazilian President Lula took an indirect swipe at Argentina, saying that members pursuing separate trade deals ‘violate the spirit of Mercosur’; with a Brazil-U.S. trade deal elusive and Argentina urging other members to sign direct pa",
+          "whyItMatters": "Selected from The Hindu (International) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (International)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 23:36:38 +0530",
+          "source": "The Hindu (International)",
+          "url": "https://www.thehindu.com/news/international/tensions-between-milei-and-lula-cast-a-shadow-over-the-unity-of-mercosur/article71827273.ece",
+          "image": "https://th-i.thgim.com/public/incoming/g6sjmo/article71828336.ece/alternates/LANDSCAPE_1200/2026-12-16T001601Z_1940544566_RC2N8PAQ2F3L_RTRMADP_3_G20-SUMMIT.JPG",
+          "imageCaption": "Image via The Hindu (International)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (International) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "China, U.S. will work to extend trade truce: Chinese Ministry",
+          "keyPoints": [
+            "U.S.",
+            "Reported by The Hindu (International) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "U.S. President Donald Trump said he and Chinese President Xi Jinping discussed trade when they ‌met in Miami earlier this week, but gave no details about ‌the trade truce",
+          "whatHappened": "U.S. President Donald Trump said he and Chinese President Xi Jinping discussed trade when they ‌met in Miami earlier this week, but gave no details about ‌the trade truce",
+          "whyItMatters": "Selected from The Hindu (International) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (International)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 16:26:04 +0530",
+          "source": "The Hindu (International)",
+          "url": "https://www.thehindu.com/news/international/china-us-will-work-to-extend-trade-truce-chinese-ministry/article71826772.ece",
+          "image": "https://th-i.thgim.com/public/incoming/vrp3ag/article71826804.ece/alternates/LANDSCAPE_1200/iStock-1074533992.jpg",
+          "imageCaption": "Image via The Hindu (International)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (International) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+          "keyPoints": [
+            "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti.",
+            "Reported by NPR World (Wed, 16 Dec 2026)"
+          ],
+          "summary": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
+          "whatHappened": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
+          "whyItMatters": "Selected from NPR World for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "NPR World",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 07:21:39 -0500",
+          "source": "NPR World",
+          "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+          "image": "",
+          "imageCaption": "",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from NPR World RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "maharashtra",
+      "title": "Maharashtra Politics",
+      "kicker": "Maharashtra Politics",
+      "stories": [
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": true,
+          "headline": "BEST employees to get 7th Pay Commission benefits within two months: Prasad Lad",
+          "keyPoints": [
+            "The announcement follows a meeting chaired by Chief Minister Devendra Fadnavis and Deputy Chief Minister Eknath Shinde.",
+            "Key figure: Devendra Fadnavis (Chief Minister of Maharashtra)"
+          ],
+          "summary": "The announcement follows a meeting chaired by Chief Minister Devendra Fadnavis and Deputy Chief Minister Eknath Shinde. The long-pending demand has been pursued by BEST workers' unions for several years",
+          "whatHappened": "The announcement follows a meeting chaired by Chief Minister Devendra Fadnavis and Deputy Chief Minister Eknath Shinde. The long-pending demand has been pursued by BEST workers' unions for several years",
+          "whyItMatters": "Selected from Mid-Day (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Devendra Fadnavis (Chief Minister of Maharashtra, Bharatiya Janata Party (BJP) — Mahayuti Alliance): Steering the 2026 Nagpur Winter Session, defending the ratification of the Constitution (132nd Amendment) & Delimitation Bill, and overseeing state responses to rural water distress and urban infrastructure. Eknath Shinde (Deputy Chief Minister of Maharashtra, Shiv Sena — Mahayuti Alliance): Co-leads the ruling coalition's urban development and regional infrastructure agenda while coordinating Shiv Sena legislators during the Nagpur Winter Session.",
+          "peopleOrgs": "Devendra Fadnavis (Chief Minister of Maharashtra), Eknath Shinde (Deputy Chief Minister of Maharashtra)",
+          "eventDate": "2026-12-17T19:06",
+          "publishedAt": "2026-12-17T19:06:13",
+          "source": "Mid-Day (Mumbai)",
+          "url": "https://www.mid-day.com/mumbai/mumbai-news/article/mumbai-best-employees-to-get-7th-pay-commission-benefits-within-two-months-says-mlc-prasad-lad-23664472",
+          "image": "https://images.mid-day.com/images/images/2026/dec/CM-BEST_1797514387341_d.jpg",
+          "imageCaption": "Image via Mid-Day (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Mid-Day (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "Rohit Pawar continues Nagpur protest, seeks drought relief for farmers",
+          "keyPoints": [
+            "Pawar began the protest on Wednesday evening and stayed overnight on the steps of the Maharashtra Legislature, seeking an increase in financ",
+            "Key figure: Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President)"
+          ],
+          "summary": "Pawar began the protest on Wednesday evening and stayed overnight on the steps of the Maharashtra Legislature, seeking an increase in financial assistance for drought-hit farmers and concrete decisions on his charter of demands before the conclusion of the Ass",
+          "whatHappened": "Pawar began the protest on Wednesday evening and stayed overnight on the steps of the Maharashtra Legislature, seeking an increase in financial assistance for drought-hit farmers and concrete decisions on his charter of demands before the conclusion of the Ass",
+          "whyItMatters": "Selected from Mid-Day (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President, Nationalist Congress Party (NCP) — Mahayuti Alliance): Leading her first Winter Session as Deputy Chief Minister; she moved Maharashtra's legislative resolution ratifying Parliament's Delimitation Bill while urging NCP legislators to prioritize drought relief. Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed), NCP (Sharadchandra Pawar) — MVA Opposition): Led the 'Nyay Hakk Tractor Morcha' toward Nagpur's Vidhan Bhavan demanding farm loan waivers and drought aid, pausing the march only after securing formal talks with a Monday deadline. Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament, NCP (Sharadchandra Pawar) — Maha Vikas Aghadi (MVA)): His party's parliamentary support for the Delimitation Bill sparked sharp friction with MVA partners Congress and Shiv Sena (UBT) at the start of the Nagpur session.",
+          "peopleOrgs": "Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President), Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed)), Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament)",
+          "eventDate": "2026-12-17T12:10",
+          "publishedAt": "2026-12-17T12:10:37",
+          "source": "Mid-Day (Mumbai)",
+          "url": "https://www.mid-day.com/mumbai/mumbai-news/article/rohit-pawars-protest-at-vidhan-bhavan-in-nagpur-enters-day-2-says-11-of-14-demands-remain-pending-23664421",
+          "image": "https://images.mid-day.com/images/images/2026/dec/RohitPawarXFarmersProtest_1797489476105_d.jpg",
+          "imageCaption": "Image via Mid-Day (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Mid-Day (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "Post delimitation, Nagpur Vidhan Bhavan to get ₹1,003-crore makeover",
+          "keyPoints": [
+            "The expansion is being planned in anticipation of the proposed increase in the number of assembly seats from the present 288 to 432 followin",
+            "Reported by Hindustan Times (Mumbai) (Wed, 16 Dec 2026)"
+          ],
+          "summary": "The expansion is being planned in anticipation of the proposed increase in the number of assembly seats from the present 288 to 432 following delimitation. The new assembly hall will accommodate 432 legislators, while the Legislative Council hall will have a s",
+          "whatHappened": "The expansion is being planned in anticipation of the proposed increase in the number of assembly seats from the present 288 to 432 following delimitation. The new assembly hall will accommodate 432 legislators, while the Legislative Council hall will have a s",
+          "whyItMatters": "Selected from Hindustan Times (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Hindustan Times (Mumbai)",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 07:51:10 +0530",
+          "source": "Hindustan Times (Mumbai)",
+          "url": "https://www.hindustantimes.com/cities/mumbai-news/post-delimitation-nagpur-vidhan-bhavan-to-get-1-003-crore-makeover-101797362070018.html",
+          "image": "https://www.hindustantimes.com/ht-img/img/2026/12/15/1600x900/logo/-p-Post-delimitation--Nagpur-Vidhan-Bhavan-to-get-_1797362066189_wDDO.jpg",
+          "imageCaption": "Image via Hindustan Times (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Hindustan Times (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "SC sets aside BMC order blacklisting 4 citizens demanding information under RTI",
+          "keyPoints": [
+            "NEW DELHI/MUMBAI: The Supreme Court on Tuesday set aside an order passed by the BMC in October 2021, which declared four Mumbai residents as",
+            "Reported by Hindustan Times (Mumbai) (Wed, 16 Dec 2026)"
+          ],
+          "summary": "NEW DELHI/MUMBAI: The Supreme Court on Tuesday set aside an order passed by the BMC in October 2021, which declared four Mumbai residents as “personas non grata” for repeatedly raising complaints on civic issues and against municipal officials",
+          "whatHappened": "NEW DELHI/MUMBAI: The Supreme Court on Tuesday set aside an order passed by the BMC in October 2021, which declared four Mumbai residents as “personas non grata” for repeatedly raising complaints on civic issues and against municipal officials",
+          "whyItMatters": "Selected from Hindustan Times (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Hindustan Times (Mumbai)",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 07:38:40 +0530",
+          "source": "Hindustan Times (Mumbai)",
+          "url": "https://www.hindustantimes.com/cities/mumbai-news/sc-sets-aside-bmc-order-blacklisting-4-citizens-demanding-information-under-rti-101797359009028.html",
+          "image": "https://www.hindustantimes.com/ht-img/img/2026/12/15/1600x900/logo/-p-SC-sets-aside-BMC-order-blacklisting-4-citizens_1797359005651_fB2A.jpg",
+          "imageCaption": "Image via Hindustan Times (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Hindustan Times (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "‘Betrayed’ over Delimitation Bill, Maharashtra Congress weighs split with Team Pawar",
+          "keyPoints": [
+            "‘Betrayed’ over Delimitation Bill, Maharashtra Congress weighs split with Team Pawar.",
+            "Key figure: Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President)"
+          ],
+          "summary": "‘Betrayed’ over Delimitation Bill, Maharashtra Congress weighs split with Team Pawar. Reported by The Indian Express (Mumbai). Open the verified source link for complete reporting.",
+          "whatHappened": "‘Betrayed’ over Delimitation Bill, Maharashtra Congress weighs split with Team Pawar. Reported by The Indian Express (Mumbai). Open the verified source link for complete reporting.",
+          "whyItMatters": "Selected from The Indian Express (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President, Nationalist Congress Party (NCP) — Mahayuti Alliance): Leading her first Winter Session as Deputy Chief Minister; she moved Maharashtra's legislative resolution ratifying Parliament's Delimitation Bill while urging NCP legislators to prioritize drought relief. Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed), NCP (Sharadchandra Pawar) — MVA Opposition): Led the 'Nyay Hakk Tractor Morcha' toward Nagpur's Vidhan Bhavan demanding farm loan waivers and drought aid, pausing the march only after securing formal talks with a Monday deadline. Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament, NCP (Sharadchandra Pawar) — Maha Vikas Aghadi (MVA)): His party's parliamentary support for the Delimitation Bill sparked sharp friction with MVA partners Congress and Shiv Sena (UBT) at the start of the Nagpur session.",
+          "peopleOrgs": "Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President), Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed)), Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 11:14:06 +0000",
+          "source": "The Indian Express (Mumbai)",
+          "url": "https://indianexpress.com/article/cities/mumbai/delimitation-bill-congress-committee-ncp-sp-future-maha-vikas-aghadi-11010041/",
+          "image": "https://images.indianexpress.com/2026/12/Sharad.jpg",
+          "imageCaption": "Image via The Indian Express (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Indian Express (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "Balaji Telefilms firing: Fadnavis flags overseas criminal networks, Opposition questions Mumbai’s safety",
+          "keyPoints": [
+            "Opposition demands a full-time Home Minister amid growing security concerns in Bollywood and fears about the resurgence of organised crime; ",
+            "Key figure: Devendra Fadnavis (Chief Minister of Maharashtra)"
+          ],
+          "summary": "Opposition demands a full-time Home Minister amid growing security concerns in Bollywood and fears about the resurgence of organised crime; individual claiming links to Lawrence Bishnoi gang claims responsibility for attack",
+          "whatHappened": "Opposition demands a full-time Home Minister amid growing security concerns in Bollywood and fears about the resurgence of organised crime; individual claiming links to Lawrence Bishnoi gang claims responsibility for attack",
+          "whyItMatters": "Selected from The Hindu (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Devendra Fadnavis (Chief Minister of Maharashtra, Bharatiya Janata Party (BJP) — Mahayuti Alliance): Steering the 2026 Nagpur Winter Session, defending the ratification of the Constitution (132nd Amendment) & Delimitation Bill, and overseeing state responses to rural water distress and urban infrastructure.",
+          "peopleOrgs": "Devendra Fadnavis (Chief Minister of Maharashtra)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 15:20:54 +0530",
+          "source": "The Hindu (Mumbai)",
+          "url": "https://www.thehindu.com/news/cities/mumbai/balaji-telefilms-firing-fadnavis-flags-overseas-criminal-networks-opposition-questions-mumbais-safety/article71822782.ece",
+          "image": "https://th-i.thgim.com/public/incoming/wb2tka/article71824338.ece/alternates/LANDSCAPE_1200/20261211347L.jpg",
+          "imageCaption": "Image via The Hindu (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India & Finance",
+      "kicker": "India & Finance",
+      "stories": [
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India & Finance",
+          "featured": true,
+          "headline": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
+          "keyPoints": [
+            "ECB raised rates to 2.75% as energy costs sustained inflation after Iran's war began.",
+            "Reported by Economic Times (Markets) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "ECB raised rates to 2.75% as energy costs sustained inflation after Iran's war began. Christine Lagarde said future decisions would depend on data, leaving another increase possible but uncertain. Eurozone activity was slowing, while November inflation reached",
+          "whatHappened": "ECB raised rates to 2.75% as energy costs sustained inflation after Iran's war began. Christine Lagarde said future decisions would depend on data, leaving another increase possible but uncertain. Eurozone activity was slowing, while November inflation reached",
+          "whyItMatters": "Selected from Economic Times (Markets) for today's India & Finance briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Economic Times (Markets)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 21:18:47 +0530",
+          "source": "Economic Times (Markets)",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-intensified-by-iran-war/articleshow/136827082.cms",
+          "image": "https://img.etimg.com/photo/msid-136827082,imgsize-75108.cms",
+          "imageCaption": "Image via Economic Times (Markets)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Economic Times (Markets) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India & Finance",
+          "featured": false,
+          "headline": "India seals 3 trade deals in 6 days, links 30 nations accounting for 50% of global GDP: Piyush Goyal",
+          "keyPoints": [
+            "India concluded pacts with Canada, America and the European Union within six days, Goyal said.",
+            "Reported by Economic Times (Economy) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "India concluded pacts with Canada, America and the European Union within six days, Goyal said. The agreements covered 30 countries, nearly 2.5 billion people, and half of global GDP combined. Canada talks were substantially completed December 12, followed by a",
+          "whatHappened": "India concluded pacts with Canada, America and the European Union within six days, Goyal said. The agreements covered 30 countries, nearly 2.5 billion people, and half of global GDP combined. Canada talks were substantially completed December 12, followed by a",
+          "whyItMatters": "Selected from Economic Times (Economy) for today's India & Finance briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Economic Times (Economy)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 07:19:45 +0530",
+          "source": "Economic Times (Economy)",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-seals-3-trade-deals-in-6-days-links-30-nations-accounting-for-50-of-global-gdp-piyush-goyal/articleshow/136806637.cms",
+          "image": "https://img.etimg.com/photo/msid-136806637,imgsize-116370.cms",
+          "imageCaption": "Image via Economic Times (Economy)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Economic Times (Economy) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India & Finance",
+          "featured": false,
+          "headline": "Govt urges CII to send trade delegations abroad to tap FTA opportunities",
+          "keyPoints": [
+            "After a flurry of trade deal finalisations over the last few days, a senior government official on Thursday urged industry bodies like CII t",
+            "Reported by Business Standard (Policy) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "After a flurry of trade deal finalisations over the last few days, a senior government official on Thursday urged industry bodies like CII to send delegations to as many countries to convert the pacts into business activity for Indian exporters. Amardeep Bhati",
+          "whatHappened": "After a flurry of trade deal finalisations over the last few days, a senior government official on Thursday urged industry bodies like CII to send delegations to as many countries to convert the pacts into business activity for Indian exporters. Amardeep Bhati",
+          "whyItMatters": "Selected from Business Standard (Policy) for today's India & Finance briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Business Standard (Policy)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 20:08:48 +0530",
+          "source": "Business Standard (Policy)",
+          "url": "https://www.business-standard.com/economy/news/govt-urges-cii-to-send-trade-delegations-abroad-to-tap-fta-opportunities-126121701148_1.html",
+          "image": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261217/full-126121701148.jpg",
+          "imageCaption": "Image via Business Standard (Policy)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Business Standard (Policy) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India & Finance",
+          "featured": false,
+          "headline": "Bank of England keeps main interest rate at 4% after a sharp retreat in energy prices",
+          "keyPoints": [
+            "The Bank of England held its benchmark interest rate at 4%, surprising economists who expected another hike.",
+            "Reported by Economic Times (Markets) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "The Bank of England held its benchmark interest rate at 4%, surprising economists who expected another hike. Easing energy prices have reduced inflation concerns amid geopolitical tensions.",
+          "whatHappened": "The Bank of England held its benchmark interest rate at 4%, surprising economists who expected another hike. Easing energy prices have reduced inflation concerns amid geopolitical tensions.",
+          "whyItMatters": "Selected from Economic Times (Markets) for today's India & Finance briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Economic Times (Markets)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 17:47:53 +0530",
+          "source": "Economic Times (Markets)",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-keeps-main-interest-rate-at-4-after-a-sharp-retreat-in-energy-prices/articleshow/136821212.cms",
+          "image": "https://img.etimg.com/photo/msid-136821212,imgsize-3417173.cms",
+          "imageCaption": "Image via Economic Times (Markets)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Economic Times (Markets) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India & Finance",
+          "featured": false,
+          "headline": "India-US pact to open up export, investment opportunities: Deloitte",
+          "keyPoints": [
+            "The India-US interim trade agreement will boost India's exports, manufacturing and investment across key sectors while strengthening its pos",
+            "Reported by Business Standard (Policy) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "The India-US interim trade agreement will boost India's exports, manufacturing and investment across key sectors while strengthening its position as a global sourcing destination, according to consultancy firm Deloitte. It also said opportunities will arise fr",
+          "whatHappened": "The India-US interim trade agreement will boost India's exports, manufacturing and investment across key sectors while strengthening its position as a global sourcing destination, according to consultancy firm Deloitte. It also said opportunities will arise fr",
+          "whyItMatters": "Selected from Business Standard (Policy) for today's India & Finance briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Business Standard (Policy)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 17:22:23 +0530",
+          "source": "Business Standard (Policy)",
+          "url": "https://www.business-standard.com/economy/news/india-us-pact-to-open-up-export-investment-opportunities-deloitte-126121700858_1.html",
+          "image": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261217/full-126121700858.jpg",
+          "imageCaption": "Image via Business Standard (Policy)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Business Standard (Policy) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India & Finance",
+          "featured": false,
+          "headline": "Jaishankar calls US-India trade deal 'momentous,' highlights safeguards for sensitive sectors",
+          "keyPoints": [
+            "India and the United States concluded interim trade negotiations in Miami, advancing bilateral economic relations.",
+            "Reported by Economic Times (Economy) (Tue, 15 Dec 2026)"
+          ],
+          "summary": "India and the United States concluded interim trade negotiations in Miami, advancing bilateral economic relations. Jaishankar said the agreement would expand exports, support farmers, create jobs, and protect sensitive sectors. US officials said procedures wou",
+          "whatHappened": "India and the United States concluded interim trade negotiations in Miami, advancing bilateral economic relations. Jaishankar said the agreement would expand exports, support farmers, create jobs, and protect sensitive sectors. US officials said procedures wou",
+          "whyItMatters": "Selected from Economic Times (Economy) for today's India & Finance briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Economic Times (Economy)",
+          "eventDate": "Tue, 15 Dec 2026",
+          "publishedAt": "Tue, 15 Dec 2026 07:04:40 +0530",
+          "source": "Economic Times (Economy)",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/jaishankar-calls-us-india-trade-deal-momentous-highlights-safeguards-for-sensitive-sectors/articleshow/136743910.cms",
+          "image": "https://img.etimg.com/photo/msid-136743910,imgsize-96728.cms",
+          "imageCaption": "Image via Economic Times (Economy)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Economic Times (Economy) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "title": "Sports",
+      "kicker": "Sports",
+      "stories": [
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": true,
+          "headline": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+          "keyPoints": [
+            "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+            "Reported by BBC Sport (Thu, 17 Dec 2026)"
+          ],
+          "summary": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+          "whatHappened": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+          "whyItMatters": "Selected from BBC Sport for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "BBC Sport",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 22:30:26 GMT",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72ad/live/7f70b710-fa5a-11f1-8842-a7f17367fb32.jpg",
+          "imageCaption": "Image via BBC Sport",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from BBC Sport RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": false,
+          "headline": "Aditya Birla Group-Led Consortium Completes Acquisition Of RCB; Aryaman Birla Named Chairman",
+          "keyPoints": [
+            "The acquisition includes RCB's men's team in the Indian Premier League (IPL) and its women's team in the Women's Premier League (WPL).",
+            "Reported by NDTV Sports (Fri, 18 Dec 2026)"
+          ],
+          "summary": "The acquisition includes RCB's men's team in the Indian Premier League (IPL) and its women's team in the Women's Premier League (WPL).",
+          "whatHappened": "The acquisition includes RCB's men's team in the Indian Premier League (IPL) and its women's team in the Women's Premier League (WPL).",
+          "whyItMatters": "Selected from NDTV Sports for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "NDTV Sports",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 00:04:34 +0530",
+          "source": "NDTV Sports",
+          "url": "https://sports.ndtv.com/ipl-2027/aditya-birla-group-led-consortium-completes-acquisition-of-rcb-aryaman-birla-named-chairman-12480112#publisher=newsstand",
+          "image": "https://c.ndtvimg.com/2026-12/1shvq6c14_rcb-afp_625x300_17_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+          "imageCaption": "Image via NDTV Sports",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from NDTV Sports RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": false,
+          "headline": "Russo scores hat-trick as Arsenal thrash Inter",
+          "keyPoints": [
+            "Alessia Russo scores a hat-trick as Arsenal thrash Inter Milan in Italy - but they still have to settle for a place in the Women's Champions",
+            "Reported by BBC Sport (Thu, 17 Dec 2026)"
+          ],
+          "summary": "Alessia Russo scores a hat-trick as Arsenal thrash Inter Milan in Italy - but they still have to settle for a place in the Women's Champions League knockout play-offs.",
+          "whatHappened": "Alessia Russo scores a hat-trick as Arsenal thrash Inter Milan in Italy - but they still have to settle for a place in the Women's Champions League knockout play-offs.",
+          "whyItMatters": "Selected from BBC Sport for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "BBC Sport",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 11:53:02 GMT",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a7c/live/f082dbf0-fa0e-11f1-857b-116d6e26972c.jpg",
+          "imageCaption": "Image via BBC Sport",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from BBC Sport RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": false,
+          "headline": "Packed Test calendar a concern but IPL remains on Cummins' agenda",
+          "keyPoints": [
+            "Pat Cummins is aware that Australia have a crowded schedule of Test cricket, but said \"the plan\" was to be ready for the IPL, where he repre",
+            "Reported by ESPNcricinfo (Sun, 13 Dec 2026)"
+          ],
+          "summary": "Pat Cummins is aware that Australia have a crowded schedule of Test cricket, but said \"the plan\" was to be ready for the IPL, where he represents Sunrisers Hyderabad",
+          "whatHappened": "Pat Cummins is aware that Australia have a crowded schedule of Test cricket, but said \"the plan\" was to be ready for the IPL, where he represents Sunrisers Hyderabad",
+          "whyItMatters": "Selected from ESPNcricinfo for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "ESPNcricinfo",
+          "eventDate": "Sun, 13 Dec 2026",
+          "publishedAt": "Sun, 13 Dec 2026 15:18:07 GMT",
+          "source": "ESPNcricinfo",
+          "url": "https://www.cricinfo.com/ci/content/story/1566827.html?ex_cid=OTC-RSS",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/417500/417526.jpg",
+          "imageCaption": "Image via ESPNcricinfo",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from ESPNcricinfo RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": false,
+          "headline": "Mandhana: Would be fascinating to have a World Test Championship for women",
+          "keyPoints": [
+            "The India captain proposed a separate one-month period in the international calendar when women's Test cricket could be played with points o",
+            "Reported by ESPNcricinfo (Sun, 13 Dec 2026)"
+          ],
+          "summary": "The India captain proposed a separate one-month period in the international calendar when women's Test cricket could be played with points on the line",
+          "whatHappened": "The India captain proposed a separate one-month period in the international calendar when women's Test cricket could be played with points on the line",
+          "whyItMatters": "Selected from ESPNcricinfo for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "ESPNcricinfo",
+          "eventDate": "Sun, 13 Dec 2026",
+          "publishedAt": "Sun, 13 Dec 2026 07:10:28 GMT",
+          "source": "ESPNcricinfo",
+          "url": "https://www.cricinfo.com/ci/content/story/1566759.html?ex_cid=OTC-RSS",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426500/426514.jpg",
+          "imageCaption": "Image via ESPNcricinfo",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from ESPNcricinfo RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "entertainment",
+      "title": "Movies & Entertainment",
+      "kicker": "Movies & Entertainment",
+      "stories": [
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": true,
+          "headline": "Athimanoharam Trailer: Mohanlal Plays A Cop Whose Biggest Battle Is Proving His Innocence",
+          "keyPoints": [
+            "The film will release in theatres on December 24, just in time for Christmas",
+            "Reported by NDTV Movies (Thu, 17 Dec 2026)"
+          ],
+          "summary": "The film will release in theatres on December 24, just in time for Christmas",
+          "whatHappened": "The film will release in theatres on December 24, just in time for Christmas",
+          "whyItMatters": "Selected from NDTV Movies for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "NDTV Movies",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 21:11:38 +0530",
+          "source": "NDTV Movies",
+          "url": "https://www.ndtv.com/entertainment/athimanoharam-trailer-mohanlal-plays-a-cop-whose-biggest-battle-is-proving-his-innocence-12479450#publisher=newsstand",
+          "image": "https://c.ndtvimg.com/2026-12/u10ckmvhq_mohanlal_625x300_17_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+          "imageCaption": "Image via NDTV Movies",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from NDTV Movies RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": false,
+          "headline": "‘Avengers: Doomsday’ movie review: The death of cinema with thunderous applause",
+          "keyPoints": [
+            "This is anti-cinema in its most pernicious form, an industrialised assault on the very lifelines of artistic expression that have made 2026 ",
+            "Reported by The Hindu (Entertainment) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "This is anti-cinema in its most pernicious form, an industrialised assault on the very lifelines of artistic expression that have made 2026 such a remarkable year for the medium",
+          "whatHappened": "This is anti-cinema in its most pernicious form, an industrialised assault on the very lifelines of artistic expression that have made 2026 such a remarkable year for the medium",
+          "whyItMatters": "Selected from The Hindu (Entertainment) for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Entertainment)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 20:28:55 +0530",
+          "source": "The Hindu (Entertainment)",
+          "url": "https://www.thehindu.com/entertainment/movies/avengers-doomsday-movie-review-marvel-cinematic-universe-doctor-doom/article71827735.ece",
+          "image": "https://th-i.thgim.com/public/entertainment/movies/l7lxk7/article71827805.ece/alternates/LANDSCAPE_1200/HX5uXVJWwAEb-VL.jpg",
+          "imageCaption": "Image via The Hindu (Entertainment)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Entertainment) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": false,
+          "headline": "Ranveer Singh's Dhurandhar: The Revenge To Release In Japan In April 2027",
+          "keyPoints": [
+            "The announcement comes months after the first film, Dhurandhar, failed to make a mark at the Japanese box office",
+            "Reported by NDTV Movies (Thu, 17 Dec 2026)"
+          ],
+          "summary": "The announcement comes months after the first film, Dhurandhar, failed to make a mark at the Japanese box office",
+          "whatHappened": "The announcement comes months after the first film, Dhurandhar, failed to make a mark at the Japanese box office",
+          "whyItMatters": "Selected from NDTV Movies for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "NDTV Movies",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 19:18:35 +0530",
+          "source": "NDTV Movies",
+          "url": "https://www.ndtv.com/entertainment/ranveer-singhs-dhurandhar-the-revenge-to-release-in-japan-in-april-2027-12478887#publisher=newsstand",
+          "image": "https://c.ndtvimg.com/2026-12/xze1lr9ej_dhurandhar_625x300_17_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+          "imageCaption": "Image via NDTV Movies",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from NDTV Movies RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": false,
+          "headline": "‘Sulaimani’: Filmmaker Vinnie Ann Bose on her Oscar-qualified stop-motion short film about migration",
+          "keyPoints": [
+            "Sulaimani, a French-Malayalam film, follows two Keralam-born women, Alia and Neena, as they navigate life in France during Christmas, using ",
+            "Reported by The Hindu (Entertainment) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "Sulaimani, a French-Malayalam film, follows two Keralam-born women, Alia and Neena, as they navigate life in France during Christmas, using a Malayali restaurant setting in Paris to explore identity, belonging, and the choices that shape migration",
+          "whatHappened": "Sulaimani, a French-Malayalam film, follows two Keralam-born women, Alia and Neena, as they navigate life in France during Christmas, using a Malayali restaurant setting in Paris to explore identity, belonging, and the choices that shape migration",
+          "whyItMatters": "Selected from The Hindu (Entertainment) for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Entertainment)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 16:14:38 +0530",
+          "source": "The Hindu (Entertainment)",
+          "url": "https://www.thehindu.com/entertainment/movies/sulaimani-filmmaker-vinnie-ann-bose-on-her-oscar-qualified-stop-motion-short-film-about-migration/article71802738.ece",
+          "image": "https://th-i.thgim.com/public/incoming/qjxzuv/article71805244.ece/alternates/LANDSCAPE_1200/1.158.1_1.158.1.jpg",
+          "imageCaption": "Image via The Hindu (Entertainment)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Entertainment) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": "Other Interesting Developments",
+      "kicker": "Other Interesting Developments",
+      "stories": [
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": true,
+          "headline": "SpaceX developing in-house AI chip with Broadcom; Elon Musk denies report",
+          "keyPoints": [
+            "SpaceX is reportedly working with Broadcom on a chip, though Elon Musk rejected the report.",
+            "Reported by Economic Times (Tech) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "SpaceX is reportedly working with Broadcom on a chip, though Elon Musk rejected the report. The plan could involve production from 2028, while design work may not finish until 2029. The chip would serve data centres on Earth, and TSMC may fabricate it, not Ter",
+          "whatHappened": "SpaceX is reportedly working with Broadcom on a chip, though Elon Musk rejected the report. The plan could involve production from 2028, while design work may not finish until 2029. The chip would serve data centres on Earth, and TSMC may fabricate it, not Ter",
+          "whyItMatters": "Selected from Economic Times (Tech) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Economic Times (Tech)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 06:33:18 +0530",
+          "source": "Economic Times (Tech)",
+          "url": "https://economictimes.indiatimes.com/tech/technology/spacex-developing-in-house-ai-chip-with-broadcom-sources-say/articleshow/136812667.cms",
+          "image": "https://img.etimg.com/photo/msid-136812667,imgsize-74654.cms",
+          "imageCaption": "Image via Economic Times (Tech)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Economic Times (Tech) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": false,
+          "headline": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
+          "keyPoints": [
+            "A Russian software firm misused AI models and other products from Anthropic, OpenAI and Meta in a scheme to lure men from Africa, Asia and S",
+            "Reported by Economic Times (Tech) (Wed, 16 Dec 2026)"
+          ],
+          "summary": "A Russian software firm misused AI models and other products from Anthropic, OpenAI and Meta in a scheme to lure men from Africa, Asia and South America into fighting for Russia in Ukraine, the AI companies said on Tuesday.",
+          "whatHappened": "A Russian software firm misused AI models and other products from Anthropic, OpenAI and Meta in a scheme to lure men from Africa, Asia and South America into fighting for Russia in Ukraine, the AI companies said on Tuesday.",
+          "whyItMatters": "Selected from Economic Times (Tech) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Economic Times (Tech)",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 08:22:48 +0530",
+          "source": "Economic Times (Tech)",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say/articleshow/136776188.cms",
+          "image": "https://img.etimg.com/photo/msid-136776188,imgsize-2715241.cms",
+          "imageCaption": "Image via Economic Times (Tech)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Economic Times (Tech) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": false,
+          "headline": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
+          "keyPoints": [
+            "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-gene",
+            "Reported by The Guardian (Tech) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age great Clark Gable is to feature in a 20-episode “microdrama”, after his son licen",
+          "whatHappened": "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age great Clark Gable is to feature in a 20-episode “microdrama”, after his son licen",
+          "whyItMatters": "Selected from The Guardian (Tech) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Guardian (Tech)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 12:02:40 GMT",
+          "source": "The Guardian (Tech)",
+          "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+          "image": "https://i.guim.co.uk/img/media/0f7c2d87cbf87a6a93e0804f1505fae71344eabc/0_655_3600_2877/master/3600.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=42aec50d8c3e0f42e28705e0f0b48031",
+          "imageCaption": "Image via The Guardian (Tech)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Guardian (Tech) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": false,
+          "headline": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+          "keyPoints": [
+            "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+            "Reported by BBC News (Technology) (Thu, 17 Dec 2026)"
+          ],
+          "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+          "whatHappened": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+          "whyItMatters": "Selected from BBC News (Technology) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "BBC News (Technology)",
+          "eventDate": "Thu, 17 Dec 2026",
+          "publishedAt": "Thu, 17 Dec 2026 03:28:01 GMT",
+          "source": "BBC News (Technology)",
+          "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
+          "imageCaption": "Image via BBC News (Technology)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from BBC News (Technology) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": false,
+          "headline": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
+          "keyPoints": [
+            "Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students Google has agreed to pa",
+            "Reported by The Guardian (Tech) (Wed, 16 Dec 2026)"
+          ],
+          "summary": "Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students Google has agreed to pay $1bn to settle claims brought by the US’s main trade regulator, which accused the company of violating laws protecting",
+          "whatHappened": "Company to allow schools to use a version of Google Search without Gemini after accusations it forced AI on students Google has agreed to pay $1bn to settle claims brought by the US’s main trade regulator, which accused the company of violating laws protecting",
+          "whyItMatters": "Selected from The Guardian (Tech) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Guardian (Tech)",
+          "eventDate": "Wed, 16 Dec 2026",
+          "publishedAt": "Wed, 16 Dec 2026 19:09:31 GMT",
+          "source": "The Guardian (Tech)",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+          "image": "https://i.guim.co.uk/img/media/a2822da8cc25563517dfe9429eba3429a8fd42f8/554_0_4990_3993/master/4990.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1fe5e2166d51fd41e14779aa17f05d8d",
+          "imageCaption": "Image via The Guardian (Tech)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Guardian (Tech) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    }
+  ],
+  "learningModule": {
+    "dayNumber": 7,
+    "category": "FINANCE",
+    "categoryLabel": "DAY 7 • FINANCE • 6 MIN READ",
+    "slug": "private-equity-lbo-mechanics",
+    "title": "How Private Equity Leveraged Buyouts (LBOs) Work—and Where They Break",
+    "hook": "Imagine buying a ₹100 crore house using ₹25 crore of your own money and a ₹75 crore mortgage, then making the tenant pay off the mortgage while you sell the house five years later. That is the core blueprint of Private Equity.",
+    "simpleExplanation": "A Leveraged Buyout (LBO) acquires a mature company mostly using borrowed debt rather than equity, places that debt onto the target company itself, and uses the company’s cash flows over 4–7 years to pay down the debt before selling or listing the business.",
+    "howItWorks": "PE returns come from three levers: (1) De-leveraging (using company cash flow to pay down debt, automatically growing the equity slice); (2) Operational EBITDA expansion (cutting costs or raising margins); and (3) Multiple expansion (selling at a higher valuation multiple than the entry price).",
+    "realWorldExample": "When interest rates were near 0%–2% in the 2010s, cheap buyout debt supercharged PE returns. When rates rise (like central bank tightening in 2022–2026), floating-rate debt interest eats cash flow—exposing over-leveraged deals that lacked genuine operational improvement.",
+    "whyRelevant": "Understanding LBO math helps you read corporate M&A headlines, debt restructurings, and IPO filings where PE sponsors exit portfolio companies.",
+    "visualCaption": "Debt paydown transfers enterprise value into the sponsor’s equity slice—if cash flows hold steady.",
+    "visualSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 680 300'><rect width='680' height='300' rx='14' fill='#FAF8F4'/><text x='340' y='34' text-anchor='middle' font-family='Georgia, serif' font-size='18' font-weight='700' fill='#131B26'>LBO VALUE BRIDGE: ENTRY VS. EXIT</text><rect x='90' y='80' width='160' height='110' fill='#9A3412'/><text x='170' y='140' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='#FFFFFF'>Debt: 70%</text><rect x='90' y='190' width='160' height='55' fill='#1E4D7B'/><text x='170' y='222' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='#FFFFFF'>PE Equity: 30%</text><text x='170' y='268' text-anchor='middle' font-family='monospace' font-size='12' fill='#3B4654'>YEAR 0 ENTRY</text><rect x='430' y='70' width='160' height='55' fill='#9A3412'/><text x='510' y='102' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='#FFFFFF'>Debt Paid Down</text><rect x='430' y='125' width='160' height='120' fill='#166534'/><text x='510' y='190' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='#FFFFFF'>Expanded Equity</text><text x='510' y='268' text-anchor='middle' font-family='monospace' font-size='12' fill='#3B4654'>YEAR 5 EXIT</text></svg>",
+    "takeaways": [
+      "LBOs magnify both gains and losses by funding acquisitions mostly with debt placed on the target.",
+      "Stable, predictable cash flow matters far more in an LBO than flashy top-line hype.",
+      "Higher interest rates squeeze debt-heavy buyout models and reward operational execution over financial engineering."
+    ],
+    "thoughtQuestion": "Why do private equity firms prefer boring businesses like waste collection or software maintenance over volatile fashion brands for LBOs?",
+    "date": "2026-12-18"
+  }
+}

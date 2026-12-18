@@ -1,7 +1,7 @@
 {
   "sequenceRule": "Alternate strictly between FINANCE and THEORIES_AND_CASE_STUDIES across consecutive editions without restarting on calendar changes.",
-  "lastCategory": "THEORIES_AND_CASE_STUDIES",
-  "nextCategory": "FINANCE",
+  "lastCategory": "FINANCE",
+  "nextCategory": "THEORIES_AND_CASE_STUDIES",
   "coveredTopics": [
     {
       "date": "2026-12-10",
@@ -44,6 +44,13 @@
       "category": "THEORIES_AND_CASE_STUDIES",
       "slug": "lindy-effect",
       "title": "The Lindy Effect: Why Old Ideas Often Outlive Brand-New Disruptors"
+    },
+    {
+      "date": "2026-12-18",
+      "dayNumber": 7,
+      "category": "FINANCE",
+      "slug": "private-equity-lbo-mechanics",
+      "title": "How Private Equity Leveraged Buyouts (LBOs) Work—and Where They Break"
     }
   ]
 }

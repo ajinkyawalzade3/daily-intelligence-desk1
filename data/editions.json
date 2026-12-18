@@ -1,9 +1,19 @@
 {
-  "lastSuccessfulUpdate": "2026-12-17T09:36:20.390Z",
+  "lastSuccessfulUpdate": "2026-12-18T01:31:53.432Z",
   "updateStatus": "ok",
-  "statusMessage": "Published 32 verified items and Day 6 lesson.",
-  "latestDate": "2026-12-17",
+  "statusMessage": "Published 32 verified items and Day 7 lesson.",
+  "latestDate": "2026-12-18",
   "editions": [
+    {
+      "date": "2026-12-18",
+      "displayDate": "18 December 2026",
+      "dayOfWeek": "Friday",
+      "file": "editions/2026-12-18.html",
+      "headline": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
+      "learningCategory": "FINANCE",
+      "learningTopic": "How Private Equity Leveraged Buyouts (LBOs) Work—and Where They Break",
+      "storyCount": 32
+    },
     {
       "date": "2026-12-17",
       "displayDate": "17 December 2026",
