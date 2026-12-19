@@ -1,7 +1,7 @@
 {
   "sequenceRule": "Alternate strictly between FINANCE and THEORIES_AND_CASE_STUDIES across consecutive editions without restarting on calendar changes.",
-  "lastCategory": "FINANCE",
-  "nextCategory": "THEORIES_AND_CASE_STUDIES",
+  "lastCategory": "THEORIES_AND_CASE_STUDIES",
+  "nextCategory": "FINANCE",
   "coveredTopics": [
     {
       "date": "2026-12-10",
@@ -51,6 +51,13 @@
       "category": "FINANCE",
       "slug": "private-equity-lbo-mechanics",
       "title": "How Private Equity Leveraged Buyouts (LBOs) Work—and Where They Break"
+    },
+    {
+      "date": "2026-12-19",
+      "dayNumber": 8,
+      "category": "THEORIES_AND_CASE_STUDIES",
+      "slug": "prisoners-dilemma-nash-equilibrium",
+      "title": "The Prisoner's Dilemma & Nash Equilibrium: Why Competitors Get Stuck in Price Wars"
     }
   ]
 }

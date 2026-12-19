@@ -1,9 +1,19 @@
 {
-  "lastSuccessfulUpdate": "2026-12-18T01:31:53.432Z",
+  "lastSuccessfulUpdate": "2026-12-19T01:30:32.831Z",
   "updateStatus": "ok",
-  "statusMessage": "Published 32 verified items and Day 7 lesson.",
-  "latestDate": "2026-12-18",
+  "statusMessage": "Published 32 verified items and Day 8 lesson.",
+  "latestDate": "2026-12-19",
   "editions": [
+    {
+      "date": "2026-12-19",
+      "displayDate": "19 December 2026",
+      "dayOfWeek": "Saturday",
+      "file": "editions/2026-12-19.html",
+      "headline": "Two Indian companies, their three officials target of U.S. Iran-related sanctions",
+      "learningCategory": "THEORIES_AND_CASE_STUDIES",
+      "learningTopic": "The Prisoner's Dilemma & Nash Equilibrium: Why Competitors Get Stuck in Price Wars",
+      "storyCount": 32
+    },
     {
       "date": "2026-12-18",
       "displayDate": "18 December 2026",

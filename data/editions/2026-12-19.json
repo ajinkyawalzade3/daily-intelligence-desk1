@@ -1,0 +1,924 @@
+{
+  "date": "2026-12-19",
+  "displayDate": "19 December 2026",
+  "dayOfWeek": "Saturday",
+  "editionNumber": 8,
+  "readingMinutes": "10–15 min",
+  "introHeadline": "Two Indian companies, their three officials target of U.S. Iran-related sanctions",
+  "introMessage": "Automated morning intelligence briefing for 19 December 2026 compiled from verified RSS feeds.",
+  "highlights": [
+    {
+      "tag": "World",
+      "text": "Two Indian companies, their three officials target of U.S. Iran-related sanctions"
+    },
+    {
+      "tag": "Maharashtra Politics",
+      "text": "NCP MLAs urge Fadnavis to make Ajit Pawar plane crash probe report public"
+    },
+    {
+      "tag": "India & Finance",
+      "text": "India bonds end week flat as oil spike spooks bulls"
+    },
+    {
+      "tag": "Sports",
+      "text": "Baker looks forward to 'phenomenal' IPL learnings ahead of the 2027 Ashes"
+    }
+  ],
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "kicker": "World",
+      "stories": [
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": true,
+          "headline": "Two Indian companies, their three officials target of U.S. Iran-related sanctions",
+          "keyPoints": [
+            "U.S.",
+            "Reported by The Hindu (International) (Sat, 19 Dec 2026)"
+          ],
+          "summary": "U.S. sanctions Tuticorin-based Aacen Shipping Agencies and Mumbai-based customs broker U.M. Khona and Co. for facilitating Iranian petroleum product trade under Operation Economic Outcast",
+          "whatHappened": "U.S. sanctions Tuticorin-based Aacen Shipping Agencies and Mumbai-based customs broker U.M. Khona and Co. for facilitating Iranian petroleum product trade under Operation Economic Outcast",
+          "whyItMatters": "Selected from The Hindu (International) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (International)",
+          "eventDate": "Sat, 19 Dec 2026",
+          "publishedAt": "Sat, 19 Dec 2026 06:56:23 +0530",
+          "source": "The Hindu (International)",
+          "url": "https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece",
+          "image": "https://th-i.thgim.com/public/incoming/scw797/article70705887.ece/alternates/LANDSCAPE_1200/2026-03-04T201557Z_1941821930_RC20XJASPAZ7_RTRMADP_3_IRAN-CRISIS-OIL-PRICES.JPG",
+          "imageCaption": "Image via The Hindu (International)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (International) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "Modi speaks to new Israel PM, commits to strengthening bilateral ties",
+          "keyPoints": [
+            "Eisenkot thanked PM Modi for the deep friendship he has shown toward the State of Israel and for his support of Israel during the war, says ",
+            "Reported by The Hindu (International) (Fri, 18 Dec 2026)"
+          ],
+          "summary": "Eisenkot thanked PM Modi for the deep friendship he has shown toward the State of Israel and for his support of Israel during the war, says a post by the Israeli Prime Minister’s office",
+          "whatHappened": "Eisenkot thanked PM Modi for the deep friendship he has shown toward the State of Israel and for his support of Israel during the war, says a post by the Israeli Prime Minister’s office",
+          "whyItMatters": "Selected from The Hindu (International) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (International)",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 22:22:18 +0530",
+          "source": "The Hindu (International)",
+          "url": "https://www.thehindu.com/news/national/modi-new-israel-pm-talk-over-phone-both-reaffirm-further-strengthening-ties/article71831460.ece",
+          "image": "https://th-i.thgim.com/public/incoming/3qn94w/article71831514.ece/alternates/LANDSCAPE_1200/collage.png",
+          "imageCaption": "Image via The Hindu (International)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (International) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "keyPoints": [
+            "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+            "Reported by BBC News (World) (Fri, 18 Dec 2026)"
+          ],
+          "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+          "whatHappened": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+          "whyItMatters": "Selected from BBC News (World) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "BBC News (World)",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 21:45:15 GMT",
+          "source": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+          "imageCaption": "Image via BBC News (World)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from BBC News (World) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+          "keyPoints": [
+            "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual lead",
+            "Reported by The Guardian (World) (Fri, 18 Dec 2026)"
+          ],
+          "summary": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s costume designer cited ",
+          "whatHappened": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s costume designer cited ",
+          "whyItMatters": "Selected from The Guardian (World) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Guardian (World)",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 19:13:43 GMT",
+          "source": "The Guardian (World)",
+          "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+          "image": "https://i.guim.co.uk/img/media/95a2e76347b385597fbfdc7c540ecf7d4e26db32/250_0_2500_2000/master/2500.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f9e3951d8080211898452498b91332a6",
+          "imageCaption": "Image via The Guardian (World)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Guardian (World) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+          "keyPoints": [
+            "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestini",
+            "Reported by The Guardian (World) (Fri, 18 Dec 2026)"
+          ],
+          "summary": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossi",
+          "whatHappened": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossi",
+          "whyItMatters": "Selected from The Guardian (World) for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Guardian (World)",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 17:51:44 GMT",
+          "source": "The Guardian (World)",
+          "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+          "image": "https://i.guim.co.uk/img/media/3d2ba04e8939b8d3a999d183873abfa3f76368fd/0_33_985_788/master/985.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=00cf44733791b3f3fa0104b63bf03c8b",
+          "imageCaption": "Image via The Guardian (World)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Guardian (World) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "world-aHR0cHM6Ly",
+          "category": "world",
+          "categoryLabel": "World",
+          "featured": false,
+          "headline": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+          "keyPoints": [
+            "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
+            "Reported by Al Jazeera (Fri, 18 Dec 2026)"
+          ],
+          "summary": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
+          "whatHappened": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
+          "whyItMatters": "Selected from Al Jazeera for today's World briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Al Jazeera",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 20:06:01 +0000",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+          "image": "",
+          "imageCaption": "",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Al Jazeera RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "maharashtra",
+      "title": "Maharashtra Politics",
+      "kicker": "Maharashtra Politics",
+      "stories": [
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": true,
+          "headline": "NCP MLAs urge Fadnavis to make Ajit Pawar plane crash probe report public",
+          "keyPoints": [
+            "The NCP legislators submitted a memorandum to Fadnavis, asking for an update on the investigation and whether the agencies concerned had com",
+            "Key figure: Devendra Fadnavis (Chief Minister of Maharashtra)"
+          ],
+          "summary": "The NCP legislators submitted a memorandum to Fadnavis, asking for an update on the investigation and whether the agencies concerned had completed their probe and submitted a final report",
+          "whatHappened": "The NCP legislators submitted a memorandum to Fadnavis, asking for an update on the investigation and whether the agencies concerned had completed their probe and submitted a final report",
+          "whyItMatters": "Selected from Mid-Day (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Devendra Fadnavis (Chief Minister of Maharashtra, Bharatiya Janata Party (BJP) — Mahayuti Alliance): Steering the 2026 Nagpur Winter Session, defending the ratification of the Constitution (132nd Amendment) & Delimitation Bill, and overseeing state responses to rural water distress and urban infrastructure. Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President, Nationalist Congress Party (NCP) — Mahayuti Alliance): Leading her first Winter Session as Deputy Chief Minister; she moved Maharashtra's legislative resolution ratifying Parliament's Delimitation Bill while urging NCP legislators to prioritize drought relief. Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed), NCP (Sharadchandra Pawar) — MVA Opposition): Led the 'Nyay Hakk Tractor Morcha' toward Nagpur's Vidhan Bhavan demanding farm loan waivers and drought aid, pausing the march only after securing formal talks with a Monday deadline. Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament, NCP (Sharadchandra Pawar) — Maha Vikas Aghadi (MVA)): His party's parliamentary support for the Delimitation Bill sparked sharp friction with MVA partners Congress and Shiv Sena (UBT) at the start of the Nagpur session.",
+          "peopleOrgs": "Devendra Fadnavis (Chief Minister of Maharashtra), Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President), Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed)), Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament)",
+          "eventDate": "2026-12-18T16:23",
+          "publishedAt": "2026-12-18T16:23:15",
+          "source": "Mid-Day (Mumbai)",
+          "url": "https://www.mid-day.com/mumbai/mumbai-news/article/ncp-mlas-urge-maharashtra-cm-devendra-fadnavis-to-make-ajit-pawar-plane-crash-investigation-report-public-23664610",
+          "image": "https://images.mid-day.com/images/images/2026/dec/NCPMLACMLetter_1797584074366_d.jpg",
+          "imageCaption": "Image via Mid-Day (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Mid-Day (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "Maharashtra BJP, Shiv Sena criticise Rahul Gandhi over Sharad Pawar remarks",
+          "keyPoints": [
+            "State ministers Sanjay Shirsat and Ashish Shelar, along with BJP leader Ram Kadam, targeted Gandhi over his comments, while Congress leader ",
+            "Key figure: Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President)"
+          ],
+          "summary": "State ministers Sanjay Shirsat and Ashish Shelar, along with BJP leader Ram Kadam, targeted Gandhi over his comments, while Congress leader Hussain Dalwai questioned Pawar’s political position within the INDIA bloc over his stand on delimitation",
+          "whatHappened": "State ministers Sanjay Shirsat and Ashish Shelar, along with BJP leader Ram Kadam, targeted Gandhi over his comments, while Congress leader Hussain Dalwai questioned Pawar’s political position within the INDIA bloc over his stand on delimitation",
+          "whyItMatters": "Selected from Mid-Day (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President, Nationalist Congress Party (NCP) — Mahayuti Alliance): Leading her first Winter Session as Deputy Chief Minister; she moved Maharashtra's legislative resolution ratifying Parliament's Delimitation Bill while urging NCP legislators to prioritize drought relief. Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed), NCP (Sharadchandra Pawar) — MVA Opposition): Led the 'Nyay Hakk Tractor Morcha' toward Nagpur's Vidhan Bhavan demanding farm loan waivers and drought aid, pausing the march only after securing formal talks with a Monday deadline. Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament, NCP (Sharadchandra Pawar) — Maha Vikas Aghadi (MVA)): His party's parliamentary support for the Delimitation Bill sparked sharp friction with MVA partners Congress and Shiv Sena (UBT) at the start of the Nagpur session.",
+          "peopleOrgs": "Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President), Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed)), Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament)",
+          "eventDate": "2026-12-18T12:57",
+          "publishedAt": "2026-12-18T12:57:13",
+          "source": "Mid-Day (Mumbai)",
+          "url": "https://www.mid-day.com/mumbai/mumbai-news/article/use-and-throw-policy-maharashtra-bjp-shiv-sena-leaders-slam-rahul-gandhi-over-sharad-pawar-remarks-23664600",
+          "image": "https://images.mid-day.com/images/images/2026/dec/RahulGandhiPTI_1797578668211_d.jpg",
+          "imageCaption": "Image via Mid-Day (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Mid-Day (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "Union home minister Amit Shah to visit Mumbai today, likely to meet Sharad Pawar",
+          "keyPoints": [
+            "Amit Shah may meet Sharad Pawar in Mumbai as the NCP (SP) says it belongs to neither Maharashtra’s ruling Mahayuti nor opposition MVA allian",
+            "Key figure: Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President)"
+          ],
+          "summary": "Amit Shah may meet Sharad Pawar in Mumbai as the NCP (SP) says it belongs to neither Maharashtra’s ruling Mahayuti nor opposition MVA alliance.",
+          "whatHappened": "Amit Shah may meet Sharad Pawar in Mumbai as the NCP (SP) says it belongs to neither Maharashtra’s ruling Mahayuti nor opposition MVA alliance.",
+          "whyItMatters": "Selected from Hindustan Times (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President, Nationalist Congress Party (NCP) — Mahayuti Alliance): Leading her first Winter Session as Deputy Chief Minister; she moved Maharashtra's legislative resolution ratifying Parliament's Delimitation Bill while urging NCP legislators to prioritize drought relief. Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed), NCP (Sharadchandra Pawar) — MVA Opposition): Led the 'Nyay Hakk Tractor Morcha' toward Nagpur's Vidhan Bhavan demanding farm loan waivers and drought aid, pausing the march only after securing formal talks with a Monday deadline. Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament, NCP (Sharadchandra Pawar) — Maha Vikas Aghadi (MVA)): His party's parliamentary support for the Delimitation Bill sparked sharp friction with MVA partners Congress and Shiv Sena (UBT) at the start of the Nagpur session.",
+          "peopleOrgs": "Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President), Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed)), Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament)",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 10:09:13 +0530",
+          "source": "Hindustan Times (Mumbai)",
+          "url": "https://www.hindustantimes.com/cities/mumbai-news/union-home-minister-amit-shah-to-visit-mumbai-today-likely-to-meet-sharad-pawar-101797568753567.html",
+          "image": "https://www.hindustantimes.com/ht-img/img/2026/12/18/1600x900/logo/Union-home-minister-Amit-Shah-will-be-in-Mumbai-to_1797568749999_Qiyq.jpg",
+          "imageCaption": "Image via Hindustan Times (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Hindustan Times (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "Snap ties with Pawar, say Maha Cong leaders",
+          "keyPoints": [
+            "MUMBAI: The Congress in Maharashtra is ready to break its 27-year-long association with the Sharad Pawar-led NCP (SP) over its “betrayal” in",
+            "Key figure: Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President)"
+          ],
+          "summary": "MUMBAI: The Congress in Maharashtra is ready to break its 27-year-long association with the Sharad Pawar-led NCP (SP) over its “betrayal” in supporting the controversial Delimitation Bill in Parliament",
+          "whatHappened": "MUMBAI: The Congress in Maharashtra is ready to break its 27-year-long association with the Sharad Pawar-led NCP (SP) over its “betrayal” in supporting the controversial Delimitation Bill in Parliament",
+          "whyItMatters": "Selected from Hindustan Times (Mumbai) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President, Nationalist Congress Party (NCP) — Mahayuti Alliance): Leading her first Winter Session as Deputy Chief Minister; she moved Maharashtra's legislative resolution ratifying Parliament's Delimitation Bill while urging NCP legislators to prioritize drought relief. Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed), NCP (Sharadchandra Pawar) — MVA Opposition): Led the 'Nyay Hakk Tractor Morcha' toward Nagpur's Vidhan Bhavan demanding farm loan waivers and drought aid, pausing the march only after securing formal talks with a Monday deadline. Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament, NCP (Sharadchandra Pawar) — Maha Vikas Aghadi (MVA)): His party's parliamentary support for the Delimitation Bill sparked sharp friction with MVA partners Congress and Shiv Sena (UBT) at the start of the Nagpur session.",
+          "peopleOrgs": "Sunetra Pawar (Deputy Chief Minister of Maharashtra & NCP President), Rohit Pawar (Member of Legislative Assembly (Karjat-Jamkhed)), Sharad Pawar (President, NCP (Sharadchandra Pawar) & Member of Parliament)",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 07:52:30 +0530",
+          "source": "Hindustan Times (Mumbai)",
+          "url": "https://www.hindustantimes.com/cities/mumbai-news/snap-ties-with-pawar-say-maha-cong-leaders-101797535159018.html",
+          "image": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/logo/-p-Snap-ties-with-Pawar--say-Maha-Cong-leaders--p-_1797535155167_3qTM.jpg",
+          "imageCaption": "Image via Hindustan Times (Mumbai)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Hindustan Times (Mumbai) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "Pune Metro includes Khadakwasla depot in tender as land transfer talks with CWPRS near resolution",
+          "keyPoints": [
+            "Pune: Pune Metro has included the proposed Khadakwasla depot in its latest tender for the Khadakwasla-Kharadi corridor, as talks with the Ce",
+            "Reported by Hindustan Times (Pune) (Fri, 18 Dec 2026)"
+          ],
+          "summary": "Pune: Pune Metro has included the proposed Khadakwasla depot in its latest tender for the Khadakwasla-Kharadi corridor, as talks with the Central Water and Power Research Station (CWPRS) over land transfer near resolution",
+          "whatHappened": "Pune: Pune Metro has included the proposed Khadakwasla depot in its latest tender for the Khadakwasla-Kharadi corridor, as talks with the Central Water and Power Research Station (CWPRS) over land transfer near resolution",
+          "whyItMatters": "Selected from Hindustan Times (Pune) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Hindustan Times (Pune)",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 07:44:30 +0530",
+          "source": "Hindustan Times (Pune)",
+          "url": "https://www.hindustantimes.com/cities/pune-news/pune-metro-includes-khadakwasla-depot-in-tender-as-land-transfer-talks-with-cwprs-near-resolution-101797533347317.html",
+          "image": "https://www.hindustantimes.com/ht-img/img/2026/09/22/1600x900/Cities_Image_Ai_Generated_2_version_1790062416079_y1DW_1790062447010_L0sX_ed9b5eee-44ba-4f65-bb29-aee7b16f9ea7_THhB.png",
+          "imageCaption": "Image via Hindustan Times (Pune)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Hindustan Times (Pune) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "maharashtra-aHR0cHM6Ly",
+          "category": "maharashtra",
+          "categoryLabel": "Maharashtra Politics",
+          "featured": false,
+          "headline": "Maharashtra Medical Council warns hospitals, doctors against fake medical reports",
+          "keyPoints": [
+            "Strap: Advisory makes verification of doctors’ registration and qualifications mandatory; warns of disciplinary action, suspension and possi",
+            "Reported by Hindustan Times (Pune) (Fri, 18 Dec 2026)"
+          ],
+          "summary": "Strap: Advisory makes verification of doctors’ registration and qualifications mandatory; warns of disciplinary action, suspension and possible criminal proceedingsPune:Following reports of forged medical documents and misuse of doctors’ names and registration",
+          "whatHappened": "Strap: Advisory makes verification of doctors’ registration and qualifications mandatory; warns of disciplinary action, suspension and possible criminal proceedingsPune:Following reports of forged medical documents and misuse of doctors’ names and registration",
+          "whyItMatters": "Selected from Hindustan Times (Pune) for today's Maharashtra Politics briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Hindustan Times (Pune)",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 07:44:10 +0530",
+          "source": "Hindustan Times (Pune)",
+          "url": "https://www.hindustantimes.com/cities/pune-news/maharashtra-medical-council-warns-hospitals-doctors-against-fake-medical-reports-101797533228489.html",
+          "image": "https://www.hindustantimes.com/ht-img/img/2026/09/22/1600x900/Cities_Image_Ai_Generated_2_version_1790062416079_y1DW_1790062447010_L0sX_ed9b5eee-44ba-4f65-bb29-aee7b16f9ea7_THhB.png",
+          "imageCaption": "Image via Hindustan Times (Pune)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Hindustan Times (Pune) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "title": "India & Finance",
+      "kicker": "India & Finance",
+      "stories": [
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India & Finance",
+          "featured": true,
+          "headline": "India bonds end week flat as oil spike spooks bulls",
+          "keyPoints": [
+            "Indian bonds lost Friday's gains as crude prices reignited inflation concerns and weakened demand.",
+            "Reported by Economic Times (Markets) (Fri, 18 Dec 2026)"
+          ],
+          "summary": "Indian bonds lost Friday's gains as crude prices reignited inflation concerns and weakened demand. Brent rose 4.9% amid supply fears after tanker attacks in the Middle East during the US-Iran war. November inflation reached 6.17%, above the RBI's band, revivin",
+          "whatHappened": "Indian bonds lost Friday's gains as crude prices reignited inflation concerns and weakened demand. Brent rose 4.9% amid supply fears after tanker attacks in the Middle East during the US-Iran war. November inflation reached 6.17%, above the RBI's band, revivin",
+          "whyItMatters": "Selected from Economic Times (Markets) for today's India & Finance briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Economic Times (Markets)",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 18:21:28 +0530",
+          "source": "Economic Times (Markets)",
+          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms",
+          "image": "https://img.etimg.com/photo/msid-136852851,imgsize-55564.cms",
+          "imageCaption": "Image via Economic Times (Markets)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Economic Times (Markets) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India & Finance",
+          "featured": false,
+          "headline": "Rupee slips to one-week low on dollar rally, debt outflows",
+          "keyPoints": [
+            "The rupee touched a low as demand for dollars increased and firms paid down overseas debt, but it ended close to its opening level.",
+            "Reported by Economic Times (Markets) (Fri, 18 Dec 2026)"
+          ],
+          "summary": "The rupee touched a low as demand for dollars increased and firms paid down overseas debt, but it ended close to its opening level. Traders tracked possible central bank intervention and awaited meeting minutes. The Reserve Bank lifted rates by 50 basis points",
+          "whatHappened": "The rupee touched a low as demand for dollars increased and firms paid down overseas debt, but it ended close to its opening level. Traders tracked possible central bank intervention and awaited meeting minutes. The Reserve Bank lifted rates by 50 basis points",
+          "whyItMatters": "Selected from Economic Times (Markets) for today's India & Finance briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Economic Times (Markets)",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 16:39:55 +0530",
+          "source": "Economic Times (Markets)",
+          "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-to-one-week-low-on-dollar-rally-debt-outflows/articleshow/136849926.cms",
+          "image": "https://img.etimg.com/photo/msid-136849926,imgsize-37298.cms",
+          "imageCaption": "Image via Economic Times (Markets)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Economic Times (Markets) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India & Finance",
+          "featured": false,
+          "headline": "Net direct tax mop-up rises 12.2% to ₹19.07 trillion so far in FY27",
+          "keyPoints": [
+            "Net direct tax collection grew 12.16 per cent to Rs 19.07 lakh crore till December 17 of the current fiscal year, driven by a higher advance",
+            "Reported by Business Standard (Policy) (Fri, 18 Dec 2026)"
+          ],
+          "summary": "Net direct tax collection grew 12.16 per cent to Rs 19.07 lakh crore till December 17 of the current fiscal year, driven by a higher advance tax mop-up from corporates. Data released by the Central Board of Direct Taxes (CBDT) on Friday showed that advance tax",
+          "whatHappened": "Net direct tax collection grew 12.16 per cent to Rs 19.07 lakh crore till December 17 of the current fiscal year, driven by a higher advance tax mop-up from corporates. Data released by the Central Board of Direct Taxes (CBDT) on Friday showed that advance tax",
+          "whyItMatters": "Selected from Business Standard (Policy) for today's India & Finance briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Business Standard (Policy)",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 15:56:35 +0530",
+          "source": "Business Standard (Policy)",
+          "url": "https://www.business-standard.com/finance/news/net-direct-tax-collection-rises-12-16-to-19-07-trillion-in-fy27-so-far-126121800651_1.html",
+          "image": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261218/full-126121800651.jpg",
+          "imageCaption": "Image via Business Standard (Policy)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Business Standard (Policy) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India & Finance",
+          "featured": false,
+          "headline": "Trade deals with US, EU, Canada will propel economy to new heights: PM Modi",
+          "keyPoints": [
+            "Prime Minister Narendra Modi on Friday asserted that the three trade agreements signed this week with Canada, the United States, and the Eur",
+            "Reported by Business Standard (Policy) (Fri, 18 Dec 2026)"
+          ],
+          "summary": "Prime Minister Narendra Modi on Friday asserted that the three trade agreements signed this week with Canada, the United States, and the European Union will propel India's economy to new heights while creating vast avenues for the country's youth. \"The three t",
+          "whatHappened": "Prime Minister Narendra Modi on Friday asserted that the three trade agreements signed this week with Canada, the United States, and the European Union will propel India's economy to new heights while creating vast avenues for the country's youth. \"The three t",
+          "whyItMatters": "Selected from Business Standard (Policy) for today's India & Finance briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Business Standard (Policy)",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 08:45:35 +0530",
+          "source": "Business Standard (Policy)",
+          "url": "https://www.business-standard.com/economy/news/trade-deals-with-us-eu-canada-will-propel-economy-to-new-heights-pm-modi-126121800071_1.html",
+          "image": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261218/full-126121800071.jpg",
+          "imageCaption": "Image via Business Standard (Policy)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Business Standard (Policy) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India & Finance",
+          "featured": false,
+          "headline": "Priyadarshini Mattoo murder: Delhi HC seeks Centre’s stand on convict Santosh Singh’s early release",
+          "keyPoints": [
+            "The Delhi high court gave the Centre time to clarify its stand on the early release plea of Santosh Singh, convicted of raping and murdering",
+            "Reported by Hindustan Times (India) (Fri, 18 Dec 2026)"
+          ],
+          "summary": "The Delhi high court gave the Centre time to clarify its stand on the early release plea of Santosh Singh, convicted of raping and murdering Priyadarshini Mattoo.",
+          "whatHappened": "The Delhi high court gave the Centre time to clarify its stand on the early release plea of Santosh Singh, convicted of raping and murdering Priyadarshini Mattoo.",
+          "whyItMatters": "Selected from Hindustan Times (India) for today's India & Finance briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Hindustan Times (India)",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 21:10:27 +0530",
+          "source": "Hindustan Times (India)",
+          "url": "https://www.hindustantimes.com/india-news/priyadarshini-mattoo-murder-delhi-hc-seeks-centre-s-stand-on-convict-santosh-singh-s-early-release-101797608428102.html",
+          "image": "https://www.hindustantimes.com/ht-img/img/2026/12/18/1600x900/logo/The-Delhi-high-court-will-hear-Santosh-Singh-s-ear_1797608420237_5LLU.jpg",
+          "imageCaption": "Image via Hindustan Times (India)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Hindustan Times (India) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "india-aHR0cHM6Ly",
+          "category": "india",
+          "categoryLabel": "India & Finance",
+          "featured": false,
+          "headline": "‘India’s comparative advantage would remain intact’: Piyush Goyal on 17% US tariff in trade deal",
+          "keyPoints": [
+            "In November, the office of the US Trade Representative's office proposed a 25% tariff on Indian goods, which it said would fall to 17% with ",
+            "Reported by Hindustan Times (India) (Fri, 18 Dec 2026)"
+          ],
+          "summary": "In November, the office of the US Trade Representative's office proposed a 25% tariff on Indian goods, which it said would fall to 17% with a trade deal.",
+          "whatHappened": "In November, the office of the US Trade Representative's office proposed a 25% tariff on Indian goods, which it said would fall to 17% with a trade deal.",
+          "whyItMatters": "Selected from Hindustan Times (India) for today's India & Finance briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Hindustan Times (India)",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 19:32:02 +0530",
+          "source": "Hindustan Times (India)",
+          "url": "https://www.hindustantimes.com/india-news/piyush-goyal-allays-concerns-over-17-per-cent-us-tariffs-assures-rate-to-go-only-downward-in-future-101797598234190.html",
+          "image": "https://www.hindustantimes.com/ht-img/img/2026/12/18/1600x900/Piyush--8_1797598993862_WENs_1797599002772_vTGo_5a6664e8-d85c-4645-bed4-897ab054ef6e_pLfw.jpg",
+          "imageCaption": "Image via Hindustan Times (India)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Hindustan Times (India) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "title": "Sports",
+      "kicker": "Sports",
+      "stories": [
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": true,
+          "headline": "Baker looks forward to 'phenomenal' IPL learnings ahead of the 2027 Ashes",
+          "keyPoints": [
+            "England fast bowler explains rationale behind choosing to play T20 cricket ahead of a big Test summer",
+            "Reported by ESPNcricinfo (Fri, 18 Dec 2026)"
+          ],
+          "summary": "England fast bowler explains rationale behind choosing to play T20 cricket ahead of a big Test summer",
+          "whatHappened": "England fast bowler explains rationale behind choosing to play T20 cricket ahead of a big Test summer",
+          "whyItMatters": "Selected from ESPNcricinfo for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "ESPNcricinfo",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 18:12:15 GMT",
+          "source": "ESPNcricinfo",
+          "url": "https://www.cricinfo.com/ci/content/story/1567605.html?ex_cid=OTC-RSS",
+          "image": "http://p.imgci.com/db/PICTURES/CMS/426800/426857.jpg",
+          "imageCaption": "Image via ESPNcricinfo",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from ESPNcricinfo RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": false,
+          "headline": "Who Will Pay For India's Olympic Dream? IOA Looks To Corporate India For Sports Funding",
+          "keyPoints": [
+            "As India keeps its 2036 Olympic and Paralympic ambitions alive, the Indian Olympic Association wants to tap corporate CSR funds to support g",
+            "Reported by NDTV Sports (Fri, 18 Dec 2026)"
+          ],
+          "summary": "As India keeps its 2036 Olympic and Paralympic ambitions alive, the Indian Olympic Association wants to tap corporate CSR funds to support grassroots talent, athlete welfare and coaching.",
+          "whatHappened": "As India keeps its 2036 Olympic and Paralympic ambitions alive, the Indian Olympic Association wants to tap corporate CSR funds to support grassroots talent, athlete welfare and coaching.",
+          "whyItMatters": "Selected from NDTV Sports for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "NDTV Sports",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 23:13:17 +0530",
+          "source": "NDTV Sports",
+          "url": "https://sports.ndtv.com/othersports/who-will-pay-for-indias-olympic-dream-ioa-looks-to-corporate-india-for-sports-funding-12484907#publisher=newsstand",
+          "image": "https://c.ndtvimg.com/2026-12/y5ut53fix_cs_625x300_18_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+          "imageCaption": "Image via NDTV Sports",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from NDTV Sports RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": false,
+          "headline": "Football regulator opens investigation into Hull City",
+          "keyPoints": [
+            "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
+            "Reported by BBC Sport (Fri, 18 Dec 2026)"
+          ],
+          "summary": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
+          "whatHappened": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
+          "whyItMatters": "Selected from BBC Sport for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "BBC Sport",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 16:40:25 GMT",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f1b/live/e6f797f0-fafa-11f1-80c4-a99833a66197.jpg",
+          "imageCaption": "Image via BBC Sport",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from BBC Sport RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": false,
+          "headline": "Ex-India Star Calls CSK \"Very, Very Lucky\" Despite Liam Livingstone's IPL Withdrawal. Here's Why",
+          "keyPoints": [
+            "While Liam Livingstone pulled out of his Chennai Super Kings (CSK) deal hours ahead of the IPL 2027 auction, former India cricketer Aakash C",
+            "Reported by NDTV Sports (Fri, 18 Dec 2026)"
+          ],
+          "summary": "While Liam Livingstone pulled out of his Chennai Super Kings (CSK) deal hours ahead of the IPL 2027 auction, former India cricketer Aakash Chopra labelled it a blessing in disguise.",
+          "whatHappened": "While Liam Livingstone pulled out of his Chennai Super Kings (CSK) deal hours ahead of the IPL 2027 auction, former India cricketer Aakash Chopra labelled it a blessing in disguise.",
+          "whyItMatters": "Selected from NDTV Sports for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "NDTV Sports",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 21:56:07 +0530",
+          "source": "NDTV Sports",
+          "url": "https://sports.ndtv.com/cricket/ex-india-star-calls-csk-very-very-lucky-despite-liam-livingstones-ipl-withdrawal-heres-why-12478038#publisher=newsstand",
+          "image": "https://c.ndtvimg.com/2026-11/qrehq6l4_liam-livingstone_625x300_06_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+          "imageCaption": "Image via NDTV Sports",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from NDTV Sports RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "sports-aHR0cHM6Ly",
+          "category": "sports",
+          "categoryLabel": "Sports",
+          "featured": false,
+          "headline": "Arsenal to face PSG in Champions League play-off",
+          "keyPoints": [
+            "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
+            "Reported by BBC Sport (Fri, 18 Dec 2026)"
+          ],
+          "summary": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
+          "whatHappened": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
+          "whyItMatters": "Selected from BBC Sport for today's Sports briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "BBC Sport",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 12:57:18 GMT",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/618a/live/4913c740-fadf-11f1-9a3b-5d1eca5dc5f4.jpg",
+          "imageCaption": "Image via BBC Sport",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from BBC Sport RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "entertainment",
+      "title": "Movies & Entertainment",
+      "kicker": "Movies & Entertainment",
+      "stories": [
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": true,
+          "headline": "Brazilian film Gugu’s World adjudged best film of 31st IFFK",
+          "keyPoints": [
+            "Sailesh Rathnakumar, who directed the Tamil film Selvi, wins the Rajatha Chakoram for the Best Director.",
+            "Reported by The Hindu (Entertainment) (Fri, 18 Dec 2026)"
+          ],
+          "summary": "Sailesh Rathnakumar, who directed the Tamil film Selvi, wins the Rajatha Chakoram for the Best Director. Malayalam film Chevittorma win the Rajatha Chakoram for Best Film through audience poll",
+          "whatHappened": "Sailesh Rathnakumar, who directed the Tamil film Selvi, wins the Rajatha Chakoram for the Best Director. Malayalam film Chevittorma win the Rajatha Chakoram for Best Film through audience poll",
+          "whyItMatters": "Selected from The Hindu (Entertainment) for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Entertainment)",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 21:21:00 +0530",
+          "source": "The Hindu (Entertainment)",
+          "url": "https://www.thehindu.com/news/national/kerala/brazilian-film-gugus-world-adjudged-best-film-of-31st-iffk/article71831693.ece",
+          "image": "https://th-i.thgim.com/public/incoming/3fwrsu/article71832296.ece/alternates/LANDSCAPE_1200/NH18IFFK005.JPEG",
+          "imageCaption": "Image via The Hindu (Entertainment)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Entertainment) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": false,
+          "headline": "The uncomfortable classic: Why Sadgati refuses to rest in peace",
+          "keyPoints": [
+            "Nearly a century after Premchand’s story and 45 years after Satyajit Ray’s film, Sadgati remains an unsettling mirror to India’s caste reali",
+            "Reported by The Hindu (Entertainment) (Fri, 18 Dec 2026)"
+          ],
+          "summary": "Nearly a century after Premchand’s story and 45 years after Satyajit Ray’s film, Sadgati remains an unsettling mirror to India’s caste realities. Read alongside today’s Dalit cinema and CBFC censorship battles, the classic serves as a vital benchmark, tracing ",
+          "whatHappened": "Nearly a century after Premchand’s story and 45 years after Satyajit Ray’s film, Sadgati remains an unsettling mirror to India’s caste realities. Read alongside today’s Dalit cinema and CBFC censorship battles, the classic serves as a vital benchmark, tracing ",
+          "whyItMatters": "Selected from The Hindu (Entertainment) for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Hindu (Entertainment)",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 11:25:37 +0530",
+          "source": "The Hindu (Entertainment)",
+          "url": "https://www.thehindu.com/entertainment/movies/the-uncomfortable-classic-why-sadgati-refuses-to-rest-in-peace/article71826895.ece",
+          "image": "https://th-i.thgim.com/public/incoming/i3pky2/article71828468.ece/alternates/LANDSCAPE_1200/sadgati.jpg",
+          "imageCaption": "Image via The Hindu (Entertainment)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Hindu (Entertainment) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": false,
+          "headline": "'Thoda Humaara Suspense, Thoda Meta Ka': Shah Rukh Khan Reveals Why King Trailer Was Delayed",
+          "keyPoints": [
+            "This is the first time Shah Rukh Khan addressed the delay in the release of King trailer.",
+            "Reported by NDTV Movies (Fri, 18 Dec 2026)"
+          ],
+          "summary": "This is the first time Shah Rukh Khan addressed the delay in the release of King trailer.",
+          "whatHappened": "This is the first time Shah Rukh Khan addressed the delay in the release of King trailer.",
+          "whyItMatters": "Selected from NDTV Movies for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "NDTV Movies",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 15:57:17 +0530",
+          "source": "NDTV Movies",
+          "url": "https://www.ndtv.com/entertainment/thoda-humaara-suspense-thoda-meta-ka-shah-rukh-khan-reveals-why-king-trailer-was-delayed-12482706#publisher=newsstand",
+          "image": "https://c.ndtvimg.com/2026-12/s9atasl8y_cnsmc_625x300_18_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+          "imageCaption": "Image via NDTV Movies",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from NDTV Movies RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "entertainment-aHR0cHM6Ly",
+          "category": "entertainment",
+          "categoryLabel": "Movies & Entertainment",
+          "featured": false,
+          "headline": "\"Want To See My Father's Expression When Somebody Else Wins\": Aryan Khan's Punchy One-Liner After Filmfare OTT Win",
+          "keyPoints": [
+            "The Ba***ds of Bollywood released on Netflix on September 18, 2025.",
+            "Reported by NDTV Movies (Fri, 18 Dec 2026)"
+          ],
+          "summary": "The Ba***ds of Bollywood released on Netflix on September 18, 2025.",
+          "whatHappened": "The Ba***ds of Bollywood released on Netflix on September 18, 2025.",
+          "whyItMatters": "Selected from NDTV Movies for today's Movies & Entertainment briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "NDTV Movies",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 09:51:27 +0530",
+          "source": "NDTV Movies",
+          "url": "https://www.ndtv.com/entertainment/want-to-see-my-fathers-expression-when-somebody-else-wins-aryan-khans-punchy-one-liner-after-filmfare-ott-win-12481106#publisher=newsstand",
+          "image": "https://c.ndtvimg.com/2026-12/gg3pppk18_gg_625x300_18_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+          "imageCaption": "Image via NDTV Movies",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from NDTV Movies RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": "Other Interesting Developments",
+      "kicker": "Other Interesting Developments",
+      "stories": [
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": true,
+          "headline": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+          "keyPoints": [
+            "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords?",
+            "Reported by The Guardian (Tech) (Fri, 18 Dec 2026)"
+          ],
+          "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you’re caught in a data hack Britain is being hit by more than 100 cyber-attacks a week that affect people’s",
+          "whatHappened": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you’re caught in a data hack Britain is being hit by more than 100 cyber-attacks a week that affect people’s",
+          "whyItMatters": "Selected from The Guardian (Tech) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Guardian (Tech)",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 08:22:11 GMT",
+          "source": "The Guardian (Tech)",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+          "image": "https://i.guim.co.uk/img/media/dfe8087e539ab79a1749482134e517eb4c79d7fa/985_392_4141_3313/master/4141.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2a8e0e89ce7f28f3712e15a2ba021b30",
+          "imageCaption": "Image via The Guardian (Tech)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Guardian (Tech) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": false,
+          "headline": "Only around 5,000 people globally can build frontier AI models, urgent need to bridge skills gap: Hang Ten Systems CEO Vishal Sikka",
+          "keyPoints": [
+            "Despite the rapid advancement of artificial intelligence (AI) across industries, fewer than two million people out of the world's population",
+            "Reported by LiveMint (Technology) (Fri, 18 Dec 2026)"
+          ],
+          "summary": "Despite the rapid advancement of artificial intelligence (AI) across industries, fewer than two million people out of the world's population of eight billion can build AI applications, while only around 5,000 possess the expertise to develop frontier AI models",
+          "whatHappened": "Despite the rapid advancement of artificial intelligence (AI) across industries, fewer than two million people out of the world's population of eight billion can build AI applications, while only around 5,000 possess the expertise to develop frontier AI models",
+          "whyItMatters": "Selected from LiveMint (Technology) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "LiveMint (Technology)",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 19:30:05 +0530",
+          "source": "LiveMint (Technology)",
+          "url": "https://www.livemint.com/technology/only-around-5-000-people-globally-can-build-frontier-ai-models-urgent-need-to-bridge-skills-gap-hang-ten-systems-ceo-vishal-sikka-11797602405583.html",
+          "image": "https://www.livemint.com/lm-img/img/2024/12/18/1600x900/logo/tech3_1734536499109_1734536513984.jpg",
+          "imageCaption": "Image via LiveMint (Technology)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from LiveMint (Technology) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": false,
+          "headline": "PBS station learned “important lessons” after losing access to 50TB of data",
+          "keyPoints": [
+            "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+            "Reported by Ars Technica (Fri, 18 Dec 2026)"
+          ],
+          "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+          "whatHappened": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+          "whyItMatters": "Selected from Ars Technica for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Ars Technica",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 22:55:08 +0000",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
+          "imageCaption": "Image via Ars Technica",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Ars Technica RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": false,
+          "headline": "Anthropic paid UK staff £1.2m on average last year",
+          "keyPoints": [
+            "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on ",
+            "Reported by The Guardian (Tech) (Fri, 18 Dec 2026)"
+          ],
+          "summary": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the",
+          "whatHappened": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the",
+          "whyItMatters": "Selected from The Guardian (Tech) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "The Guardian (Tech)",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 14:57:29 GMT",
+          "source": "The Guardian (Tech)",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+          "image": "https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f8898f29b4aab5ca8405be50f0e1d2e7",
+          "imageCaption": "Image via The Guardian (Tech)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from The Guardian (Tech) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        },
+        {
+          "id": "other-aHR0cHM6Ly",
+          "category": "other",
+          "categoryLabel": "Other Interesting Developments",
+          "featured": false,
+          "headline": "South Korea eyes AI exports as foreign interest grows, deputy PM says",
+          "keyPoints": [
+            "Seoul aims to become a global leader in AI and Bae, who is also science minister, said Middle Eastern countries were the most interested in ",
+            "Reported by Economic Times (Tech) (Fri, 18 Dec 2026)"
+          ],
+          "summary": "Seoul aims to become a global leader in AI and Bae, who is also science minister, said Middle Eastern countries were the most interested in its AI offerings, while it was also in talks with Central Asian countries.",
+          "whatHappened": "Seoul aims to become a global leader in AI and Bae, who is also science minister, said Middle Eastern countries were the most interested in its AI offerings, while it was also in talks with Central Asian countries.",
+          "whyItMatters": "Selected from Economic Times (Tech) for today's Other Interesting Developments briefing. Check original reporting for full policy or market implications.",
+          "backgroundContext": "Structured directly from verified publisher RSS metadata; open the source link for full background reporting.",
+          "peopleOrgs": "Economic Times (Tech)",
+          "eventDate": "Fri, 18 Dec 2026",
+          "publishedAt": "Fri, 18 Dec 2026 14:58:33 +0530",
+          "source": "Economic Times (Tech)",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/south-korea-eyes-ai-exports-as-foreign-interest-grows-deputy-pm-says/articleshow/136846997.cms",
+          "image": "https://img.etimg.com/photo/msid-136846997,imgsize-8019637.cms",
+          "imageCaption": "Image via Economic Times (Tech)",
+          "epistemic": {
+            "confirmed": "Headline, publication timestamp, and summary sourced directly from Economic Times (Tech) RSS feed.",
+            "analysis": "Structured from verified RSS metadata; consult the original publisher link for full multi-source analysis."
+          }
+        }
+      ]
+    }
+  ],
+  "learningModule": {
+    "dayNumber": 8,
+    "category": "THEORIES_AND_CASE_STUDIES",
+    "categoryLabel": "DAY 8 • THEORIES & CASE STUDIES • 6 MIN READ",
+    "slug": "prisoners-dilemma-nash-equilibrium",
+    "title": "The Prisoner's Dilemma & Nash Equilibrium: Why Competitors Get Stuck in Price Wars",
+    "hook": "If two airlines would both earn higher profits by keeping ticket prices steady, why do they constantly slash fares until both bleed money? John Nash proved mathematically why rational players lock themselves into suboptimal outcomes.",
+    "simpleExplanation": "In a Prisoner's Dilemma, two players each have a choice to Cooperate (keep prices high / share cleanly) or Defect (undercut / betray). Individually, defecting beats cooperating no matter what the other side does—leading both to a stable trap called a Nash Equilibrium where neither can improve by changing alone.",
+    "howItWorks": "Look at the payoff matrix: if Airline A holds prices steady and Airline B slashes fares, B steals the market. If B holds steady and A slashes, A steals the market. Because undercutting is the dominant move regardless of the rival’s choice, both slash—landing in a low-profit equilibrium worse than mutual restraint.",
+    "realWorldExample": "Think of telecom data wars in India or quick-commerce 10-minute delivery subsidies: every platform knows burning cash on zero-fee delivery hurts industry margins, yet no single player can unilaterally stop without losing active users to rivals.",
+    "whyRelevant": "Game theory helps you distinguish temporary price wars from structural monopolies, and spot when repeated interactions or regulation change one-shot dilemmas into cooperative equilibria.",
+    "visualCaption": "Mutual cooperation yields the highest joint payoff, yet individual incentives pull both players to mutual defection.",
+    "visualSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 680 300'><rect width='680' height='300' rx='14' fill='#FAF8F4'/><text x='340' y='34' text-anchor='middle' font-family='Georgia, serif' font-size='18' font-weight='700' fill='#131B26'>PRISONER'S DILEMMA PAYOFF MATRIX</text><rect x='140' y='72' width='190' height='82' fill='#ECFDF5' stroke='#166534' stroke-width='2'/><text x='235' y='105' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='#166534'>Cooperate / Cooperate</text><text x='235' y='128' text-anchor='middle' font-family='monospace' font-size='12' fill='#3B4654'>Best joint outcome (+5, +5)</text><rect x='340' y='72' width='190' height='82' fill='#FEF3C7' stroke='#A65E18' stroke-width='2'/><text x='435' y='105' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='#78350F'>Cooperate / Undercut</text><text x='435' y='128' text-anchor='middle' font-family='monospace' font-size='12' fill='#3B4654'>Temptation payoff (0, +8)</text><rect x='140' y='164' width='190' height='82' fill='#FEF3C7' stroke='#A65E18' stroke-width='2'/><text x='235' y='197' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='#78350F'>Undercut / Cooperate</text><text x='235' y='220' text-anchor='middle' font-family='monospace' font-size='12' fill='#3B4654'>Temptation payoff (+8, 0)</text><rect x='340' y='164' width='190' height='82' fill='#FFF1EB' stroke='#9A3412' stroke-width='2.5'/><text x='435' y='197' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='#9A3412'>Undercut / Undercut</text><text x='435' y='220' text-anchor='middle' font-family='monospace' font-size='12' fill='#9A3412'>Nash Equilibrium (+2, +2)</text></svg>",
+    "takeaways": [
+      "A Nash Equilibrium occurs when no player gains by changing strategy unilaterally—even if everyone is worse off.",
+      "Repeated games enable reputation and tit-for-tat cooperation, unlike one-shot interactions.",
+      "In business analysis, look for differentiated moats that escape commodity Prisoner’s Dilemmas."
+    ],
+    "thoughtQuestion": "What turns a destructive price war into a stable industry—customer switching costs, capacity limits, or regulatory rules?",
+    "date": "2026-12-19"
+  }
+}
